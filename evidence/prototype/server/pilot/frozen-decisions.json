@@ -1,0 +1,26 @@
+{
+  "bcsstk13": {
+    "baseline_policy": "pgo",
+    "new_policy": "pgo"
+  },
+  "bcsstk14": {
+    "baseline_policy": "pgo",
+    "new_policy": "pgo"
+  },
+  "bcsstk17": {
+    "baseline_policy": "pgo",
+    "new_policy": "pgo"
+  },
+  "s1rmt3m1": {
+    "baseline_policy": "old",
+    "new_policy": "old"
+  },
+  "s2rmt3m1": {
+    "baseline_policy": "old",
+    "new_policy": "old"
+  },
+  "s3rmt3m1": {
+    "baseline_policy": "old",
+    "new_policy": "old"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "frozen_utc": "2026-12-05T09:45:26.403005+00:00",
+  "purpose": "Independent final validation only; not used for training or tuning.",
+  "historical_search": "No bcsstk29/34/35/36 matches in prior project md/json/py before this experiment.",
+  "source_correction": "Initial HB prefixes for 34/35/36 returned 404; official group is Boeing. Matrix identities unchanged.",
+  "policy": "Keep all four matrices even if structural gate fails or runtime regresses.",
+  "conversion": "scipy.mmread to CSR; sum duplicates; sort indices; preserve explicit zeros; little endian uint64/uint32/float64.",
+  "matrices": [
+    {
+      "name": "bcsstk29",
+      "group": "HB",
+      "source": "https://sparse.tamu.edu/HB/bcsstk29",
+      "download": "https://sparse.tamu.edu/MM/HB/bcsstk29.tar.gz",
+      "archive_sha256": "18a0a9906855d24b953e6da733da8d64f0ace97dcaf88751c35ea4f252aa904a",
+      "csr_sha256": "82b71cac8be504ddb859f2e61bc7a5dbed1d3278de93e58995f77885f7e85696",
+      "rows": 13992,
+      "cols": 13992,
+      "nnz_stored": 619488
+    },
+    {
+      "name": "bcsstk34",
+      "group": "Boeing",
+      "source": "https://sparse.tamu.edu/Boeing/bcsstk34",
+      "download": "https://sparse.tamu.edu/MM/Boeing/bcsstk34.tar.gz",
+      "archive_sha256": "a2c0df0b6ee2db8abeda3de7bba240ae0a52c49460188bbd2afba8c6d928f81b",
+      "csr_sha256": "4ec958922796755d1f6069d4df383ab823ed4d598eb81d8e0cdb3e4a72179045",
+      "rows": 588,
+      "cols": 588,
+      "nnz_stored": 21418
+    },
+    {
+      "name": "bcsstk35",
+      "group": "Boeing",
+      "source": "https://sparse.tamu.edu/Boeing/bcsstk35",
+      "download": "https://sparse.tamu.edu/MM/Boeing/bcsstk35.tar.gz",
+      "archive_sha256": "6bb83f624422ab8b7c3bf648087a33ee637944030fa3036a48eb8b3c88773f49",
+      "csr_sha256": "8132775ac1bc00d4d01f175f28e4575fbd280f4ec60c7b1fd0e17f6877408ff2",
+      "rows": 30237,
+      "cols": 30237,
+      "nnz_stored": 1450163
+    },
+    {
+      "name": "bcsstk36",
+      "group": "Boeing",
+      "source": "https://sparse.tamu.edu/Boeing/bcsstk36",
+      "download": "https://sparse.tamu.edu/MM/Boeing/bcsstk36.tar.gz",
+      "archive_sha256": "5604590a92eb3f02acec595c144429a20efbd943ab4eaa18bfc11beb91dc3da2",
+      "csr_sha256": "828db4e54cca0707c7b77a2455f53bf1a966c3a67e13a40ca13237fdc89d920d",
+      "rows": 23052,
+      "cols": 23052,
+      "nnz_stored": 1143140
+    }
+  ]
+}

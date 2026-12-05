@@ -1,7 +1,12 @@
 {
-  "image": "bolt-csr-spmv:1.1.0-rc1",
-  "image_id": "sha256:badc361f9dbc77c6eed7a189dc0cedaaf947b4e9ecd070b1f24b431a6fe3e9e0",
-  "archive": "course-tail-v1.1.0-rc1.docker.tar.gz",
-  "bytes": 994425535,
-  "sha256": "1c0882ba57cf3e4c8ec5c5efa46a4d3a7112df07dded0b76d6f96b7a9c73e7c0"
+  "runtime_tag": "bolt-csr-spmv:1.2.0-rc1",
+  "runtime_id": "sha256:84f7d47be9af41deefdd1a1aae9e1f4af8429f8431fc8ea7997f56c86e4127c2",
+  "base_tag": "bolt-modulo-course:20261105-v3",
+  "base_id": "sha256:b4cd0c969586cc17b91909d71d15700fee228a56731bcfdf6aca265889926fb7",
+  "archive": "bolt-csr-spmv-v1.2.0-rc1.docker.tar.gz",
+  "archive_bytes": 232440358,
+  "archive_sha256": "45ff99ccecafc8d73d34e48d160d2f28cb24caaae9433e2031655173b2bf94b4",
+  "save_includes_base_tag": true,
+  "reload_verified": true,
+  "network_for_tests": "none"
 }

@@ -1,0 +1,39 @@
+{
+  "status": "validated",
+  "validation_scope": "all_selected_optimizations",
+  "needs_review": [],
+  "baseline_needs_review": [],
+  "incremental_needs_review": [],
+  "selected_tail": [
+    "bcsstk28",
+    "s1rmt3m1",
+    "s2rmt3m1",
+    "s3rmt3m1",
+    "s3rmt3m3"
+  ],
+  "baseline_only": [
+    "rail2536",
+    "rail507",
+    "rail582",
+    "s1rmq4m1",
+    "s2rmq4m1",
+    "s3rmq4m1"
+  ],
+  "frozen_choices_preserved": true,
+  "structurally_rejected": [
+    "rail2536",
+    "rail507",
+    "rail582"
+  ],
+  "cohort": "regression",
+  "selected_grouped": [
+    "bcsstk13",
+    "bcsstk14",
+    "bcsstk15",
+    "bcsstk16",
+    "bcsstk17",
+    "bcsstk24",
+    "bcsstk27",
+    "msc00726"
+  ]
+}

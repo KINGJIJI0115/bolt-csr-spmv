@@ -1,0 +1,14 @@
+{
+  "independent_start_utc": "2026-12-05T10:35:15.6996056Z",
+  "local_regression": "validated",
+  "candidate_manifest_sha256": "699109c52788e8c8aa3c3de687b99c0843de49eef0c6f0dd059dad17301bbbf8",
+  "thresholds_unchanged": true,
+  "matrices": [
+    "bcsstk29",
+    "bcsstk34",
+    "bcsstk35",
+    "bcsstk36"
+  ],
+  "server_regression": "validated",
+  "core_unchanged": true
+}

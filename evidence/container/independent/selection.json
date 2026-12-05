@@ -1,0 +1,38 @@
+{
+  "status": "validated",
+  "cohort": "independent",
+  "candidate_sha256": "699109c52788e8c8aa3c3de687b99c0843de49eef0c6f0dd059dad17301bbbf8",
+  "cpu": 2,
+  "cpu_fingerprint": "68b69926a6ddb214f212cd08649aecf3523ad8f927dfff08166f6fca5ca5a3c3",
+  "instructions": "Machine-specific calibration. Recalibrate when CPU or input changes.",
+  "matrices": {
+    "bcsstk29": {
+      "policy": "old",
+      "binary": "bin/old",
+      "binary_sha256": "f8eb377ef3fec3c6c35b3beec9344885588e3ee782930599d3a3e155a5675a01",
+      "matrix_sha256": "82b71cac8be504ddb859f2e61bc7a5dbed1d3278de93e58995f77885f7e85696",
+      "structurally_eligible": true
+    },
+    "bcsstk34": {
+      "policy": "old",
+      "binary": "bin/old",
+      "binary_sha256": "f8eb377ef3fec3c6c35b3beec9344885588e3ee782930599d3a3e155a5675a01",
+      "matrix_sha256": "4ec958922796755d1f6069d4df383ab823ed4d598eb81d8e0cdb3e4a72179045",
+      "structurally_eligible": true
+    },
+    "bcsstk35": {
+      "policy": "tail",
+      "binary": "bin/tail",
+      "binary_sha256": "537b45f39d8227b515b8b53bb3417d8dcb5ea43fa77c337ee05500f574a70b11",
+      "matrix_sha256": "8132775ac1bc00d4d01f175f28e4575fbd280f4ec60c7b1fd0e17f6877408ff2",
+      "structurally_eligible": true
+    },
+    "bcsstk36": {
+      "policy": "tail",
+      "binary": "bin/tail",
+      "binary_sha256": "537b45f39d8227b515b8b53bb3417d8dcb5ea43fa77c337ee05500f574a70b11",
+      "matrix_sha256": "828db4e54cca0707c7b77a2455f53bf1a966c3a67e13a40ca13237fdc89d920d",
+      "structurally_eligible": true
+    }
+  }
+}

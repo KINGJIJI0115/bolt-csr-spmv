@@ -1,0 +1,6 @@
+evidence/
+docs/
+results/
+*.tar.gz
+*.zip
+**/__pycache__/

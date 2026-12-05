@@ -1,0 +1,30 @@
+{
+  "cohort": "independent",
+  "status": "validated",
+  "checks": [
+    {
+      "matrix": "bcsstk29",
+      "policy": "old",
+      "selected_entry_ran": true,
+      "output_hash_matches_original": true
+    },
+    {
+      "matrix": "bcsstk34",
+      "policy": "old",
+      "selected_entry_ran": true,
+      "output_hash_matches_original": true
+    },
+    {
+      "matrix": "bcsstk35",
+      "policy": "old",
+      "selected_entry_ran": true,
+      "output_hash_matches_original": true
+    },
+    {
+      "matrix": "bcsstk36",
+      "policy": "tail",
+      "selected_entry_ran": true,
+      "output_hash_matches_original": true
+    }
+  ]
+}

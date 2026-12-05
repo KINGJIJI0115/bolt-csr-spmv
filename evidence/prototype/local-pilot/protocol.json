@@ -1,0 +1,51 @@
+{
+  "created_utc": "2026-12-05T10:08:01.273167+00:00",
+  "stage_seeds": {
+    "a": 86028121,
+    "b": 104395301,
+    "validation": 122949829
+  },
+  "matrices": [
+    "bcsstk13",
+    "bcsstk14",
+    "bcsstk17",
+    "s1rmt3m1",
+    "s2rmt3m1",
+    "s3rmt3m1"
+  ],
+  "selection_rationale": "Three established structural matrices and three established triangular-mesh matrices; old development set only, not the four frozen independent holdouts.",
+  "rounds": 12,
+  "target_seconds": 0.15,
+  "max_reps": 30000,
+  "cpu": 2,
+  "baseline_gate": [
+    2.0,
+    1.0
+  ],
+  "incremental_gate": [
+    1.0,
+    0.5
+  ],
+  "validation": "Frozen choices; every selected optimization CI lower > 0; tail also vs frozen baseline.",
+  "variants": {
+    "original": "original",
+    "pgo": "pgo",
+    "old": "grouped",
+    "tail": "tail"
+  },
+  "v11_equals_pgo": "Executable sections independently checked before timing.",
+  "binary_sha256": {
+    "original": "90d361174d8104cd4a25a9f6f3d39ddb7ceb175e381ab818975a43aa19b893bf",
+    "pgo": "e0be24eb80d4cb730fc55bf3d67d459bd56b9396ba41a25a0bbebeaa10adbbc2",
+    "old": "2a4c25647edea0e1403420cbf6214e3fe38a34d1292f0ca750cf2fa3c8aed101",
+    "tail": "3452e43e0e03bde0fb7d8cc3d2ce392e1a7268e52145a5c3093ab464a0cfcec4"
+  },
+  "data_sha256": {
+    "bcsstk13": "b5e838d0447e9027454d121d64bb086978a6e22c0a85c43cb65cc314b2f3b706",
+    "bcsstk14": "5e33573239e53e6de8c746a6bfc1ec2cda61deab53211dabf15f3e90c5ca3167",
+    "bcsstk17": "8a75e585b73128a382e950533fff0c9842c1d5d8ecaf10a7b6333bf2f1d341a1",
+    "s1rmt3m1": "a5173b8db01948ab574e79df8ce34bbb2982a85185b341ad914ea6f1136d04d2",
+    "s2rmt3m1": "2ea810af1d5d7e0f1c50b48bf864efed53af60b77e8d9c68bbe1b327d84ee8cf",
+    "s3rmt3m1": "f174ffbfe7b7eb3767de71344d1d8db92df03d30dec744e2265fa0b0c867a18a"
+  }
+}

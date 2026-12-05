@@ -1,0 +1,12 @@
+{
+  "candidate_files_verified": 58,
+  "prototype_files_unchanged": 496,
+  "v11_files_unchanged": 209,
+  "holdout_manifest_and_files_unchanged": true,
+  "candidate_archive_verified": true,
+  "paired_rounds_checked": 1656,
+  "timed_program_runs_checked": 6624,
+  "selected_entry_cases": 46,
+  "server_selection_rejected_on_local_cpu": true,
+  "protocol_unchanged_on_both_hosts": true
+}

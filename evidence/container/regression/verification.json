@@ -1,0 +1,123 @@
+{
+  "verified_utc": "2026-12-05T10:52:08.278601+00:00",
+  "cohort": "regression",
+  "manifest_verified": true,
+  "rebuilt_sections_identical": true,
+  "v11_sections_identical_to_pgo": true,
+  "vectors": [
+    {
+      "matrix": "bcsstk13",
+      "all_four_equal": true,
+      "sha256": "df6431b28df1b849fac03bead594ce244ec9e81eaef4f5d57250d64ad70aa6a9"
+    },
+    {
+      "matrix": "bcsstk14",
+      "all_four_equal": true,
+      "sha256": "bee624957ebdab544d93c9936dfea84f9faae104b64a1c65a6ee760a0a98c1c7"
+    },
+    {
+      "matrix": "bcsstk15",
+      "all_four_equal": true,
+      "sha256": "51ed89483f679de5ebb41454ef29045ceb5f7011147e8d9fdc4515eead2176ff"
+    },
+    {
+      "matrix": "bcsstk16",
+      "all_four_equal": true,
+      "sha256": "0c3e1dd525d2ce1a900d7818e6b572fe1ec1852a746ea695439e070a58d8ca12"
+    },
+    {
+      "matrix": "bcsstk17",
+      "all_four_equal": true,
+      "sha256": "49fbeb700f5d0e26b3ca03c23d9a25233c4a6d817c91e1862485905f8bc07c1a"
+    },
+    {
+      "matrix": "bcsstk24",
+      "all_four_equal": true,
+      "sha256": "4ee2a46236bbe160558514387b1c08b7e3d36bdf450cb1e05155ac24c1e54ab0"
+    },
+    {
+      "matrix": "bcsstk27",
+      "all_four_equal": true,
+      "sha256": "66aacea89d21c4145a0d64e1fb2533f4ef46a74f2ca8a77a253e4a33e4874591"
+    },
+    {
+      "matrix": "bcsstk28",
+      "all_four_equal": true,
+      "sha256": "0f0a5aef21aa41fac30b3fe4ea84b77a0611f8b29a00a6f846a67cb1a4f6ab7c"
+    },
+    {
+      "matrix": "msc00726",
+      "all_four_equal": true,
+      "sha256": "316be36546652d9bad5e04d1bd5347581c4475c79569ff241f180cef30629b4a"
+    },
+    {
+      "matrix": "rail2536",
+      "all_four_equal": true,
+      "sha256": "4bdb8aabf389804df8ef8b2bc60a5a39a98f59f9a1e02ed8e864602a85f3810b"
+    },
+    {
+      "matrix": "rail507",
+      "all_four_equal": true,
+      "sha256": "4f464aa20071ae503ba90a94339553a383b01955a13488cb7e6b270004d3141d"
+    },
+    {
+      "matrix": "rail582",
+      "all_four_equal": true,
+      "sha256": "f1b25dc1db2c32a183396d6362ea9cd716342069ab4d9138e485f281468458fe"
+    },
+    {
+      "matrix": "s1rmq4m1",
+      "all_four_equal": true,
+      "sha256": "fccff1f6e091b2227270ca37b9aa36283dc64fd94b591a49982efd8b2f9c8301"
+    },
+    {
+      "matrix": "s1rmt3m1",
+      "all_four_equal": true,
+      "sha256": "de24ff3a5d8e8afae7188c3cc514404b1f65a10985852f0ebcb50fc0bb192a9b"
+    },
+    {
+      "matrix": "s2rmq4m1",
+      "all_four_equal": true,
+      "sha256": "a34065ad7afb96710930782cedcaad0f8c0877860cba9819800f84f77cff06da"
+    },
+    {
+      "matrix": "s2rmt3m1",
+      "all_four_equal": true,
+      "sha256": "fc95846e508b7ba807a299a02e447e240296cfe12591c85fceed48f807b08d88"
+    },
+    {
+      "matrix": "s3rmq4m1",
+      "all_four_equal": true,
+      "sha256": "fd8cd8aeea2f3c5eb29b598dd5089fb48eeae9defb7f7df14f7f04e0d9ab0638"
+    },
+    {
+      "matrix": "s3rmt3m1",
+      "all_four_equal": true,
+      "sha256": "0edbf23faeb7abf5e6ead9332bdda99ccea056723c7a982674a3c16a874680cb"
+    },
+    {
+      "matrix": "s3rmt3m3",
+      "all_four_equal": true,
+      "sha256": "b4543fbe2135d1b7f4e9986407d32032e33cdbfb3f8aef6c22437d42d0468ff1"
+    }
+  ],
+  "safety": {
+    "guard": {
+      "guard_lengths": 4097,
+      "null_empty_rows": true,
+      "zero_rows": true,
+      "special_fp": 8,
+      "hash": "86a6c21c549e9aa0"
+    },
+    "fp": {
+      "floating_cases": 32,
+      "rounding_modes": 4,
+      "output_bits_and_exception_flags_equal": true
+    },
+    "rounding-sentinel": {
+      "cases": 196,
+      "different_from_fma": 196,
+      "separate_rounding_preserved": true
+    }
+  }
+}

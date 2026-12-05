@@ -1,0 +1,14 @@
+{
+  "status": "validated",
+  "validation_scope": "all_selected_optimizations",
+  "needs_review": [],
+  "baseline_needs_review": [],
+  "incremental_needs_review": [],
+  "selected_tail": [],
+  "baseline_only": [
+    "bcsstk13",
+    "bcsstk14",
+    "bcsstk17"
+  ],
+  "frozen_choices_preserved": true
+}

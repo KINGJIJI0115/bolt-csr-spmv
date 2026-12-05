@@ -1,0 +1,63 @@
+{
+  "positive_matches": [
+    "good",
+    "good_swapped_cmp",
+    "good_renamed"
+  ],
+  "negative_cases": {
+    "bad_store": {
+      "not_instrumented": true,
+      "selected_request_rejected": true
+    },
+    "bad_stride": {
+      "not_instrumented": true,
+      "selected_request_rejected": true
+    },
+    "bad_alias": {
+      "not_instrumented": true,
+      "selected_request_rejected": true
+    },
+    "bad_accumulator": {
+      "not_instrumented": true,
+      "selected_request_rejected": true
+    },
+    "bad_liveout": {
+      "not_instrumented": true,
+      "selected_request_rejected": true
+    },
+    "bad_partial_column": {
+      "not_instrumented": true,
+      "selected_request_rejected": true
+    },
+    "bad_flag_loop": {
+      "not_instrumented": true,
+      "selected_request_rejected": true
+    },
+    "bad_signed_branch": {
+      "not_instrumented": true,
+      "selected_request_rejected": true
+    },
+    "bad_unknown_call": {
+      "not_instrumented": true,
+      "selected_request_rejected": true
+    }
+  },
+  "profile_and_option_checks": {
+    "wrong_hash": {
+      "rejected": true,
+      "expected_reason": "input mismatch"
+    },
+    "missing_arithmetic": {
+      "rejected": true,
+      "expected_reason": "explicit arithmetic profile tag"
+    },
+    "option_off": {
+      "rejected": true,
+      "expected_reason": "selected loop not recognized"
+    },
+    "wrong_counts": {
+      "rejected": true,
+      "expected_reason": "inconsistent trip counters"
+    }
+  }
+}

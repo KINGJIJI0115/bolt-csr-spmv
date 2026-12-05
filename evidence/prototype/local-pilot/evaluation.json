@@ -1,0 +1,137 @@
+{
+  "bcsstk13": {
+    "baseline_policy": "old",
+    "new_policy": "old",
+    "baseline_needs_review": false,
+    "incremental_needs_review": false,
+    "review_reasons": [],
+    "incremental_validation": {
+      "gain_pct": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "identical_binary": true
+    },
+    "validation_vs_pgo": {
+      "gain_pct": 26.034945710366074,
+      "ci95": [
+        25.659302147840858,
+        26.425670469892857
+      ]
+    },
+    "needs_review": false
+  },
+  "bcsstk14": {
+    "baseline_policy": "old",
+    "new_policy": "old",
+    "baseline_needs_review": false,
+    "incremental_needs_review": false,
+    "review_reasons": [],
+    "incremental_validation": {
+      "gain_pct": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "identical_binary": true
+    },
+    "validation_vs_pgo": {
+      "gain_pct": 34.212577559813276,
+      "ci95": [
+        33.78178488708983,
+        34.55538153954273
+      ]
+    },
+    "needs_review": false
+  },
+  "bcsstk17": {
+    "baseline_policy": "old",
+    "new_policy": "old",
+    "baseline_needs_review": false,
+    "incremental_needs_review": false,
+    "review_reasons": [],
+    "incremental_validation": {
+      "gain_pct": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "identical_binary": true
+    },
+    "validation_vs_pgo": {
+      "gain_pct": 9.309180947261941,
+      "ci95": [
+        8.16130540221397,
+        10.441707723451222
+      ]
+    },
+    "needs_review": false
+  },
+  "s1rmt3m1": {
+    "baseline_policy": "pgo",
+    "new_policy": "tail",
+    "baseline_needs_review": false,
+    "incremental_needs_review": false,
+    "review_reasons": [],
+    "incremental_validation": {
+      "gain_pct": 7.021992228347451,
+      "ci95": [
+        6.27750812978074,
+        7.686618631873909
+      ]
+    },
+    "validation_vs_pgo": {
+      "gain_pct": 7.021992228347451,
+      "ci95": [
+        6.27750812978074,
+        7.686618631873909
+      ]
+    },
+    "needs_review": false
+  },
+  "s2rmt3m1": {
+    "baseline_policy": "old",
+    "new_policy": "tail",
+    "baseline_needs_review": false,
+    "incremental_needs_review": false,
+    "review_reasons": [],
+    "incremental_validation": {
+      "gain_pct": 5.086535415741144,
+      "ci95": [
+        4.012198486452445,
+        5.965638678195928
+      ]
+    },
+    "validation_vs_pgo": {
+      "gain_pct": 7.3035274912299215,
+      "ci95": [
+        6.641056292326231,
+        8.02536379551958
+      ]
+    },
+    "needs_review": false
+  },
+  "s3rmt3m1": {
+    "baseline_policy": "old",
+    "new_policy": "tail",
+    "baseline_needs_review": false,
+    "incremental_needs_review": false,
+    "review_reasons": [],
+    "incremental_validation": {
+      "gain_pct": 5.464549874257618,
+      "ci95": [
+        4.397631547075886,
+        6.4308376280932
+      ]
+    },
+    "validation_vs_pgo": {
+      "gain_pct": 6.335480590357667,
+      "ci95": [
+        5.277147665806647,
+        7.3294976383353365
+      ]
+    },
+    "needs_review": false
+  }
+}

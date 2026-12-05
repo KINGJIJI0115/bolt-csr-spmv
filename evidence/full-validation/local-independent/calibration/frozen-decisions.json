@@ -1,0 +1,22 @@
+{
+  "bcsstk29": {
+    "baseline_policy": "old",
+    "new_policy": "old",
+    "selection_reason": "two_calibration_batches"
+  },
+  "bcsstk34": {
+    "baseline_policy": "old",
+    "new_policy": "old",
+    "selection_reason": "two_calibration_batches"
+  },
+  "bcsstk35": {
+    "baseline_policy": "old",
+    "new_policy": "old",
+    "selection_reason": "two_calibration_batches"
+  },
+  "bcsstk36": {
+    "baseline_policy": "old",
+    "new_policy": "tail",
+    "selection_reason": "two_calibration_batches"
+  }
+}

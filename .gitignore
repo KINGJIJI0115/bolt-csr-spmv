@@ -1,19 +1,5 @@
-# Large reproduction assets live in GitHub Release attachments.
-*.zip
-*.tar.gz
-*.partial
-*.csr
-*.y
-*.so
+results/
 __pycache__/
 *.pyc
-results/
-frozen/llvm-bolt
-frozen/o3
-frozen/pgo
-frozen/old
-frozen/tail
-tests/fp/original
-tests/fp/tail
-tests/guard/original
-tests/guard/tail
+*.csr
+*.docker.tar.gz

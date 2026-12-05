@@ -1,0 +1,14 @@
+Verified independent 4 matrix vectors, rebuilding and safety
+a bcsstk29 grouped 11.676 tail 12.123
+a bcsstk34 grouped 19.659 tail 19.957
+a bcsstk35 grouped 1.952 tail 5.842
+a bcsstk36 grouped 3.631 tail 7.319
+b bcsstk29 grouped 11.989 tail 12.408
+b bcsstk34 grouped 19.735 tail 20.21
+b bcsstk35 grouped 4.539 tail 7.526
+b bcsstk36 grouped 3.296 tail 6.134
+validation bcsstk29 grouped 12.194 tail 11.95
+validation bcsstk34 grouped 20.129 tail 20.293
+validation bcsstk35 grouped 6.915 tail 7.891
+validation bcsstk36 grouped 4.367 tail 6.757
+{"status": "validated", "validation_scope": "all_selected_optimizations", "needs_review": [], "baseline_needs_review": [], "incremental_needs_review": [], "selected_tail": ["bcsstk35", "bcsstk36"], "baseline_only": [], "frozen_choices_preserved": true, "structurally_rejected": [], "cohort": "independent", "selected_grouped": ["bcsstk29", "bcsstk34"]}

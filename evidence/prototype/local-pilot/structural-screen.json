@@ -1,0 +1,50 @@
+[
+  {
+    "matrix": "bcsstk13",
+    "median": 36.0,
+    "p99": 92.0,
+    "long_fraction": 0.9510733899151274,
+    "vector_bytes": 16024,
+    "eligible": true
+  },
+  {
+    "matrix": "bcsstk14",
+    "median": 37.0,
+    "p99": 48.0,
+    "long_fraction": 0.9723145071982281,
+    "vector_bytes": 14448,
+    "eligible": true
+  },
+  {
+    "matrix": "bcsstk17",
+    "median": 45.0,
+    "p99": 60.0,
+    "long_fraction": 0.8907417532349189,
+    "vector_bytes": 87792,
+    "eligible": true
+  },
+  {
+    "matrix": "s1rmt3m1",
+    "median": 42.0,
+    "p99": 42.0,
+    "long_fraction": 0.9979959919839679,
+    "vector_bytes": 43912,
+    "eligible": true
+  },
+  {
+    "matrix": "s2rmt3m1",
+    "median": 42.0,
+    "p99": 42.0,
+    "long_fraction": 0.9979959919839679,
+    "vector_bytes": 43912,
+    "eligible": true
+  },
+  {
+    "matrix": "s3rmt3m1",
+    "median": 42.0,
+    "p99": 42.0,
+    "long_fraction": 0.9979959919839679,
+    "vector_bytes": 43912,
+    "eligible": true
+  }
+]

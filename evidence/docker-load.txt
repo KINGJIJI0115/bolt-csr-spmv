@@ -1,0 +1,2 @@
+Loaded image: bolt-csr-spmv:1.2.0-rc1
+Loaded image: bolt-modulo-course:20261105-v3

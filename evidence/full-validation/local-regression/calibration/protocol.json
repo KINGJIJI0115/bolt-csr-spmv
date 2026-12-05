@@ -1,0 +1,87 @@
+{
+  "version": "nonfused-full-v1",
+  "stage_seeds": {
+    "a": 86028121,
+    "b": 104395301,
+    "validation": 122949829
+  },
+  "rounds": 12,
+  "target_seconds": 0.25,
+  "max_reps": 30000,
+  "baseline_gate": [
+    2.0,
+    1.0
+  ],
+  "incremental_gate": [
+    1.0,
+    0.5
+  ],
+  "structural_gate": {
+    "median_min": 24,
+    "median_max": 64,
+    "p99_max": 128,
+    "long_threshold": 16,
+    "long_fraction_min": 0.8,
+    "vector_bytes_max": 262144
+  },
+  "bootstrap_samples": 4000,
+  "bootstrap_seed": 8128,
+  "validation": "all selected gains lower CI > 0; tail also vs frozen baseline",
+  "excluded_policy": "pgo; still measure all candidates as fixed diagnostics",
+  "original": "GCC -O3 scalar kernel, default ISA, separate multiply and add",
+  "old": "new non-fused grouping, not the old FMA executable",
+  "tail": "new non-fused grouping with tail peeling",
+  "v11": "executable sections identical to pgo for this input",
+  "created_utc": "2026-12-05T10:23:13.003184+00:00",
+  "cohort": "regression",
+  "matrices": [
+    "bcsstk13",
+    "bcsstk14",
+    "bcsstk15",
+    "bcsstk16",
+    "bcsstk17",
+    "bcsstk24",
+    "bcsstk27",
+    "bcsstk28",
+    "msc00726",
+    "rail2536",
+    "rail507",
+    "rail582",
+    "s1rmq4m1",
+    "s1rmt3m1",
+    "s2rmq4m1",
+    "s2rmt3m1",
+    "s3rmq4m1",
+    "s3rmt3m1",
+    "s3rmt3m3"
+  ],
+  "cpu": 2,
+  "candidate_sha256": "699109c52788e8c8aa3c3de687b99c0843de49eef0c6f0dd059dad17301bbbf8",
+  "binary_sha256": {
+    "original": "90d361174d8104cd4a25a9f6f3d39ddb7ceb175e381ab818975a43aa19b893bf",
+    "pgo": "bdee2019f4030f4b95e7cb314245e288a20cd0cbe62eb78ce447ef0c80bb287d",
+    "old": "19416eead8dad1cce65621a30d94ac6b83b4c5f05bc880b58478e46e6eb2756b",
+    "tail": "6909e44c4577d9932965f5e1f97b0835d0fdbf7d45e1715e1301ab7a6964f88b"
+  },
+  "data_sha256": {
+    "bcsstk13": "b5e838d0447e9027454d121d64bb086978a6e22c0a85c43cb65cc314b2f3b706",
+    "bcsstk14": "5e33573239e53e6de8c746a6bfc1ec2cda61deab53211dabf15f3e90c5ca3167",
+    "bcsstk15": "bd5c666492717576bed3fc053d1476668c9684c0b7274d565c69a1dc5fa7c35f",
+    "bcsstk16": "cce8a57f92831aa858ba0e0d32b174b7f6cee2f7f3aba6ffd7b30bad39e3dbdf",
+    "bcsstk17": "8a75e585b73128a382e950533fff0c9842c1d5d8ecaf10a7b6333bf2f1d341a1",
+    "bcsstk24": "70da6a93cbabcda286a50aab40abe8620d01593e0bc567464f70114cb5f22249",
+    "bcsstk27": "c342071a5e5c8a26863b2c7b077ca529b1806d566ced38e57196bcd3bf5ff67c",
+    "bcsstk28": "81e7a5b9ff6563fcedb65212554013cf682b3a78087f85c1e954bcb86c3dacb5",
+    "msc00726": "6dc46807137cd6327aa3a328064c8b78a45022822c60f4e1fd6beff9b1e1ba0a",
+    "rail2536": "bb1abae461952b7f571dd4874508c271928cf47ac025b5290b905d3848dc453d",
+    "rail507": "4ca9c5699d9fc286b95aef4dca4492f70144f16c2636e6107bf005a03e824efa",
+    "rail582": "bd005986c5418d879766f64b68f50583125fe0d8968692a54d9bba0e3096eea4",
+    "s1rmq4m1": "509049b3fe49065b4674d4a34c50fd270fa29f6c924600de798fefb6fc0afbbc",
+    "s1rmt3m1": "a5173b8db01948ab574e79df8ce34bbb2982a85185b341ad914ea6f1136d04d2",
+    "s2rmq4m1": "663fda3aa7dda49958258d21fad94d3319ee4df138c6e648fe46bcea41d5e4b6",
+    "s2rmt3m1": "2ea810af1d5d7e0f1c50b48bf864efed53af60b77e8d9c68bbe1b327d84ee8cf",
+    "s3rmq4m1": "a76b28aca5ab00e448b1fbc0bb53c8969cc9ce3c49185ce5ca2786974c913b59",
+    "s3rmt3m1": "f174ffbfe7b7eb3767de71344d1d8db92df03d30dec744e2265fa0b0c867a18a",
+    "s3rmt3m3": "148ff511c3e71a7c2f5fd26abc01abbf870f6ef2db65bb41cd62615b073688ea"
+  }
+}

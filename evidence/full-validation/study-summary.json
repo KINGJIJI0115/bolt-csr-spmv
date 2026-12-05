@@ -1,0 +1,120 @@
+{
+  "completed_utc": "2026-12-05T10:38:04.771181+00:00",
+  "cohorts": {
+    "local-regression": {
+      "status": "validated",
+      "needs_review": [],
+      "baseline_needs_review": [],
+      "incremental_needs_review": [],
+      "selected_grouped": [
+        "bcsstk13",
+        "bcsstk14",
+        "bcsstk15",
+        "bcsstk24",
+        "bcsstk27",
+        "msc00726"
+      ],
+      "selected_tail": [
+        "bcsstk16",
+        "bcsstk17",
+        "bcsstk28",
+        "s1rmt3m1",
+        "s2rmt3m1",
+        "s3rmt3m1",
+        "s3rmt3m3"
+      ],
+      "baseline_only": [
+        "rail2536",
+        "rail507",
+        "rail582",
+        "s1rmq4m1",
+        "s2rmq4m1",
+        "s3rmq4m1"
+      ],
+      "structurally_rejected": [
+        "rail2536",
+        "rail507",
+        "rail582"
+      ]
+    },
+    "server-regression": {
+      "status": "validated",
+      "needs_review": [],
+      "baseline_needs_review": [],
+      "incremental_needs_review": [],
+      "selected_grouped": [
+        "bcsstk15",
+        "msc00726",
+        "s1rmt3m1",
+        "s2rmt3m1",
+        "s3rmt3m1",
+        "s3rmt3m3"
+      ],
+      "selected_tail": [
+        "bcsstk16",
+        "bcsstk17",
+        "bcsstk27"
+      ],
+      "baseline_only": [
+        "bcsstk13",
+        "bcsstk14",
+        "bcsstk24",
+        "bcsstk28",
+        "rail2536",
+        "rail507",
+        "rail582",
+        "s1rmq4m1",
+        "s2rmq4m1",
+        "s3rmq4m1"
+      ],
+      "structurally_rejected": [
+        "rail2536",
+        "rail507",
+        "rail582"
+      ]
+    },
+    "local-independent": {
+      "status": "validated",
+      "needs_review": [],
+      "baseline_needs_review": [],
+      "incremental_needs_review": [],
+      "selected_grouped": [
+        "bcsstk29",
+        "bcsstk34",
+        "bcsstk35"
+      ],
+      "selected_tail": [
+        "bcsstk36"
+      ],
+      "baseline_only": [],
+      "structurally_rejected": []
+    },
+    "server-independent": {
+      "status": "validated",
+      "needs_review": [],
+      "baseline_needs_review": [],
+      "incremental_needs_review": [],
+      "selected_grouped": [
+        "bcsstk34"
+      ],
+      "selected_tail": [],
+      "baseline_only": [
+        "bcsstk29",
+        "bcsstk35",
+        "bcsstk36"
+      ],
+      "structurally_rejected": []
+    }
+  },
+  "independent_any_machine": [
+    "bcsstk29",
+    "bcsstk34",
+    "bcsstk35",
+    "bcsstk36"
+  ],
+  "independent_both_machines": [
+    "bcsstk34"
+  ],
+  "needs_review": {},
+  "candidate_manifest_sha256": "699109c52788e8c8aa3c3de687b99c0843de49eef0c6f0dd059dad17301bbbf8"
+}

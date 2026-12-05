@@ -1,0 +1,34 @@
+[
+  [
+    "gcc",
+    "-O3",
+    "-g",
+    "-fno-pie",
+    "-c",
+    "/mnt/d/\u7cfb\u7edf\u4f18\u5316/output/prefetch-indirect-pilot/tail-peel-20261127/v1.1.0-rc1/frozen/csr_kernel.c",
+    "-o",
+    "/home/jiji/prefetch-indirect-pilot/v12-mul-add-20261205/O3/kernel.o"
+  ],
+  [
+    "gcc",
+    "-O2",
+    "-g",
+    "-fno-pie",
+    "-frounding-math",
+    "-ffp-contract=off",
+    "-c",
+    "/mnt/d/\u7cfb\u7edf\u4f18\u5316/output/prefetch-indirect-pilot/v1.2-pilot-20261205/mul-add-prototype/src/driver.c",
+    "-o",
+    "/home/jiji/prefetch-indirect-pilot/v12-mul-add-20261205/O3/driver.o"
+  ],
+  [
+    "gcc",
+    "-no-pie",
+    "-Wl,--emit-relocs",
+    "/home/jiji/prefetch-indirect-pilot/v12-mul-add-20261205/O3/kernel.o",
+    "/home/jiji/prefetch-indirect-pilot/v12-mul-add-20261205/O3/driver.o",
+    "-lm",
+    "-o",
+    "/home/jiji/prefetch-indirect-pilot/v12-mul-add-20261205/O3/original"
+  ]
+]

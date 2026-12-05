@@ -1,0 +1,97 @@
+{
+  "bcsstk29": {
+    "baseline_policy": "old",
+    "new_policy": "old",
+    "selection_reason": "two_calibration_batches",
+    "baseline_needs_review": false,
+    "incremental_needs_review": false,
+    "review_reasons": [],
+    "incremental_validation": {
+      "gain_pct": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "identical_binary": true
+    },
+    "validation_vs_pgo": {
+      "gain_pct": 11.948773069685693,
+      "ci95": [
+        11.038472440999513,
+        12.882743323147094
+      ]
+    },
+    "needs_review": false
+  },
+  "bcsstk34": {
+    "baseline_policy": "old",
+    "new_policy": "old",
+    "selection_reason": "two_calibration_batches",
+    "baseline_needs_review": false,
+    "incremental_needs_review": false,
+    "review_reasons": [],
+    "incremental_validation": {
+      "gain_pct": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "identical_binary": true
+    },
+    "validation_vs_pgo": {
+      "gain_pct": 20.156541750185863,
+      "ci95": [
+        19.943188860660022,
+        20.397691120663996
+      ]
+    },
+    "needs_review": false
+  },
+  "bcsstk35": {
+    "baseline_policy": "old",
+    "new_policy": "old",
+    "selection_reason": "two_calibration_batches",
+    "baseline_needs_review": false,
+    "incremental_needs_review": false,
+    "review_reasons": [],
+    "incremental_validation": {
+      "gain_pct": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "identical_binary": true
+    },
+    "validation_vs_pgo": {
+      "gain_pct": 5.345949261576988,
+      "ci95": [
+        3.6177690727972944,
+        7.044809407280017
+      ]
+    },
+    "needs_review": false
+  },
+  "bcsstk36": {
+    "baseline_policy": "old",
+    "new_policy": "tail",
+    "selection_reason": "two_calibration_batches",
+    "baseline_needs_review": false,
+    "incremental_needs_review": false,
+    "review_reasons": [],
+    "incremental_validation": {
+      "gain_pct": 2.276253915173021,
+      "ci95": [
+        0.9700357529789372,
+        3.4487724889321614
+      ]
+    },
+    "validation_vs_pgo": {
+      "gain_pct": 7.970647267728481,
+      "ci95": [
+        6.435305228175148,
+        9.366816857834836
+      ]
+    },
+    "needs_review": false
+  }
+}

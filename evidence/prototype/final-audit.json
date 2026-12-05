@@ -1,0 +1,7 @@
+{
+  "patch_applies_to_v11": true,
+  "llvm_style_header": true,
+  "options_accepted_and_rebuild_matches": true,
+  "archived_tool_matches_tested_tool": true,
+  "both_hosts_used_archived_binaries": true
+}

@@ -1,18 +1,32 @@
-# 仓库与完整附件内容对照
+# 文件索引
 
-| 内容类别 | 精简 GitHub 仓库 | Release 完整 ZIP（`v1.1.0`） |
-| :--- | :---: | :---: |
-| 设计文档、变更说明、完整 patch 与复现脚本 | 包含 | 包含 |
-| BOLT 优化源码（`frozen/GroupedFmaLoop.h`、`BinaryPassManager.cpp`）、测试内核与训练工具 | 包含 | 包含 |
-| 安全性测试 C 源码（`tests/fp/fp_guard.c`、`tests/guard/guard.c`） | 包含 | 包含 |
-| `v1.1.0` 两机与容器实验 JSON、`tail.asm` 及 `v1.0.0-reference` 全部历史实验记录 | 包含 | 包含 |
-| 19 个 CSR 测试矩阵、预构建 Docker 镜像归档、冻结 `llvm-bolt` 及测试 ELF 可执行文件 | 不放入 Git 历史 | 全部包含 |
-| 二进制输出向量（`*.y`）、Python 缓存与本地研发目录 | 不包含 | 仅原清单内交付项 |
+| 路径 | 内容 |
+|---|---|
+| `README.md` | 项目入口和结果速览 |
+| `设计文档.md` | 课程报告主体 |
+| `复现说明.md` | 离线加载、自动校准、固定审查和 BOLT 命令 |
+| `grouped-scalar-loop.patch` | 从固定 LLVM 基线出发的完整补丁 |
+| `mul-add-on-v1.1.patch` | 本轮相对 v1.1 的开发增量 |
+| `src/` | pass 完整源码、识别器源片段、内核及正确性驱动 |
+| `frozen/` | 已验证 BOLT、原始程序、各个候选和 Profile |
+| `data/regression/` | 19 个回归矩阵 |
+| `data/independent/` | 4 个独立矩阵 |
+| `tests/` | 边界、特殊浮点和融合差异测试程序 |
+| `scripts/run.py` | 默认校准、正确性检查和所选程序入口 |
+| `scripts/fixed.py` | 全部固定候选的独立比较入口 |
+| `scripts/test_*.py` | 18 项验收和流程测试 |
+| `docs/两机完整实验结果.md`、`docs/回归固定对照.md` | 正式实验汇总和所有固定候选结果 |
+| `docs/容器验收记录.md` | 本次交付的容器检查与完整验收状态 |
+| `evidence/full-validation/` | 本机和服务器的原始逐轮数据与复查记录 |
+| `evidence/prototype/` | 原型阶段的安全与正确性证据 |
+| `evidence/container/` | 本次容器运行的原始输出、选择与复查记录 |
+| `evidence/data-sources/` | 原有矩阵来源记录 |
+| `independent-source-manifest.json` | 新增独立矩阵来源、转换方法与哈希 |
+| `content-manifest.json` | 冻结运行核心的 58 个文件哈希 |
+| `SHA256SUMS.txt` | 完整交付目录校验清单 |
+| `交付核验.json`、`docker-manifest.json` | 打包和镜像身份记录 |
+| `bolt-csr-spmv-v1.2.0-rc1.docker.tar.gz` | 可离线加载的镜像归档 |
 
-## 校验说明
+`docs/设计与安全说明.md` 和 `docs/两机小规模验证结果.md` 保留原型阶段记录，其中的后续计划描述当时状态；当前交付状态以本目录的核验记录为准。原始实验中的 `old` 字段在 v1.2 非融合试验中表示分组候选。
 
-- 精简仓库根目录的 `REPOSITORY-SHA256SUMS.txt` 校验本仓库内全部文本、源码与实验记录文件（清单不校验自身）。
-- `manifests/DELIVERY-SHA256SUMS.txt` 与 `manifests/delivery-content-manifest.json` 是完整交付包校验清单的归档副本；校验下载并解压后的完整交付目录时，请在解压目录 `v1.1.0-rc1/` 内运行 `sha256sum -c SHA256SUMS.txt`。
-- `evidence/` 中保留了部分历史实验脚本用于完整溯源；正式便携复现请使用完整交付包中的 `scripts/run.py` 及预构建 Docker 镜像。
-
-- `manifests/RELEASE-WRAPPER-SHA256SUMS.txt` 是完整 ZIP 根目录发布说明的校验清单副本。运行包内部清单保持原样。
+轻量 GitHub 目录保留源码、文档和文本实验数据，完整包另含可执行文件、矩阵和镜像。
