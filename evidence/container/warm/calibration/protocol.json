@@ -1,0 +1,77 @@
+{
+  "schema": "csr-calibration-key-v1",
+  "machine": {
+    "cpu": 2,
+    "processor": {
+      "vendor_id": "GenuineIntel",
+      "cpu family": "6",
+      "model": "198",
+      "model name": "Intel(R) Core(TM) Ultra 9 275HX",
+      "stepping": "2",
+      "microcode": "0xffffffff",
+      "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid tsc_known_freq pni pclmulqdq vmx ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves avx_vnni vnmi umip waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize ibt flush_l1d arch_capabilities"
+    },
+    "hostname": "bolt-csr-v13",
+    "kernel": "6.18.33.2-microsoft-standard-WSL2",
+    "architecture": "x86_64",
+    "python": "3.10.12",
+    "topology/thread_siblings_list": "2",
+    "cpufreq/scaling_governor": "unavailable",
+    "cpufreq/scaling_min_freq": "unavailable",
+    "cpufreq/scaling_max_freq": "unavailable",
+    "host_id_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "policy": {
+    "version": "tiered-cache-v13-1",
+    "stage_seeds": {
+      "a": 86028121,
+      "b": 104395301,
+      "validation": 122949829
+    },
+    "rounds": 12,
+    "target_seconds": 0.25,
+    "max_reps": 30000,
+    "baseline_gate": [
+      2.0,
+      1.0
+    ],
+    "incremental_gate": [
+      1.0,
+      0.5
+    ],
+    "structural_gate": {
+      "median_min": 24,
+      "median_max": 64,
+      "p99_max": 128,
+      "long_threshold": 16,
+      "long_fraction_min": 0.8,
+      "vector_bytes_max": 262144
+    },
+    "bootstrap_samples": 4000,
+    "bootstrap_seed": 8128,
+    "validation": "all selected gains lower CI > 0; tail also vs frozen baseline",
+    "excluded_policy": "valid CSR outside priority thresholds receives the same calibration gates",
+    "original": "GCC -O3 scalar kernel, default ISA, separate multiply and add",
+    "old": "new non-fused grouping, not the old FMA executable",
+    "tail": "new non-fused grouping with tail peeling",
+    "v11": "executable sections identical to pgo for this input",
+    "candidate_policy": "dispatch is experimental and excluded from default selection",
+    "cache_policy": "reuse only an intact independently validated result with every fingerprint equal"
+  },
+  "binaries": {
+    "original": "90d361174d8104cd4a25a9f6f3d39ddb7ceb175e381ab818975a43aa19b893bf",
+    "pgo": "fc95537f297ff4d46b39bd9cca17001f1823031f3783bffd47208210b3aeb2d4",
+    "old": "5f6163b1a53d50497c0889e5420709fb0066d7e10b770dbd27b53a49c0559ef8",
+    "tail": "c83a771a089bb610cc5fb021daf1161daaaf0f615d7fee3cfd3b5bcfe7c4ae04"
+  },
+  "tool": "255fa36fb4b2bf1df15a45e7553400387fcc268a6b2027dc31450670c870e2cc",
+  "profiles": {
+    "selected.json": "e4d4489dc1ffcc556537460f70c732672780e46234c4aa6e183e597558de40e4",
+    "branch.fdata": "ca1f3b83d0dc01e84eac4a0210d760353eff082550381b90fc3c7c7c93249af1"
+  },
+  "implementation": {
+    "workflow.py": "ab311fca5138720c566f210f4355ad55225e71b4af343017c492e58618ea048b",
+    "calibration.py": "d51b5c7b60e2812d1b4647a279b3045a6de4cb38e51f0cdd79e46b8e3ce9010b",
+    "acceptance.py": "e8e40125e03c59269b903fdf3401c950fbd8a9421a6ff19e00dde0e86383b97a"
+  }
+}

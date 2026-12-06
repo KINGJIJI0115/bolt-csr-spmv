@@ -432,12 +432,14 @@ namespace bolt {
 class IndirectLoopPrefetch : public BinaryFunctionPass {
   std::string Mode, Profile;
   bool PeelTail;
+  bool DispatchTail;
   bool EnableMulAdd;
 
 public:
   explicit IndirectLoopPrefetch(std::string M, std::string P, bool Peel = false,
-                                bool Enable = false)
-      : BinaryFunctionPass(false), Mode(M), Profile(P), PeelTail(Peel),
+                                bool Enable = false, bool Dispatch = false)
+      : BinaryFunctionPass(false), Mode(M), Profile(P),
+        PeelTail(Peel || Dispatch), DispatchTail(Dispatch),
         EnableMulAdd(Enable) {}
   const char *getName() const override { return "bounded-indirect-loop"; }
   Error runOnFunctions(BinaryContext &BC) override {
@@ -594,9 +596,18 @@ public:
         };
         auto *Plain = make(), *Body = make();
         BinaryBasicBlock *Tail[4] = {nullptr, nullptr, nullptr, nullptr};
-        if (PeelTail)
+        BinaryBasicBlock *Dispatch4 = nullptr, *Dispatch2 = nullptr,
+                         *DispatchEqual2 = nullptr;
+        if (DispatchTail) {
+          Dispatch4 = make();
+          Dispatch2 = make();
+          DispatchEqual2 = make();
+          for (int K = 3; K >= 0; --K)
+            Tail[K] = make();
+        } else if (PeelTail) {
           for (auto &X : Tail)
             X = make();
+        }
         Plain->setAlignment(16);
         Plain->setAlignmentMaxBytes(15);
         Body->setAlignment(16);
@@ -645,8 +656,24 @@ public:
         emit(Body, {0x48, 0x29, 0xc2});
         emit(Body, {0x48, 0x81, 0xfa, 0x4, 0x0, 0x0, 0x0});
         branch(Body, Body, 7);
-        branch(Body, PeelTail ? Tail[0] : Plain);
-        if (PeelTail)
+        branch(Body, DispatchTail ? Dispatch4 : (PeelTail ? Tail[0] : Plain));
+        if (DispatchTail) {
+          // The preceding cmp rem, 4 is still live after ja Body.
+          branch(Dispatch4, Tail[3], 4);
+          branch(Dispatch4, Dispatch2);
+          emit(Dispatch2, {0x48, 0x81, 0xfa, 0x2, 0, 0, 0});
+          branch(Dispatch2, Tail[0], 2);
+          branch(Dispatch2, DispatchEqual2);
+          branch(DispatchEqual2, Tail[1], 4);
+          branch(DispatchEqual2, Tail[2]);
+          for (unsigned K = 0; K < 4; ++K) {
+            // All paths finish with the original compare and last-column value.
+            const unsigned End = Shape.CompareIndex + (K == 0);
+            for (unsigned J = 0; J < End; ++J)
+              Tail[K]->addInstruction(Original[J]);
+            branch(Tail[K], K == 0 ? Exit : Tail[K - 1]);
+          }
+        } else if (PeelTail)
           for (unsigned K = 0; K < 4; ++K) {
             for (unsigned J = 0; J <= Shape.CompareIndex; ++J)
               Tail[K]->addInstruction(Original[J]);
@@ -667,7 +694,27 @@ public:
         edge(B, Plain, N - L);
         edge(B, Body, L);
         edge(Body, Body, P / 4 - L);
-        if (PeelTail) {
+        if (DispatchTail) {
+          edge(Body, Dispatch4, L);
+          Dispatch4->setExecutionCount(L);
+          edge(Dispatch4, Tail[3], H[3]);
+          edge(Dispatch4, Dispatch2, L - H[3]);
+          Dispatch2->setExecutionCount(L - H[3]);
+          edge(Dispatch2, Tail[0], H[0]);
+          edge(Dispatch2, DispatchEqual2, H[1] + H[2]);
+          DispatchEqual2->setExecutionCount(H[1] + H[2]);
+          edge(DispatchEqual2, Tail[1], H[1]);
+          edge(DispatchEqual2, Tail[2], H[2]);
+          uint64_t Running = 0;
+          for (int K = 3; K >= 0; --K) {
+            Running += H[K];
+            Tail[K]->setExecutionCount(Running);
+            edge(Tail[K], K == 0 ? Exit : Tail[K - 1], Running);
+          }
+          Plain->setExecutionCount(T - TailI);
+          edge(Plain, Plain, T - TailI - (N - L));
+          edge(Plain, Exit, N - L);
+        } else if (PeelTail) {
           edge(Body, Tail[0], L);
           Plain->setExecutionCount(T - TailI);
           edge(Plain, Plain, T - TailI - (N - L));

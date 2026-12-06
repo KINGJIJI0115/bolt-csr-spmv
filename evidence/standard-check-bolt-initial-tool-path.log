@@ -1,0 +1,917 @@
+ninja: Entering directory `/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-build'
+[1/138] Creating directories for 'bolt_rt'
+[2/138] No download step for 'bolt_rt'
+[3/138] No update step for 'bolt_rt'
+[4/138] No patch step for 'bolt_rt'
+[5/138] Performing configure step for 'bolt_rt'
+CMake Warning (dev) at /usr/share/cmake-3.22/Modules/GNUInstallDirs.cmake:239 (message):
+  Unable to determine default CMAKE_INSTALL_LIBDIR directory because no
+  target architecture is known.  Please enable at least one language before
+  including GNUInstallDirs.
+Call Stack (most recent call first):
+  CMakeLists.txt:4 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Looking for include file elf.h
+-- Looking for include file elf.h - found
+-- Configuring done
+-- Generating done
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    LLVM_LIBRARY_DIR
+
+
+-- Build files have been written to: /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-build/bolt_rt-bins
+[6/138] Performing build step for 'bolt_rt'
+[1/4] Building CXX object CMakeFiles/bolt_rt_hugify.dir/hugify.cpp.o
+[2/4] Linking CXX static library lib/libbolt_rt_hugify.a
+[3/4] Building CXX object CMakeFiles/bolt_rt_instr.dir/instr.cpp.o
+[4/4] Linking CXX static library lib/libbolt_rt_instr.a
+[7/138] No install step for 'bolt_rt'
+[8/138] Completed 'bolt_rt'
+[9/138] Building X86GenMnemonicTables.inc...
+[10/138] Building X86GenRegisterInfo.inc...
+[11/138] Building X86GenInstrInfo.inc...
+[12/138] Generating VCSVersion.inc
+[13/138] Building X86GenSubtargetInfo.inc...
+[14/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/AddressMap.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Core/AddressMap.cpp:10:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[15/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/BinaryBasicBlock.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Core/BinaryBasicBlock.cpp:14:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[16/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/BinaryData.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Core/BinaryData.cpp:14:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[17/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/BinaryContext.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Core/BinaryContext.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[18/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/BinaryEmitter.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Core/BinaryEmitter.cpp:15:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[19/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/BinaryFunctionCallGraph.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunctionCallGraph.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Core/BinaryFunctionCallGraph.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[20/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/BinaryFunctionProfile.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Core/BinaryFunctionProfile.cpp:15:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[21/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/BinaryFunction.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Core/BinaryFunction.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[22/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/BinarySection.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Core/BinarySection.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[23/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/CallGraph.cpp.o
+[24/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/BranchLivenessInfo.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Core/BranchLivenessInfo.cpp:11:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[25/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/CallGraphWalker.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunctionCallGraph.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Core/CallGraphWalker.cpp:14:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[26/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/DebugData.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Core/DebugData.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[27/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/DebugNames.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugNames.h:17,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Core/DebugNames.cpp:9:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[28/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/DIEBuilder.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DIEBuilder.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Core/DIEBuilder.cpp:9:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[29/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/DynoStats.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Core/DynoStats.cpp:15:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[30/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/FunctionLayout.cpp.o
+[31/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/Exceptions.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Core/Exceptions.cpp:16:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[32/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/GDBIndex.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/GDBIndex.h:17,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Core/GDBIndex.cpp:9:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[33/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/HashUtilities.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/HashUtilities.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Core/HashUtilities.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[34/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/JumpTable.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Core/JumpTable.cpp:14:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[35/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/MCPlusBuilder.cpp.o
+[36/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/MCInstUtils.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Core/MCInstUtils.cpp:11:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[37/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/Relocation.cpp.o
+[38/138] Building CXX object lib/Core/CMakeFiles/LLVMBOLTCore.dir/ParallelUtilities.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Core/ParallelUtilities.cpp:14:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[39/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/AArch64RelaxationPass.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/AArch64RelaxationPass.h:21,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/AArch64RelaxationPass.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[40/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/Aligner.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/Aligner.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/Aligner.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[41/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/AllocCombiner.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/AllocCombiner.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/AllocCombiner.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[42/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/AsmDump.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/AsmDump.h:17,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/AsmDump.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[43/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/BinaryPasses.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/BinaryPasses.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[44/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/BranchLivenessUtils.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/BranchLivenessUtils.cpp:10:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[45/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/CMOVConversion.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/CMOVConversion.h:32,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/CMOVConversion.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[46/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/CacheMetrics.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/CacheMetrics.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/CacheMetrics.cpp:14:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[47/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/DataflowAnalysis.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/DataflowAnalysis.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/DataflowAnalysis.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[48/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/DataflowInfoManager.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/DataflowAnalysis.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/DominatorAnalysis.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/DataflowInfoManager.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/DataflowInfoManager.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[49/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/FrameAnalysis.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/DataflowAnalysis.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/StackPointerTracking.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/FrameAnalysis.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/FrameAnalysis.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[50/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/FrameOptimizer.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/FrameOptimizer.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/FrameOptimizer.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[51/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/FixRelaxationPass.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/FixRelaxationPass.h:19,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/FixRelaxationPass.cpp:9:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[52/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/HFSort.cpp.o
+[53/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/FixRISCVCallsPass.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/FixRISCVCallsPass.h:21,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/FixRISCVCallsPass.cpp:9:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[54/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/Hugify.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/Hugify.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/Hugify.cpp:9:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[55/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/IdenticalCodeFolding.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/IdenticalCodeFolding.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/IdenticalCodeFolding.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[56/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/IndirectCallPromotion.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/IndirectCallPromotion.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/IndirectCallPromotion.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[57/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/Inliner.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/Inliner.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/Inliner.cpp:27:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[58/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/Instrumentation.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/Instrumentation.h:20,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/Instrumentation.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[59/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/JTFootprintReduction.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/JTFootprintReduction.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/JTFootprintReduction.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[60/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/LoopInversionPass.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/LoopInversionPass.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/LoopInversionPass.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[61/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/LongJmp.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/LongJmp.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/LongJmp.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[62/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/LivenessAnalysis.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/DataflowAnalysis.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/LivenessAnalysis.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/LivenessAnalysis.cpp:9:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[63/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/MCF.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/MCF.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/MCF.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[64/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/PatchEntries.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/PatchEntries.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/PatchEntries.cpp:21:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[65/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/PettisAndHansen.cpp.o
+[66/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/PLTCall.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/PLTCall.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/PLTCall.cpp:14:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[67/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/PAuthGadgetScanner.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/PAuthGadgetScanner.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/PAuthGadgetScanner.cpp:82:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[68/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/PointerAuthCFIAnalyzer.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/PointerAuthCFIAnalyzer.h:15,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/PointerAuthCFIAnalyzer.cpp:22:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[69/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/PointerAuthCFIFixup.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/PointerAuthCFIFixup.h:15,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/PointerAuthCFIFixup.cpp:14:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[70/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/RegAnalysis.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/RegAnalysis.cpp:14:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[71/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/ProfileQualityStats.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/ProfileQualityStats.h:73,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/ProfileQualityStats.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[72/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/RegReAssign.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunctionCallGraph.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/RegReAssign.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/RegReAssign.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[73/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/RISCVLongJmpPass.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/RISCVLongJmpPass.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/RISCVLongJmpPass.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[74/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/ReorderAlgorithm.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/ReorderAlgorithm.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/ReorderAlgorithm.cpp:14:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[75/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/ReorderFunctions.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunctionCallGraph.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/ReorderFunctions.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/ReorderFunctions.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[76/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/ReorderData.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/ReorderData.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/ReorderData.cpp:18:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[77/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/ShrinkWrapping.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/DataflowAnalysis.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/StackPointerTracking.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/FrameAnalysis.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/ShrinkWrapping.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/ShrinkWrapping.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[78/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/SplitFunctions.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/SplitFunctions.h:13,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/SplitFunctions.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[79/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/StackAllocationAnalysis.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/DataflowAnalysis.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/StackAllocationAnalysis.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/StackAllocationAnalysis.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[80/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/StackAvailableExpressions.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/DataflowAnalysis.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/StackAvailableExpressions.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/StackAvailableExpressions.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[81/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/StackPointerTracking.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/DataflowAnalysis.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/StackPointerTracking.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/StackPointerTracking.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[82/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/StackReachingUses.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/DataflowAnalysis.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/StackReachingUses.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/StackReachingUses.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[83/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/StokeInfo.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/StokeInfo.h:30,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/StokeInfo.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[84/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/TailDuplication.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/TailDuplication.h:41,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/TailDuplication.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[85/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/ThreeWayBranch.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/ThreeWayBranch.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/ThreeWayBranch.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[86/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/ValidateInternalCalls.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/ValidateInternalCalls.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/ValidateInternalCalls.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[87/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/ValidateMemRefs.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/ValidateMemRefs.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/ValidateMemRefs.cpp:9:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[88/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/VeneerElimination.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/VeneerElimination.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/VeneerElimination.cpp:14:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[89/138] Building CXX object lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/RetpolineInsertion.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/RetpolineInsertion.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Passes/RetpolineInsertion.cpp:24:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[90/138] Building CXX object lib/Profile/CMakeFiles/LLVMBOLTProfile.dir/BoltAddressTranslation.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Profile/BoltAddressTranslation.cpp:10:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[91/138] Building CXX object lib/Profile/CMakeFiles/LLVMBOLTProfile.dir/DataAggregator.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Profile/ProfileYAMLMapping.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Profile/YAMLProfileWriter.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Profile/DataAggregator.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Profile/DataAggregator.cpp:14:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[92/138] Building CXX object lib/Profile/CMakeFiles/LLVMBOLTProfile.dir/Heatmap.cpp.o
+[93/138] Building CXX object lib/Profile/CMakeFiles/LLVMBOLTProfile.dir/DataReader.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Profile/DataReader.cpp:15:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[94/138] Building CXX object lib/Profile/CMakeFiles/LLVMBOLTProfile.dir/StaleProfileMatching.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/HashUtilities.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Profile/StaleProfileMatching.cpp:28:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[95/138] Building CXX object lib/Profile/CMakeFiles/LLVMBOLTProfile.dir/YAMLProfileReader.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Profile/ProfileYAMLMapping.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Profile/YAMLProfileReader.h:13,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Profile/YAMLProfileReader.cpp:9:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[96/138] Building CXX object lib/RuntimeLibs/CMakeFiles/LLVMBOLTRuntimeLibs.dir/RuntimeLibrary.cpp.o
+[97/138] Building CXX object lib/RuntimeLibs/CMakeFiles/LLVMBOLTRuntimeLibs.dir/HugifyRuntimeLibrary.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/RuntimeLibs/HugifyRuntimeLibrary.cpp:14:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[98/138] Building CXX object lib/Profile/CMakeFiles/LLVMBOLTProfile.dir/YAMLProfileWriter.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Profile/ProfileYAMLMapping.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Profile/YAMLProfileWriter.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Profile/YAMLProfileWriter.cpp:9:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[99/138] Building CXX object lib/RuntimeLibs/CMakeFiles/LLVMBOLTRuntimeLibs.dir/InstrumentationRuntimeLibrary.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/RuntimeLibs/InstrumentationRuntimeLibrary.cpp:14:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[100/138] Building CXX object lib/Rewrite/CMakeFiles/LLVMBOLTRewrite.dir/BinaryPassManager.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Rewrite/BinaryPassManager.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Rewrite/BinaryPassManager.cpp:9:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[101/138] Building CXX object lib/Rewrite/CMakeFiles/LLVMBOLTRewrite.dir/BoltDiff.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Passes/IdenticalCodeFolding.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Rewrite/BoltDiff.cpp:14:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[102/138] Building CXX object lib/Rewrite/CMakeFiles/LLVMBOLTRewrite.dir/ExecutableFileMemoryManager.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Rewrite/RewriteInstance.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Rewrite/ExecutableFileMemoryManager.cpp:11:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[103/138] Building CXX object lib/Rewrite/CMakeFiles/LLVMBOLTRewrite.dir/JITLinkLinker.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Rewrite/JITLinkLinker.cpp:10:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[104/138] Building CXX object lib/Rewrite/CMakeFiles/LLVMBOLTRewrite.dir/DWARFRewriter.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DIEBuilder.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Rewrite/DWARFRewriter.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Rewrite/DWARFRewriter.cpp:9:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[105/138] Building CXX object lib/Rewrite/CMakeFiles/LLVMBOLTRewrite.dir/MachORewriteInstance.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Rewrite/MachORewriteInstance.cpp:10:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[106/138] Building CXX object lib/Rewrite/CMakeFiles/LLVMBOLTRewrite.dir/LinuxKernelRewriter.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Rewrite/LinuxKernelRewriter.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[107/138] Building CXX object lib/Rewrite/CMakeFiles/LLVMBOLTRewrite.dir/MetadataManager.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Rewrite/MetadataRewriter.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Rewrite/MetadataManager.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Rewrite/MetadataManager.cpp:9:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[108/138] Building CXX object lib/Rewrite/CMakeFiles/LLVMBOLTRewrite.dir/BuildIDRewriter.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Rewrite/MetadataRewriter.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Rewrite/BuildIDRewriter.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[109/138] Building CXX object lib/Rewrite/CMakeFiles/LLVMBOLTRewrite.dir/PseudoProbeRewriter.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Rewrite/PseudoProbeRewriter.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[110/138] Building CXX object lib/Rewrite/CMakeFiles/LLVMBOLTRewrite.dir/RSeqRewriter.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Rewrite/RSeqRewriter.cpp:18:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[111/138] Building CXX object lib/Rewrite/CMakeFiles/LLVMBOLTRewrite.dir/SDTRewriter.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Rewrite/SDTRewriter.cpp:14:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[112/138] Building CXX object lib/Rewrite/CMakeFiles/LLVMBOLTRewrite.dir/GNUPropertyRewriter.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Rewrite/MetadataRewriter.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Rewrite/GNUPropertyRewriter.cpp:13:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[113/138] Building CXX object lib/Rewrite/CMakeFiles/LLVMBOLTRewrite.dir/RewriteInstance.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Rewrite/RewriteInstance.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Rewrite/RewriteInstance.cpp:9:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[114/138] Building CXX object lib/Target/X86/CMakeFiles/LLVMBOLTTargetX86.dir/X86MCPlusBuilder.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Target/X86/X86MCSymbolizer.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Target/X86/X86MCPlusBuilder.cpp:16:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[115/138] Building CXX object lib/Target/X86/CMakeFiles/LLVMBOLTTargetX86.dir/X86RelocationHandler.cpp.o
+[116/138] Building CXX object lib/Target/X86/CMakeFiles/LLVMBOLTTargetX86.dir/X86MCSymbolizer.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Target/X86/X86MCSymbolizer.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/lib/Target/X86/X86MCSymbolizer.cpp:9:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[117/138] Building CXX object lib/Utils/CMakeFiles/LLVMBOLTUtils.dir/CommandLineOpts.cpp.o
+[118/138] Building CXX object lib/Utils/CMakeFiles/LLVMBOLTUtils.dir/Utils.cpp.o
+[119/138] Linking CXX static library lib/libLLVMBOLTUtils.a
+[120/138] Linking CXX static library lib/libLLVMBOLTCore.a
+[121/138] Linking CXX static library lib/libLLVMBOLTPasses.a
+[122/138] Linking CXX static library lib/libLLVMBOLTProfile.a
+[123/138] Linking CXX static library lib/libLLVMBOLTRuntimeLibs.a
+[124/138] Linking CXX static library lib/libLLVMBOLTTargetX86.a
+[125/138] Linking CXX static library lib/libLLVMBOLTRewrite.a
+[126/138] Building CXX object tools/bat-dump/CMakeFiles/llvm-bat-dump.dir/bat-dump.cpp.o
+[127/138] Linking CXX executable bin/llvm-bat-dump
+[128/138] Building CXX object tools/driver/CMakeFiles/llvm-bolt.dir/llvm-bolt.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Profile/ProfileYAMLMapping.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Profile/YAMLProfileWriter.h:12,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Profile/DataAggregator.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/tools/driver/llvm-bolt.cpp:15:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[129/138] Linking CXX executable bin/llvm-bolt
+[130/138] Building CXX object tools/merge-fdata/CMakeFiles/merge-fdata.dir/merge-fdata.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Profile/ProfileYAMLMapping.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/tools/merge-fdata/merge-fdata.cpp:15:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[131/138] Linking CXX executable bin/merge-fdata
+[132/138] Building CXX object tools/heatmap/CMakeFiles/llvm-bolt-heatmap.dir/heatmap.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Rewrite/RewriteInstance.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/tools/heatmap/heatmap.cpp:9:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[133/138] Building CXX object tools/merge-fdata/CMakeFiles/merge-fdata-for-test.dir/merge-fdata.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryFunction.h:29,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Profile/ProfileYAMLMapping.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/tools/merge-fdata/merge-fdata.cpp:15:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[134/138] Linking CXX executable bin/merge-fdata-for-test
+[135/138] Linking CXX executable bin/llvm-bolt-heatmap
+[136/138] Building CXX object tools/binary-analysis/CMakeFiles/llvm-bolt-binary-analysis.dir/binary-analysis.cpp.o
+In file included from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Rewrite/RewriteInstance.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/tools/binary-analysis/binary-analysis.cpp:15:
+/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~
+[137/138] Linking CXX executable bin/llvm-bolt-binary-analysis
+[137/138] Running the BOLT regression tests
+llvm-lit: /home/jiji/llvm-project/llvm/utils/lit/lit/llvm/subst.py:137: fatal: Did not find FileCheck in /home/jiji/llvm-project/build-release/./bin
+FAILED: test/CMakeFiles/check-bolt /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-build/test/CMakeFiles/check-bolt 
+cd /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-build/test && /home/jiji/llvm-project/build-debug/bin/llvm-lit -j 2 --output /mnt/d/系统优化/output/prefetch-indirect-pilot/v1.3-pilot-20261206/evidence/standard-check-bolt.json -sv --param bolt_site_config=/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-build/test/lit.site.cfg /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-build/test
+ninja: build stopped: subcommand failed.

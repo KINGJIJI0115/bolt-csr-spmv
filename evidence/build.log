@@ -1,0 +1,8 @@
+In file included from /home/jiji/runtime-div-pilot/standalone-20261105/src/bolt/include/bolt/Core/BinarySection.h:18,
+                 from /home/jiji/runtime-div-pilot/standalone-20261105/src/bolt/include/bolt/Core/BinaryContext.h:18,
+                 from /home/jiji/runtime-div-pilot/standalone-20261105/src/bolt/include/bolt/Passes/BinaryPasses.h:16,
+                 from /home/jiji/runtime-div-pilot/standalone-20261105/src/bolt/include/bolt/Rewrite/BinaryPassManager.h:16,
+                 from /home/jiji/prefetch-indirect-pilot/v13-20261206/BinaryPassManager.cpp:9:
+/home/jiji/runtime-div-pilot/standalone-20261105/src/bolt/include/bolt/Core/DebugData.h:528:22: warning: ‘maybe_unused’ attribute ignored [-Wattributes]
+  528 |   DenseSet<uint64_t> DebugStrOffsetFinalized;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~

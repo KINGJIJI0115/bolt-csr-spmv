@@ -1,0 +1,7 @@
+{
+  "docker_archive_reloaded": true,
+  "image_id": "sha256:d27d53c3416fe911f2c60fe2958b761a833c40554a979d68ec91a9db9ac5a898",
+  "solver_correctness_matches_both_native_hosts": true,
+  "acceptance_unit_exit": 0,
+  "workflow_unit_exit": 0
+}

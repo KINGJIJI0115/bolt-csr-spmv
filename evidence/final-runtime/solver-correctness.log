@@ -1,0 +1,14 @@
+correctness noinline bcsstk14 iterations 434 converged 1
+correctness noinline bcsstk15 iterations 589 converged 1
+correctness noinline bcsstk28 iterations 4750 converged 1
+correctness noinline bcsstk34 iterations 161 converged 1
+correctness noinline bcsstk19 iterations 3623 converged 1
+correctness noinline bcsstk22 iterations 126 converged 1
+correctness noinline bcsstk26 iterations 1807 converged 1
+correctness default-inline bcsstk14 iterations 434 converged 1
+correctness default-inline bcsstk15 iterations 589 converged 1
+correctness default-inline bcsstk28 iterations 4750 converged 1
+correctness default-inline bcsstk34 iterations 161 converged 1
+correctness default-inline bcsstk19 iterations 3623 converged 1
+correctness default-inline bcsstk22 iterations 126 converged 1
+correctness default-inline bcsstk26 iterations 1807 converged 1

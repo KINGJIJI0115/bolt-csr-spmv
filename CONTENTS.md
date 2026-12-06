@@ -1,32 +1,45 @@
-# 文件索引
+# 交付内容索引
 
-| 路径 | 内容 |
+课程要求的三份材料均在完整 ZIP 中：
+
+| 提交项 | 文件与内容 |
 |---|---|
-| `README.md` | 项目入口和结果速览 |
-| `设计文档.md` | 课程报告主体 |
-| `复现说明.md` | 离线加载、自动校准、固定审查和 BOLT 命令 |
-| `grouped-scalar-loop.patch` | 从固定 LLVM 基线出发的完整补丁 |
-| `mul-add-on-v1.1.patch` | 本轮相对 v1.1 的开发增量 |
-| `src/` | pass 完整源码、识别器源片段、内核及正确性驱动 |
-| `frozen/` | 已验证 BOLT、原始程序、各个候选和 Profile |
-| `data/regression/` | 19 个回归矩阵 |
-| `data/independent/` | 4 个独立矩阵 |
-| `tests/` | 边界、特殊浮点和融合差异测试程序 |
-| `scripts/run.py` | 默认校准、正确性检查和所选程序入口 |
-| `scripts/fixed.py` | 全部固定候选的独立比较入口 |
-| `scripts/test_*.py` | 18 项验收和流程测试 |
-| `docs/两机完整实验结果.md`、`docs/回归固定对照.md` | 正式实验汇总和所有固定候选结果 |
-| `docs/容器验收记录.md` | 本次交付的容器检查与完整验收状态 |
-| `evidence/full-validation/` | 本机和服务器的原始逐轮数据与复查记录 |
-| `evidence/prototype/` | 原型阶段的安全与正确性证据 |
-| `evidence/container/` | 本次容器运行的原始输出、选择与复查记录 |
-| `evidence/data-sources/` | 原有矩阵来源记录 |
-| `independent-source-manifest.json` | 新增独立矩阵来源、转换方法与哈希 |
-| `content-manifest.json` | 冻结运行核心的 58 个文件哈希 |
-| `SHA256SUMS.txt` | 完整交付目录校验清单 |
-| `交付核验.json`、`docker-manifest.json` | 打包和镜像身份记录 |
-| `bolt-csr-spmv-v1.2.0-rc1.docker.tar.gz` | 可离线加载的镜像归档 |
+| 代码 patch | `grouped-scalar-loop.patch`：相对 `LLVM-BASE.txt` 所列提交的完整补丁，包含识别、改写和新增 lit 测试 |
+| Docker | `bolt-csr-spmv-v1.3.0.docker.tar.gz`：本项目镜像与固定基础镜像；包含工具、28 个矩阵、程序和验收脚本 |
+| 设计文档 | [设计文档.md](设计文档.md)：问题描述、优化设计、实现细节、实验验证与局限性；两份实验详表见 `docs/` |
 
-`docs/设计与安全说明.md` 和 `docs/两机小规模验证结果.md` 保留原型阶段记录，其中的后续计划描述当时状态；当前交付状态以本目录的核验记录为准。原始实验中的 `old` 字段在 v1.2 非融合试验中表示分组候选。
+## 阅读与复现文件
 
-轻量 GitHub 目录保留源码、文档和文本实验数据，完整包另含可执行文件、矩阵和镜像。
+| 路径 | 用途 | 轻量仓库 | 完整 ZIP |
+|---|---|:---:|:---:|
+| `README.md`、`DOWNLOAD.md`、`复现说明.md` | 项目结果、下载与执行入口 | ✓ | ✓ |
+| `设计文档.md`、`docs/` | 设计、双机结果、端到端结果和验证记录 | ✓ | ✓ |
+| `src/`、`bolt/test/`、`grouped-scalar-loop.patch` | BOLT 变更、测试与求解器源码 | ✓ | ✓ |
+| `scripts/` | 校准、缓存、选择执行、正确性及 PCG 实验 | ✓ | ✓ |
+| `research-scripts/` | 开发构建、统计、归因和打包脚本快照 | ✓ | ✓ |
+| `profiles/`、两个来源 manifest、`LLVM-BASE.txt` | 冻结 Profile、数据来源和 LLVM 基线 | ✓ | ✓ |
+| `evidence/` | 两机原始计时、选择、正确性、构建与容器记录 | 文本记录 | 文本记录与输出向量 |
+| `llvm-bolt`、`bin/`、`solver/`、`tests/`、`lib/` | 工具、候选程序、运行时库和安全测试程序 | — | ✓ |
+| `data/` | 已转换的全部 28 个 CSR 矩阵 | — | ✓ |
+| `source-archives/` | 本轮 5 个新矩阵的来源归档 | — | ✓ |
+| `Dockerfile`、`.dockerignore` | 从完整包离线重建镜像的配置 | ✓ | ✓ |
+| `bolt-csr-spmv-v1.3.0.docker.tar.gz` | 可直接导入的镜像归档 | — | ✓ |
+| `SHA256SUMS.txt` | 完整包内文件清单 | — | ✓ |
+| `REPOSITORY-SHA256SUMS.txt` | 仓库文件清单 | ✓ | — |
+
+轻量仓库保留全部正式性能测量 JSON，并省去大文件和可重新生成的中间可执行文件。`content-manifest.json` 描述容器运行材料，在完整包与镜像内使用。仅有轻量仓库时，先下载完整包再执行验收或 `docker build`。
+
+## 实验记录导航
+
+- `evidence/full-local`、`full-server`：28 个矩阵的 SpMV 三批测量和最终选择。
+- `evidence/e2e-local`、`e2e-server`：14 个 PCG 配置的进程墙钟、冻结选择和求解一致性。
+- `evidence/cost-local`、`cost-server`：训练、改写与缓存命中的实际耗时。
+- `evidence/attribution-local`、`attribution-server`：独立 SpMV 占比诊断；主实验不启用该计时。
+- `evidence/pilot-local`、`pilot-server`：短尾直接分派的六矩阵双机开发实验。
+- `evidence/delivery-verify-local`、`delivery-verify-server`：完整程序重建及安全验证。
+- `evidence/container`、`final-runtime`：关闭网络的默认校准、缓存命中、按选择执行，以及镜像重新导入检查。
+- `evidence/check-bolt*`、`standard-check-bolt*`：完整 LLVM BOLT 回归日志及逐项结果；初始环境排查记录单独命名。
+- `evidence/patch-validation.json`、`standard-build-equivalence.json`：补丁应用和干净源码重建的一致性。
+- `evidence/v12-preservation.json`：旧交付文件与旧完整 ZIP 的保留核验。
+
+`docs/实施计划快照.txt` 保存开发前冻结的计划原文，其中历史目录为当时的本地研究记录位置。可运行的验收入口以本版本复现说明为准。

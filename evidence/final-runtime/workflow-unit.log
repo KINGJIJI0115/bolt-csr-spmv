@@ -1,0 +1,11 @@
+test_cache_changes_and_corruption (test_workflow_v13.WorkflowTests) ... ok
+test_data_validation_is_separate_from_performance (test_workflow_v13.WorkflowTests) ... ok
+test_failed_validation_cannot_be_cached (test_workflow_v13.WorkflowTests) ... ok
+test_frozen_choice_tamper_rejected_even_with_new_checksum (test_workflow_v13.WorkflowTests) ... ok
+test_outside_structure_is_allowed_but_no_threshold_is_relaxed (test_workflow_v13.WorkflowTests) ... ok
+test_third_batch_never_reselects (test_workflow_v13.WorkflowTests) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.014s
+
+OK

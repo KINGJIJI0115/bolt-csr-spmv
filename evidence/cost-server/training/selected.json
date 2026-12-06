@@ -1,0 +1,54 @@
+{
+  "schema": "bolt-group-u4-d0-m16-h2-v1",
+  "single_threaded_training": true,
+  "source_sha256": "25e0be7b887981f07893c3f355ccebb01ee0a7fd6933336fdb4a43e1234046a1",
+  "tool_sha256": "255fa36fb4b2bf1df15a45e7553400387fcc268a6b2027dc31450670c870e2cc",
+  "distance": 0,
+  "unroll": 4,
+  "loops": [
+    {
+      "index": 0,
+      "function": "spmv",
+      "offset": 56,
+      "counts": {
+        "entries": 789222,
+        "iterations": 27729398,
+        "prefetch_iterations": 25704340,
+        "plain_iterations": 2025058,
+        "eligible_entries": 767372,
+        "odd_long_entries": 0,
+        "peel_exit_1": 17480,
+        "peel_exit_2": 0,
+        "peel_exit_3": 0,
+        "peel_exit_4": 0,
+        "local_low": 0,
+        "local_high": 0,
+        "peel_exit_5": 0,
+        "peel_exit_6": 0,
+        "peel_exit_7": 0,
+        "peel_exit_8": 0,
+        "peel_exit_9": 0,
+        "peel_exit_10": 0,
+        "peel_exit_11": 0,
+        "peel_exit_12": 0,
+        "peel_exit_13": 0,
+        "peel_exit_14": 874,
+        "peel_exit_15": 1748,
+        "peel_exit_16": 1748,
+        "long_tail_1": 194902,
+        "long_tail_2": 200146,
+        "long_tail_3": 143336,
+        "long_tail_4": 228988
+      },
+      "selected": true,
+      "arithmetic": "mul-add-separate"
+    }
+  ],
+  "command": [
+    "/home/ubuntu/hdd2/zxz/v13-20261206/runtime/data/bcsstk14.csr",
+    "1",
+    "61331",
+    "pcg"
+  ],
+  "selection": "not performed"
+}

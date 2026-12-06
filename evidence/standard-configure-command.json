@@ -1,0 +1,21 @@
+[
+  "cmake",
+  "-G",
+  "Ninja",
+  "-S",
+  "/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-source/bolt",
+  "-B",
+  "/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-build",
+  "-DCMAKE_BUILD_TYPE=Release",
+  "-DLLVM_ENABLE_ASSERTIONS=ON",
+  "-DLLVM_INCLUDE_TESTS=ON",
+  "-DBOLT_TARGETS_TO_BUILD=X86",
+  "-DLLVM_DIR=/home/jiji/llvm-project/build-release/lib/cmake/llvm",
+  "-DLLVM_MAIN_SRC_DIR=/home/jiji/llvm-project/llvm",
+  "-DLLVM_EXTERNAL_LIT=/home/jiji/llvm-project/build-debug/bin/llvm-lit",
+  "-DBOLT_CLANG_EXE=/home/jiji/bolt-test-tools/llvm24-2026-11-02/bin/clang",
+  "-DBOLT_LLD_EXE=/home/jiji/bolt-test-tools/llvm24-2026-11-02/bin/ld.lld",
+  "-DCMAKE_PROJECT_bolt_INCLUDE=/home/jiji/prefetch-indirect-pilot/v13-20261206/standalone-test-tools.cmake",
+  "-DBOLT_TEST_EXTRA_ARGS=-j;2;--output;/mnt/d/\u7cfb\u7edf\u4f18\u5316/output/prefetch-indirect-pilot/v1.3-pilot-20261206/evidence/standard-check-bolt.json",
+  "-DCMAKE_CXX_FLAGS_RELEASE=-O3 -DNDEBUG -UNDEBUG"
+]

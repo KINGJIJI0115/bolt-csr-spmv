@@ -1,0 +1,69 @@
+{
+  "frozen_utc": "2026-12-06T04:39:00.024971+00:00",
+  "purpose": "Independent verification; no tuning or training on these matrices.",
+  "historical_search": "No exact name occurrences in prior project md/json/py for these five matrices before registration.",
+  "conversion": "scipy.mmread -> CSR float64, sum_duplicates, sort_indices, explicit zeros preserved; pattern matrices use supplied unit values.",
+  "policy": "Keep every registered matrix including nonprofitable cases. bcsstk32/33 are pattern matrices, not SPD and excluded from CG/PCG.",
+  "matrices": [
+    {
+      "name": "bcsstk19",
+      "group": "HB",
+      "source": "https://sparse.tamu.edu/HB/bcsstk19",
+      "download": "https://sparse.tamu.edu/MM/HB/bcsstk19.tar.gz",
+      "source_positive_definite": true,
+      "solver_eligible": true,
+      "rows": 817,
+      "nnz": 6853,
+      "archive_sha256": "20c12bcaec5c6110b2ee310b7cf418c0e032194849a6586cd1cbe87571702514",
+      "csr_sha256": "1d8deaa3b892c4c6acc05e1f4e7c574640462498c7a91a8117ff8bc0feb59185"
+    },
+    {
+      "name": "bcsstk22",
+      "group": "HB",
+      "source": "https://sparse.tamu.edu/HB/bcsstk22",
+      "download": "https://sparse.tamu.edu/MM/HB/bcsstk22.tar.gz",
+      "source_positive_definite": true,
+      "solver_eligible": true,
+      "rows": 138,
+      "nnz": 696,
+      "archive_sha256": "cc73951b4992a8eb8a74e465103e08aa9b69d39b7302b8ba4d1bb936d8da4044",
+      "csr_sha256": "936548ebb9b255ec80c0c2e21eaba383feb0cf41e2e3e4363a1f8e1eaf51440d"
+    },
+    {
+      "name": "bcsstk26",
+      "group": "HB",
+      "source": "https://sparse.tamu.edu/HB/bcsstk26",
+      "download": "https://sparse.tamu.edu/MM/HB/bcsstk26.tar.gz",
+      "source_positive_definite": true,
+      "solver_eligible": true,
+      "rows": 1922,
+      "nnz": 30336,
+      "archive_sha256": "cd339bc13d22b2b574a7d9aab56250ac5cb3de67ed344d8d36d2ed48b2583f01",
+      "csr_sha256": "9c7179a8577c4490ac5065c97377c17505827e7ce11adb6d3983a635906358e9"
+    },
+    {
+      "name": "bcsstk32",
+      "group": "HB",
+      "source": "https://sparse.tamu.edu/HB/bcsstk32",
+      "download": "https://sparse.tamu.edu/MM/HB/bcsstk32.tar.gz",
+      "source_positive_definite": false,
+      "solver_eligible": false,
+      "rows": 44609,
+      "nnz": 2014701,
+      "archive_sha256": "cb1eef54a8f366b5b1a26e36e0edc38cacc2e0e414011e4068627276b87d8bfa",
+      "csr_sha256": "622986094be27cbcda5d1b1a9ea6edc0b5b3919e919ff8ba906c1373c2678313"
+    },
+    {
+      "name": "bcsstk33",
+      "group": "HB",
+      "source": "https://sparse.tamu.edu/HB/bcsstk33",
+      "download": "https://sparse.tamu.edu/MM/HB/bcsstk33.tar.gz",
+      "source_positive_definite": false,
+      "solver_eligible": false,
+      "rows": 8738,
+      "nnz": 591904,
+      "archive_sha256": "6523c1848a097c27e64ffbd6311328e8bcdf2a7cd533bf5a9d4e9a8bbfca23b7",
+      "csr_sha256": "e6d9237594f8506ddc3a6c54e6bff61c8fedba7a9ea346c00475227cb753a226"
+    }
+  ]
+}

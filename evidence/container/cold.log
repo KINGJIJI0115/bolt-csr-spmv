@@ -1,0 +1,97 @@
+Verified rebuilding, 28 full vectors and 6 safety groups
+a bcsstk13 priority
+a bcsstk14 priority
+a bcsstk15 priority
+a bcsstk16 priority
+a bcsstk17 priority
+a bcsstk24 priority
+a bcsstk27 priority
+a bcsstk28 priority
+a bcsstk29 priority
+a bcsstk34 priority
+a bcsstk35 priority
+a bcsstk36 priority
+a msc00726 priority
+a s1rmq4m1 priority
+a s1rmt3m1 priority
+a s2rmq4m1 priority
+a s2rmt3m1 priority
+a s3rmq4m1 priority
+a s3rmt3m1 priority
+a s3rmt3m3 priority
+a bcsstk19 extended
+a bcsstk22 extended
+a bcsstk26 extended
+a bcsstk32 extended
+a bcsstk33 extended
+a rail2536 extended
+a rail507 extended
+a rail582 extended
+b bcsstk13 priority
+b bcsstk14 priority
+b bcsstk15 priority
+b bcsstk16 priority
+b bcsstk17 priority
+b bcsstk24 priority
+b bcsstk27 priority
+b bcsstk28 priority
+b bcsstk29 priority
+b bcsstk34 priority
+b bcsstk35 priority
+b bcsstk36 priority
+b msc00726 priority
+b s1rmq4m1 priority
+b s1rmt3m1 priority
+b s2rmq4m1 priority
+b s2rmt3m1 priority
+b s3rmq4m1 priority
+b s3rmt3m1 priority
+b s3rmt3m3 priority
+b bcsstk19 extended
+b bcsstk22 extended
+b bcsstk26 extended
+b bcsstk32 extended
+b bcsstk33 extended
+b rail2536 extended
+b rail507 extended
+b rail582 extended
+validation bcsstk13 priority
+validation bcsstk14 priority
+validation bcsstk15 priority
+validation bcsstk16 priority
+validation bcsstk17 priority
+validation bcsstk24 priority
+validation bcsstk27 priority
+validation bcsstk28 priority
+validation bcsstk29 priority
+validation bcsstk34 priority
+validation bcsstk35 priority
+validation bcsstk36 priority
+validation msc00726 priority
+validation s1rmq4m1 priority
+validation s1rmt3m1 priority
+validation s2rmq4m1 priority
+validation s2rmt3m1 priority
+validation s3rmq4m1 priority
+validation s3rmt3m1 priority
+validation s3rmt3m3 priority
+validation bcsstk19 extended
+validation bcsstk22 extended
+validation bcsstk26 extended
+validation bcsstk32 extended
+validation bcsstk33 extended
+validation rail2536 extended
+validation rail507 extended
+validation rail582 extended
+{
+  "schema": "csr-tiered-spmv-results-v1",
+  "status": "validated",
+  "wall_seconds": 933.5446455320002,
+  "added": [
+    "bcsstk26",
+    "bcsstk32",
+    "bcsstk33",
+    "rail2536"
+  ],
+  "selection_frozen_before_validation": true
+}

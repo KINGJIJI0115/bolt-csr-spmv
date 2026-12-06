@@ -1,0 +1,81 @@
+{
+  "schema": "csr-pcg-process-wall-v1",
+  "names": [
+    "bcsstk14",
+    "bcsstk15",
+    "bcsstk28",
+    "bcsstk34",
+    "bcsstk19",
+    "bcsstk22",
+    "bcsstk26"
+  ],
+  "rhs": [
+    1,
+    4
+  ],
+  "rounds": 12,
+  "seeds": {
+    "a": 86028121,
+    "b": 104395301,
+    "validation": 122949829
+  },
+  "primary_metric": "subprocess wall time: launch, CSR file reading, setup, RHS generation, PCG, true residual check and output",
+  "secondary_metric": "solve_seconds: RHS generation and PCG, excluding input read/setup",
+  "tolerance": 1e-10,
+  "maxiter": "min(50000,max(1000,20*n))",
+  "policy": "same 2/1 and 1/.5 calibration gates, third lower CI>0; no re-selection",
+  "spmv_fraction": "separate diagnostic runs; timing probes disabled in primary runs",
+  "matrix_sources": {
+    "bcsstk14": "https://sparse.tamu.edu/HB/bcsstk14",
+    "bcsstk15": "https://sparse.tamu.edu/HB/bcsstk15",
+    "bcsstk28": "https://sparse.tamu.edu/HB/bcsstk28",
+    "bcsstk34": "https://sparse.tamu.edu/Boeing/bcsstk34",
+    "bcsstk19": "https://sparse.tamu.edu/HB/bcsstk19",
+    "bcsstk22": "https://sparse.tamu.edu/HB/bcsstk22",
+    "bcsstk26": "https://sparse.tamu.edu/HB/bcsstk26"
+  },
+  "cpu": {
+    "cpu": 2,
+    "processor": {
+      "vendor_id": "GenuineIntel",
+      "cpu family": "6",
+      "model": "198",
+      "model name": "Intel(R) Core(TM) Ultra 9 275HX",
+      "stepping": "2",
+      "microcode": "0xffffffff",
+      "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid tsc_known_freq pni pclmulqdq vmx ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves avx_vnni vnmi umip waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize ibt flush_l1d arch_capabilities"
+    },
+    "hostname": "DESKTOP-F04PNT5",
+    "kernel": "6.18.33.2-microsoft-standard-WSL2",
+    "architecture": "x86_64",
+    "python": "3.10.12",
+    "topology/thread_siblings_list": "2",
+    "cpufreq/scaling_governor": "unavailable",
+    "cpufreq/scaling_min_freq": "unavailable",
+    "cpufreq/scaling_max_freq": "unavailable",
+    "host_id_digest": "14e6309470465784ec162a266aa03ba018eb216ea6b9a231d08654e560511c83"
+  },
+  "data": {
+    "bcsstk14": "5e33573239e53e6de8c746a6bfc1ec2cda61deab53211dabf15f3e90c5ca3167",
+    "bcsstk15": "bd5c666492717576bed3fc053d1476668c9684c0b7274d565c69a1dc5fa7c35f",
+    "bcsstk28": "81e7a5b9ff6563fcedb65212554013cf682b3a78087f85c1e954bcb86c3dacb5",
+    "bcsstk34": "4ec958922796755d1f6069d4df383ab823ed4d598eb81d8e0cdb3e4a72179045",
+    "bcsstk19": "1d8deaa3b892c4c6acc05e1f4e7c574640462498c7a91a8117ff8bc0feb59185",
+    "bcsstk22": "936548ebb9b255ec80c0c2e21eaba383feb0cf41e2e3e4363a1f8e1eaf51440d",
+    "bcsstk26": "9c7179a8577c4490ac5065c97377c17505827e7ce11adb6d3983a635906358e9"
+  },
+  "binaries": {
+    "noinline": {
+      "original": "25e0be7b887981f07893c3f355ccebb01ee0a7fd6933336fdb4a43e1234046a1",
+      "pgo": "1dfa46d37f09a73fce98a910ff30b01d6651ce07446980bacb03537e735fc80d",
+      "old": "45804abec416838bc8feae7a6b453bb634b85bfe7d3cca0cbb73c6aa957c59d0",
+      "tail": "020c58dd0fbba70c860ae583abda8a497f9e2fe80b0e439122dc4019d6e1fe7c"
+    },
+    "default-inline": {
+      "original": "151e3334d6455cad7e3d577aaca3ba73f18d48f316c41e392dee1cdbdc501681",
+      "pgo": "e295c01ec2f06f8e52f299ab6309152342179c4237de62b04b3583ed837e6108",
+      "old": "7732dc35206c51a5df58c04fd134105f837093d60eadcdcb2927cbf6bbf714d9",
+      "tail": "ff03e2176d9f1d4d84b8113840b18006232ef9e7c4e2e3c1db487aa8c9b8a7ff"
+    }
+  }
+}

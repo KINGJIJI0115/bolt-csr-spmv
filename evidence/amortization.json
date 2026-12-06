@@ -1,0 +1,120 @@
+{
+  "local": {
+    "bcsstk14-rhs1": {
+      "training_rewrite_seconds": 0.7417951810000432,
+      "calibration_and_review_seconds": 2.582632611999884,
+      "saving_seconds_per_rhs": 0.0035512242648842425,
+      "break_even_rhs": 937
+    },
+    "bcsstk14-rhs4": {
+      "training_rewrite_seconds": 0.7417951810000432,
+      "calibration_and_review_seconds": 6.958859235999853,
+      "saving_seconds_per_rhs": 0.00357134546806913,
+      "break_even_rhs": 2157
+    },
+    "bcsstk15-rhs1": {
+      "training_rewrite_seconds": 0.7417951810000432,
+      "calibration_and_review_seconds": 4.888008437000053,
+      "saving_seconds_per_rhs": 0.004821726842994745,
+      "break_even_rhs": 1168
+    },
+    "bcsstk15-rhs4": {
+      "training_rewrite_seconds": 0.7417951810000432,
+      "calibration_and_review_seconds": 16.115140153000198,
+      "saving_seconds_per_rhs": 0.004758599608857997,
+      "break_even_rhs": 3543
+    },
+    "bcsstk28-rhs1": {
+      "training_rewrite_seconds": 0.7417951810000432,
+      "calibration_and_review_seconds": 53.411329254000066,
+      "saving_seconds_per_rhs": 0.050319293199941245,
+      "break_even_rhs": 1077
+    },
+    "bcsstk28-rhs4": {
+      "training_rewrite_seconds": 0.7417951810000432,
+      "calibration_and_review_seconds": 208.34338856199997,
+      "saving_seconds_per_rhs": 0.05250498217453728,
+      "break_even_rhs": 3983
+    },
+    "bcsstk34-rhs1": {
+      "training_rewrite_seconds": 0.7417951810000432,
+      "calibration_and_review_seconds": 1.242479884000204,
+      "saving_seconds_per_rhs": 0.00024110527789967143,
+      "break_even_rhs": 8230
+    },
+    "bcsstk34-rhs4": {
+      "training_rewrite_seconds": 0.7417951810000432,
+      "calibration_and_review_seconds": 1.6917504339996867,
+      "saving_seconds_per_rhs": 0.00021529184178378755,
+      "break_even_rhs": 11304
+    },
+    "bcsstk19-rhs1": {
+      "training_rewrite_seconds": 0.7417951810000432,
+      "calibration_and_review_seconds": 2.6664545969999836,
+      "saving_seconds_per_rhs": 0.00042174217529783486,
+      "break_even_rhs": 8082
+    },
+    "bcsstk19-rhs4": {
+      "training_rewrite_seconds": 0.7417951810000432,
+      "calibration_and_review_seconds": 7.898747685000217,
+      "saving_seconds_per_rhs": 0.0002902404513256935,
+      "break_even_rhs": 29771
+    },
+    "bcsstk26-rhs1": {
+      "training_rewrite_seconds": 0.7417951810000432,
+      "calibration_and_review_seconds": 4.839502080999864,
+      "saving_seconds_per_rhs": 0.00442370897816813,
+      "break_even_rhs": 1262
+    },
+    "bcsstk26-rhs4": {
+      "training_rewrite_seconds": 0.7417951810000432,
+      "calibration_and_review_seconds": 16.277186752000034,
+      "saving_seconds_per_rhs": 0.003726882730019204,
+      "break_even_rhs": 4567
+    }
+  },
+  "server": {
+    "bcsstk14-rhs1": {
+      "training_rewrite_seconds": 0.8367903493344784,
+      "calibration_and_review_seconds": 8.644803188741207,
+      "saving_seconds_per_rhs": 0.002547450138502207,
+      "break_even_rhs": 3722
+    },
+    "bcsstk14-rhs4": {
+      "training_rewrite_seconds": 0.8367903493344784,
+      "calibration_and_review_seconds": 22.734941709786654,
+      "saving_seconds_per_rhs": 0.001463956452970595,
+      "break_even_rhs": 16102
+    },
+    "bcsstk15-rhs1": {
+      "training_rewrite_seconds": 0.8367903493344784,
+      "calibration_and_review_seconds": 15.723813485354185,
+      "saving_seconds_per_rhs": 0.0057077920360031455,
+      "break_even_rhs": 2902
+    },
+    "bcsstk15-rhs4": {
+      "training_rewrite_seconds": 0.8367903493344784,
+      "calibration_and_review_seconds": 51.98074107430875,
+      "saving_seconds_per_rhs": 0.005167175140125863,
+      "break_even_rhs": 10222
+    },
+    "bcsstk34-rhs1": {
+      "training_rewrite_seconds": 0.8367903493344784,
+      "calibration_and_review_seconds": 4.204570623114705,
+      "saving_seconds_per_rhs": 0.0006528300437724771,
+      "break_even_rhs": 7723
+    },
+    "bcsstk26-rhs1": {
+      "training_rewrite_seconds": 0.8367903493344784,
+      "calibration_and_review_seconds": 14.674686504527926,
+      "saving_seconds_per_rhs": 0.009621395556636474,
+      "break_even_rhs": 1613
+    },
+    "bcsstk26-rhs4": {
+      "training_rewrite_seconds": 0.8367903493344784,
+      "calibration_and_review_seconds": 47.63398728892207,
+      "saving_seconds_per_rhs": 0.008224202471543068,
+      "break_even_rhs": 5894
+    }
+  }
+}

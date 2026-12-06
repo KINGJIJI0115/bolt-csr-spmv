@@ -7,12 +7,12 @@
 //===----------------------------------------------------------------------===//
 
 #include "bolt/Rewrite/BinaryPassManager.h"
-#include "bolt/Passes/ExperimentalGroupedFmaLoop.h"
 #include "bolt/Passes/AArch64RelaxationPass.h"
 #include "bolt/Passes/Aligner.h"
 #include "bolt/Passes/AllocCombiner.h"
 #include "bolt/Passes/AsmDump.h"
 #include "bolt/Passes/CMOVConversion.h"
+#include "bolt/Passes/ExperimentalGroupedFmaLoop.h"
 #include "bolt/Passes/FixRISCVCallsPass.h"
 #include "bolt/Passes/FixRelaxationPass.h"
 #include "bolt/Passes/FrameOptimizer.h"
@@ -52,9 +52,23 @@
 using namespace llvm;
 
 namespace opts {
-static cl::opt<bool> GroupedScalarMulAdd("grouped-scalar-mul-add", cl::init(false), cl::desc("Enable ordered scalar non-fused multiply/add loop grouping"));
-static cl::opt<bool> GroupedFmaPeelTail("grouped-fma-peel-tail", cl::init(false), cl::desc("Peel the bounded 1..4 iteration tail of grouped FMA loops"));
-static cl::opt<std::string> IndirectPrefetchProfile("indirect-prefetch-profile", cl::init(""), cl::desc("Input-bound extended loop training/selection JSON")); static cl::opt<std::string> IndirectPrefetchMode("indirect-prefetch-mode", cl::init("none"), cl::desc("Experimental indirect loop optimization: none, trip-train, selected"));
+static cl::opt<bool> GroupedTailDispatch(
+    "grouped-tail-dispatch", cl::init(false),
+    cl::desc(
+        "Dispatch a grouped scalar loop tail by its remaining element count"));
+static cl::opt<bool> GroupedScalarMulAdd(
+    "grouped-scalar-mul-add", cl::init(false),
+    cl::desc("Enable ordered scalar non-fused multiply/add loop grouping"));
+static cl::opt<bool> GroupedFmaPeelTail(
+    "grouped-fma-peel-tail", cl::init(false),
+    cl::desc("Peel the bounded 1..4 iteration tail of grouped FMA loops"));
+static cl::opt<std::string> IndirectPrefetchProfile(
+    "indirect-prefetch-profile", cl::init(""),
+    cl::desc("Input-bound extended loop training/selection JSON"));
+static cl::opt<std::string> IndirectPrefetchMode(
+    "indirect-prefetch-mode", cl::init("none"),
+    cl::desc(
+        "Experimental indirect loop optimization: none, trip-train, selected"));
 
 extern cl::opt<bool> PrintAll;
 extern cl::opt<bool> PrintDynoStats;
@@ -89,25 +103,24 @@ cl::opt<bool>
 cl::opt<bool> NeverPrint("never-print", cl::desc("never print"),
                          cl::ReallyHidden, cl::cat(BoltOptCategory));
 
-cl::opt<bool>
-PrintAfterBranchFixup("print-after-branch-fixup",
-  cl::desc("print function after fixing local branches"),
-  cl::Hidden, cl::cat(BoltOptCategory));
+cl::opt<bool> PrintAfterBranchFixup(
+    "print-after-branch-fixup",
+    cl::desc("print function after fixing local branches"), cl::Hidden,
+    cl::cat(BoltOptCategory));
 
 static cl::opt<bool>
-PrintAfterLowering("print-after-lowering",
-  cl::desc("print function after instruction lowering"),
-  cl::Hidden, cl::cat(BoltOptCategory));
+    PrintAfterLowering("print-after-lowering",
+                       cl::desc("print function after instruction lowering"),
+                       cl::Hidden, cl::cat(BoltOptCategory));
 
 static cl::opt<bool> PrintEstimateEdgeCounts(
     "print-estimate-edge-counts",
     cl::desc("print function after edge counts are set for no-LBR profile"),
     cl::Hidden, cl::cat(BoltOptCategory));
 
-cl::opt<bool>
-PrintFinalized("print-finalized",
-  cl::desc("print function after CFG is finalized"),
-  cl::Hidden, cl::cat(BoltOptCategory));
+cl::opt<bool> PrintFinalized("print-finalized",
+                             cl::desc("print function after CFG is finalized"),
+                             cl::Hidden, cl::cat(BoltOptCategory));
 
 static cl::opt<bool>
     PrintFOP("print-fop",
@@ -466,7 +479,16 @@ Error BinaryFunctionPassManager::runAllPasses(BinaryContext &BC) {
   Manager.registerPass(std::make_unique<ThreeWayBranch>(),
                        opts::ThreeWayBranchFlag);
 
-  if(opts::IndirectPrefetchMode=="trip-train") Manager.registerPass(std::make_unique<IndirectLoopTripTraining>(opts::IndirectPrefetchMode,opts::GroupedScalarMulAdd)); else if(opts::IndirectPrefetchMode=="selected") Manager.registerPass(std::make_unique<IndirectLoopPrefetch>(opts::IndirectPrefetchMode,opts::IndirectPrefetchProfile,opts::GroupedFmaPeelTail,opts::GroupedScalarMulAdd)); else if(opts::IndirectPrefetchMode!="none") report_fatal_error("unknown indirect-prefetch-mode");
+  if (opts::IndirectPrefetchMode == "trip-train")
+    Manager.registerPass(std::make_unique<IndirectLoopTripTraining>(
+        opts::IndirectPrefetchMode, opts::GroupedScalarMulAdd));
+  else if (opts::IndirectPrefetchMode == "selected")
+    Manager.registerPass(std::make_unique<IndirectLoopPrefetch>(
+        opts::IndirectPrefetchMode, opts::IndirectPrefetchProfile,
+        opts::GroupedFmaPeelTail, opts::GroupedScalarMulAdd,
+        opts::GroupedTailDispatch));
+  else if (opts::IndirectPrefetchMode != "none")
+    report_fatal_error("unknown indirect-prefetch-mode");
   Manager.registerPass(std::make_unique<ReorderBasicBlocks>(PrintReordered));
 
   Manager.registerPass(std::make_unique<EliminateUnreachableBlocks>(PrintUCE),

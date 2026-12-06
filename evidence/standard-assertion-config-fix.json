@@ -1,0 +1,5 @@
+{
+  "reason": "LLVM libraries have assertions and ABI breaking checks enabled. Standalone Release flags initially retained NDEBUG. Explicit -UNDEBUG matches the LLVM library ABI, as in the original monorepo build.",
+  "CMAKE_CXX_FLAGS_RELEASE": "-O3 -DNDEBUG -UNDEBUG",
+  "source_or_test_changes": false
+}

@@ -1,0 +1,10 @@
+{
+  "test_source_base": "37a8dd4eb2d22ffe4ed1f71b3f0b5aa6df7c7820",
+  "environment_fixes": [
+    "Use git archive of the frozen base instead of a user worktree containing unrelated tests",
+    "Include upstream relative LLVM pseudo-probe fixtures",
+    "Use distinct heatmap/analysis support executables; these are not llvm-bolt command aliases"
+  ],
+  "candidate_executable": "/home/jiji/prefetch-indirect-pilot/v13-20261206/llvm-bolt",
+  "candidate_sha256": "255fa36fb4b2bf1df15a45e7553400387fcc268a6b2027dc31450670c870e2cc"
+}

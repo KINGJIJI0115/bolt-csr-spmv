@@ -1,0 +1,923 @@
+{
+  "schema": "csr-tiered-spmv-results-v1",
+  "status": "validated",
+  "decisions": {
+    "bcsstk13": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "pgo",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "bcsstk14": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "pgo",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "bcsstk15": {
+      "baseline_policy": "old",
+      "new_policy": "old",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "old",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 6.984862917982982,
+        "ci95": [
+          5.444873111934944,
+          9.813579282882968
+        ]
+      },
+      "needs_review": false
+    },
+    "bcsstk16": {
+      "baseline_policy": "pgo",
+      "new_policy": "tail",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "tail",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 5.477556172902109,
+        "ci95": [
+          3.500955139112094,
+          8.653119820520738
+        ]
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 5.477556172902109,
+        "ci95": [
+          3.500955139112094,
+          8.653119820520738
+        ]
+      },
+      "needs_review": false
+    },
+    "bcsstk17": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "pgo",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "bcsstk19": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_extended",
+      "v12_policy": "pgo",
+      "tier": "extended",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "bcsstk22": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_extended",
+      "v12_policy": "pgo",
+      "tier": "extended",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "bcsstk24": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "pgo",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "bcsstk26": {
+      "baseline_policy": "old",
+      "new_policy": "tail",
+      "selection_reason": "two_batches_same_gates_extended",
+      "v12_policy": "pgo",
+      "tier": "extended",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 2.618475858681246,
+        "ci95": [
+          2.070398866015155,
+          3.22823565767536
+        ]
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 8.74796654679615,
+        "ci95": [
+          8.204367020873226,
+          9.563832479889001
+        ]
+      },
+      "needs_review": false
+    },
+    "bcsstk27": {
+      "baseline_policy": "pgo",
+      "new_policy": "tail",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "tail",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 2.439306457142665,
+        "ci95": [
+          1.7037015637369257,
+          3.2898056730453873
+        ]
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 2.439306457142665,
+        "ci95": [
+          1.7037015637369257,
+          3.2898056730453873
+        ]
+      },
+      "needs_review": false
+    },
+    "bcsstk28": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "pgo",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "bcsstk29": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "pgo",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "bcsstk32": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_extended",
+      "v12_policy": "pgo",
+      "tier": "extended",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "bcsstk33": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_extended",
+      "v12_policy": "pgo",
+      "tier": "extended",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "bcsstk34": {
+      "baseline_policy": "old",
+      "new_policy": "old",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "old",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 6.565932191083402,
+        "ci95": [
+          6.0747013440292985,
+          7.309211242839675
+        ]
+      },
+      "needs_review": false
+    },
+    "bcsstk35": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "pgo",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "bcsstk36": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "pgo",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "msc00726": {
+      "baseline_policy": "pgo",
+      "new_policy": "tail",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "tail",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 6.663578302287543,
+        "ci95": [
+          5.13600868018006,
+          9.546151922950719
+        ]
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 6.663578302287543,
+        "ci95": [
+          5.13600868018006,
+          9.546151922950719
+        ]
+      },
+      "needs_review": false
+    },
+    "rail2536": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_extended",
+      "v12_policy": "pgo",
+      "tier": "extended",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "rail507": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_extended",
+      "v12_policy": "pgo",
+      "tier": "extended",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "rail582": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_extended",
+      "v12_policy": "pgo",
+      "tier": "extended",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "s1rmq4m1": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "pgo",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "s1rmt3m1": {
+      "baseline_policy": "old",
+      "new_policy": "old",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "old",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 7.804014026906591,
+        "ci95": [
+          6.301428078819427,
+          10.515961084136372
+        ]
+      },
+      "needs_review": false
+    },
+    "s2rmq4m1": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "pgo",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "s2rmt3m1": {
+      "baseline_policy": "old",
+      "new_policy": "old",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "old",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 7.608750108308026,
+        "ci95": [
+          5.814251613662225,
+          10.637737281225679
+        ]
+      },
+      "needs_review": false
+    },
+    "s3rmq4m1": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "pgo",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "s3rmt3m1": {
+      "baseline_policy": "old",
+      "new_policy": "old",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "old",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 7.6835561255108935,
+        "ci95": [
+          5.976381400387676,
+          10.640298517859781
+        ]
+      },
+      "needs_review": false
+    },
+    "s3rmt3m3": {
+      "baseline_policy": "old",
+      "new_policy": "old",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "old",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 6.041548613038595,
+        "ci95": [
+          5.587482394068399,
+          6.786334390686532
+        ]
+      },
+      "needs_review": false
+    }
+  },
+  "cache": {
+    "bcsstk13": {
+      "hit": true,
+      "seconds": 0.025807587429881096,
+      "reason": null,
+      "key": "a780a767cbc9a8127c3d8c4213d1bb3c9389ceb58106622914c6eba90bebb1b8"
+    },
+    "bcsstk14": {
+      "hit": true,
+      "seconds": 0.01978444866836071,
+      "reason": null,
+      "key": "f0b360548378a45ffcc2b02cd0a6cca9cc993ca090efc5b59b936b989e155cc3"
+    },
+    "bcsstk15": {
+      "hit": true,
+      "seconds": 0.035390110686421394,
+      "reason": null,
+      "key": "45097394da64e72ec80545e6189a90dcd63b777fda653a78850cc1a9d21da68a"
+    },
+    "bcsstk16": {
+      "hit": true,
+      "seconds": 0.08198226615786552,
+      "reason": null,
+      "key": "d4a8e1d059a2371a8174b75e439d4bb126b5eba809feae5b9aad2430b9e71553"
+    },
+    "bcsstk17": {
+      "hit": true,
+      "seconds": 0.11612557247281075,
+      "reason": null,
+      "key": "fd46c8ddee8befda320cb8a0087b79eafb8ac39442649f5f73f769df28cf557b"
+    },
+    "bcsstk19": {
+      "hit": true,
+      "seconds": 0.003406468778848648,
+      "reason": null,
+      "key": "999f9e017acf8647526048cad84ed16442e89a896bb14419e23ab27136455f13"
+    },
+    "bcsstk22": {
+      "hit": true,
+      "seconds": 0.0018537137657403946,
+      "reason": null,
+      "key": "59a337f70a73749398bf1c5ddb3641ce125b1b994f6d02c538defcdb4dc612f4"
+    },
+    "bcsstk24": {
+      "hit": true,
+      "seconds": 0.039134906604886055,
+      "reason": null,
+      "key": "54f83ba81f338bb147c15c9a095f9d8645e5a8771755ba1d7ceaac01f44b60a3"
+    },
+    "bcsstk26": {
+      "hit": true,
+      "seconds": 0.00915808230638504,
+      "reason": null,
+      "key": "9af165668f5576ce2b815510308aab0256cce3b70e66b0745b2f131bfed204f4"
+    },
+    "bcsstk27": {
+      "hit": true,
+      "seconds": 0.01453918032348156,
+      "reason": null,
+      "key": "0974469fc89c417877707af8f5181503d4c87cd43709aff65cb72fc10b4a9ab5"
+    },
+    "bcsstk28": {
+      "hit": true,
+      "seconds": 0.052129115909338,
+      "reason": null,
+      "key": "379c850e115813eee858fef6d1c55622679dae8aaa41e955d95176b88a166249"
+    },
+    "bcsstk29": {
+      "hit": true,
+      "seconds": 0.19174977019429207,
+      "reason": null,
+      "key": "cb3a493b94f50fbb06c99b3332a2db41fe7343517c8257cd6908597a1a93699a"
+    },
+    "bcsstk32": {
+      "hit": true,
+      "seconds": 0.49151637218892574,
+      "reason": null,
+      "key": "afa6d3a4859bbba17673660da3783bbcbb24b8f25a12278f03f3f8148629d310"
+    },
+    "bcsstk33": {
+      "hit": true,
+      "seconds": 0.1403807271271944,
+      "reason": null,
+      "key": "915c619d58348d69be59562ac22e312313705b5b9f5f8374ae477c38fbea3d40"
+    },
+    "bcsstk34": {
+      "hit": true,
+      "seconds": 0.006733164191246033,
+      "reason": null,
+      "key": "56ed2e2cea06d651791b7b0eb23b14e27461e13026069c118f1a048fec8d89c9"
+    },
+    "bcsstk35": {
+      "hit": true,
+      "seconds": 0.35009006038308144,
+      "reason": null,
+      "key": "35d38ee566b12c980d7627a63c4d834d0a11f429e9ff7e5baacd3b842deb638c"
+    },
+    "bcsstk36": {
+      "hit": true,
+      "seconds": 0.26956971548497677,
+      "reason": null,
+      "key": "8731d495a9f6bb0d069caade2fcdd48713151ba30cb72477bcdcaa1b3e114946"
+    },
+    "msc00726": {
+      "hit": true,
+      "seconds": 0.009817197918891907,
+      "reason": null,
+      "key": "492575cfe7ff840a0d35ffeeda3d5c6d7511364bc23a15f3981c6b8f962c421f"
+    },
+    "rail2536": {
+      "hit": true,
+      "seconds": 2.5878122560679913,
+      "reason": null,
+      "key": "187fc72ab27c058fb382f36b28d4d812d03caaf0a696103731ebeb35f46a9c20"
+    },
+    "rail507": {
+      "hit": true,
+      "seconds": 0.0954675767570734,
+      "reason": null,
+      "key": "b3167c5b9fc507d96adfaa79b6e405ccb70fdf7de0538062991fbd8f0bd94f30"
+    },
+    "rail582": {
+      "hit": true,
+      "seconds": 0.09298231638967991,
+      "reason": null,
+      "key": "fc161d1ebc068bc3871164311ea0f964bcfc488e035a4a165af3c144d8f59e70"
+    },
+    "s1rmq4m1": {
+      "hit": true,
+      "seconds": 0.06697356514632702,
+      "reason": null,
+      "key": "d0664a368bd5700d55ef45f71985fd27e009a97ad1e15a73aa7f402ddedcb80c"
+    },
+    "s1rmt3m1": {
+      "hit": true,
+      "seconds": 0.053509997203946114,
+      "reason": null,
+      "key": "9e426007b5908fb66f4de955a17d4215f880dbf17d7fe8095d87919a9750c919"
+    },
+    "s2rmq4m1": {
+      "hit": true,
+      "seconds": 0.0665908046066761,
+      "reason": null,
+      "key": "5f781fdb26902befc4a0f471b460bb5e0472f8e6ebe23bfaeabf699f204768e4"
+    },
+    "s2rmt3m1": {
+      "hit": true,
+      "seconds": 0.05266280844807625,
+      "reason": null,
+      "key": "2995ee7f2ebe22022b4368e897ef9776a87b2b2f457d643102ee65b646d9f85b"
+    },
+    "s3rmq4m1": {
+      "hit": true,
+      "seconds": 0.06694842129945755,
+      "reason": null,
+      "key": "f3469ed5153bc33591cd361537388d2ccdb32e95ba7185accaa788ea9d488ca1"
+    },
+    "s3rmt3m1": {
+      "hit": true,
+      "seconds": 0.05311196856200695,
+      "reason": null,
+      "key": "dfb223286c65ccc9adef7b4cc7940dcb0e06f0dc474ef414202f5d8c65e12971"
+    },
+    "s3rmt3m3": {
+      "hit": true,
+      "seconds": 0.05045315623283386,
+      "reason": null,
+      "key": "1c33a559e3755fa93ae9e85855b26166ca755a3b96c2eaedbabd7b2de0e36240"
+    }
+  },
+  "wall_seconds": 5.526892578229308,
+  "added": [
+    "bcsstk26"
+  ],
+  "selection_frozen_before_validation": true
+}

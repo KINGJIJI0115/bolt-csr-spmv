@@ -1,0 +1,75 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 700B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/bolt-modulo-course:20261105-v3
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 113B 0.0s done
+#3 DONE 0.1s
+
+#4 [internal] load build context
+#4 DONE 0.0s
+
+#5 [ 1/14] FROM docker.io/library/bolt-modulo-course:20261105-v3@sha256:b4cd0c969586cc17b91909d71d15700fee228a56731bcfdf6aca265889926fb7
+#5 resolve docker.io/library/bolt-modulo-course:20261105-v3@sha256:b4cd0c969586cc17b91909d71d15700fee228a56731bcfdf6aca265889926fb7 0.0s done
+#5 DONE 0.0s
+
+#6 [ 2/14] WORKDIR /opt/csr-course
+#6 CACHED
+
+#4 [internal] load build context
+#4 transferring context: 532.45MB 1.2s done
+#4 DONE 1.3s
+
+#7 [ 3/14] COPY bin/ bin/
+#7 DONE 0.2s
+
+#8 [ 4/14] COPY data/ data/
+#8 DONE 0.3s
+
+#9 [ 5/14] COPY profiles/ profiles/
+#9 DONE 0.1s
+
+#10 [ 6/14] COPY solver/ solver/
+#10 DONE 0.1s
+
+#11 [ 7/14] COPY tests/ tests/
+#11 DONE 0.2s
+
+#12 [ 8/14] COPY src/ src/
+#12 DONE 0.1s
+
+#13 [ 9/14] COPY scripts/ scripts/
+#13 DONE 0.1s
+
+#14 [10/14] COPY lib/ lib/
+#14 DONE 0.1s
+
+#15 [11/14] COPY bolt/ bolt/
+#15 DONE 0.1s
+
+#16 [12/14] COPY LICENSES/ LICENSES/
+#16 DONE 0.1s
+
+#17 [13/14] COPY llvm-bolt content-manifest.json holdout-source-manifest.json v12-independent-source-manifest.json grouped-scalar-loop.patch LLVM-BASE.txt ./
+#17 DONE 0.2s
+
+#18 [14/14] RUN chmod +x llvm-bolt bin/* solver/*/original solver/*/pgo solver/*/old solver/*/tail solver/*/dispatch tests/*/original tests/*/pgo tests/*/old tests/*/tail tests/*/dispatch
+#18 DONE 0.5s
+
+#19 exporting to image
+#19 exporting layers
+#19 exporting layers 2.2s done
+#19 exporting manifest sha256:c59af6cb9108033fc15a0024c40782fb88cca860058cfc10125a9ea7d6e29297 0.0s done
+#19 exporting config sha256:0fbebcfa1884d0efed5deeead9b4c1dd910e4eec63729b7fd7099cdcd467969a 0.0s done
+#19 exporting attestation manifest sha256:9f5fdcad055749783e111d90b5900c0a8293a3ca627df7cb626d28fb06320f68 0.0s done
+#19 exporting manifest list sha256:d27d53c3416fe911f2c60fe2958b761a833c40554a979d68ec91a9db9ac5a898
+#19 exporting manifest list sha256:d27d53c3416fe911f2c60fe2958b761a833c40554a979d68ec91a9db9ac5a898 0.0s done
+#19 naming to docker.io/library/bolt-csr-spmv:1.3.0 done
+#19 unpacking to docker.io/library/bolt-csr-spmv:1.3.0
+#19 unpacking to docker.io/library/bolt-csr-spmv:1.3.0 1.4s done
+#19 DONE 3.8s

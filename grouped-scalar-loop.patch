@@ -1,34 +1,8 @@
---- a/bolt/lib/Rewrite/BinaryPassManager.cpp
-+++ b/bolt/lib/Rewrite/BinaryPassManager.cpp
-@@ -7,6 +7,7 @@
- //===----------------------------------------------------------------------===//
- 
- #include "bolt/Rewrite/BinaryPassManager.h"
-+#include "bolt/Passes/ExperimentalGroupedFmaLoop.h"
- #include "bolt/Passes/AArch64RelaxationPass.h"
- #include "bolt/Passes/Aligner.h"
- #include "bolt/Passes/AllocCombiner.h"
-@@ -51,6 +52,9 @@
- using namespace llvm;
- 
- namespace opts {
-+static cl::opt<bool> GroupedScalarMulAdd("grouped-scalar-mul-add", cl::init(false), cl::desc("Enable ordered scalar non-fused multiply/add loop grouping"));
-+static cl::opt<bool> GroupedFmaPeelTail("grouped-fma-peel-tail", cl::init(false), cl::desc("Peel the bounded 1..4 iteration tail of grouped FMA loops"));
-+static cl::opt<std::string> IndirectPrefetchProfile("indirect-prefetch-profile", cl::init(""), cl::desc("Input-bound extended loop training/selection JSON")); static cl::opt<std::string> IndirectPrefetchMode("indirect-prefetch-mode", cl::init("none"), cl::desc("Experimental indirect loop optimization: none, trip-train, selected"));
- 
- extern cl::opt<bool> PrintAll;
- extern cl::opt<bool> PrintDynoStats;
-@@ -462,6 +466,7 @@
-   Manager.registerPass(std::make_unique<ThreeWayBranch>(),
-                        opts::ThreeWayBranchFlag);
- 
-+  if(opts::IndirectPrefetchMode=="trip-train") Manager.registerPass(std::make_unique<IndirectLoopTripTraining>(opts::IndirectPrefetchMode,opts::GroupedScalarMulAdd)); else if(opts::IndirectPrefetchMode=="selected") Manager.registerPass(std::make_unique<IndirectLoopPrefetch>(opts::IndirectPrefetchMode,opts::IndirectPrefetchProfile,opts::GroupedFmaPeelTail,opts::GroupedScalarMulAdd)); else if(opts::IndirectPrefetchMode!="none") report_fatal_error("unknown indirect-prefetch-mode");
-   Manager.registerPass(std::make_unique<ReorderBasicBlocks>(PrintReordered));
- 
-   Manager.registerPass(std::make_unique<EliminateUnreachableBlocks>(PrintUCE),
+diff --git a/bolt/include/bolt/Passes/ExperimentalGroupedFmaLoop.h b/bolt/include/bolt/Passes/ExperimentalGroupedFmaLoop.h
+new file mode 100644
 --- /dev/null
 +++ b/bolt/include/bolt/Passes/ExperimentalGroupedFmaLoop.h
-@@ -0,0 +1,704 @@
+@@ -0,0 +1,751 @@
 +//===- ExperimentalGroupedFmaLoop.h -----------------------*- C++ -*-===//
 +// Part of the LLVM Project, under the Apache License v2.0 with LLVM Exceptions.
 +// SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
@@ -463,12 +437,14 @@
 +class IndirectLoopPrefetch : public BinaryFunctionPass {
 +  std::string Mode, Profile;
 +  bool PeelTail;
++  bool DispatchTail;
 +  bool EnableMulAdd;
 +
 +public:
 +  explicit IndirectLoopPrefetch(std::string M, std::string P, bool Peel = false,
-+                                bool Enable = false)
-+      : BinaryFunctionPass(false), Mode(M), Profile(P), PeelTail(Peel),
++                                bool Enable = false, bool Dispatch = false)
++      : BinaryFunctionPass(false), Mode(M), Profile(P),
++        PeelTail(Peel || Dispatch), DispatchTail(Dispatch),
 +        EnableMulAdd(Enable) {}
 +  const char *getName() const override { return "bounded-indirect-loop"; }
 +  Error runOnFunctions(BinaryContext &BC) override {
@@ -625,9 +601,18 @@
 +        };
 +        auto *Plain = make(), *Body = make();
 +        BinaryBasicBlock *Tail[4] = {nullptr, nullptr, nullptr, nullptr};
-+        if (PeelTail)
++        BinaryBasicBlock *Dispatch4 = nullptr, *Dispatch2 = nullptr,
++                         *DispatchEqual2 = nullptr;
++        if (DispatchTail) {
++          Dispatch4 = make();
++          Dispatch2 = make();
++          DispatchEqual2 = make();
++          for (int K = 3; K >= 0; --K)
++            Tail[K] = make();
++        } else if (PeelTail) {
 +          for (auto &X : Tail)
 +            X = make();
++        }
 +        Plain->setAlignment(16);
 +        Plain->setAlignmentMaxBytes(15);
 +        Body->setAlignment(16);
@@ -676,8 +661,24 @@
 +        emit(Body, {0x48, 0x29, 0xc2});
 +        emit(Body, {0x48, 0x81, 0xfa, 0x4, 0x0, 0x0, 0x0});
 +        branch(Body, Body, 7);
-+        branch(Body, PeelTail ? Tail[0] : Plain);
-+        if (PeelTail)
++        branch(Body, DispatchTail ? Dispatch4 : (PeelTail ? Tail[0] : Plain));
++        if (DispatchTail) {
++          // The preceding cmp rem, 4 is still live after ja Body.
++          branch(Dispatch4, Tail[3], 4);
++          branch(Dispatch4, Dispatch2);
++          emit(Dispatch2, {0x48, 0x81, 0xfa, 0x2, 0, 0, 0});
++          branch(Dispatch2, Tail[0], 2);
++          branch(Dispatch2, DispatchEqual2);
++          branch(DispatchEqual2, Tail[1], 4);
++          branch(DispatchEqual2, Tail[2]);
++          for (unsigned K = 0; K < 4; ++K) {
++            // All paths finish with the original compare and last-column value.
++            const unsigned End = Shape.CompareIndex + (K == 0);
++            for (unsigned J = 0; J < End; ++J)
++              Tail[K]->addInstruction(Original[J]);
++            branch(Tail[K], K == 0 ? Exit : Tail[K - 1]);
++          }
++        } else if (PeelTail)
 +          for (unsigned K = 0; K < 4; ++K) {
 +            for (unsigned J = 0; J <= Shape.CompareIndex; ++J)
 +              Tail[K]->addInstruction(Original[J]);
@@ -698,7 +699,27 @@
 +        edge(B, Plain, N - L);
 +        edge(B, Body, L);
 +        edge(Body, Body, P / 4 - L);
-+        if (PeelTail) {
++        if (DispatchTail) {
++          edge(Body, Dispatch4, L);
++          Dispatch4->setExecutionCount(L);
++          edge(Dispatch4, Tail[3], H[3]);
++          edge(Dispatch4, Dispatch2, L - H[3]);
++          Dispatch2->setExecutionCount(L - H[3]);
++          edge(Dispatch2, Tail[0], H[0]);
++          edge(Dispatch2, DispatchEqual2, H[1] + H[2]);
++          DispatchEqual2->setExecutionCount(H[1] + H[2]);
++          edge(DispatchEqual2, Tail[1], H[1]);
++          edge(DispatchEqual2, Tail[2], H[2]);
++          uint64_t Running = 0;
++          for (int K = 3; K >= 0; --K) {
++            Running += H[K];
++            Tail[K]->setExecutionCount(Running);
++            edge(Tail[K], K == 0 ? Exit : Tail[K - 1], Running);
++          }
++          Plain->setExecutionCount(T - TailI);
++          edge(Plain, Plain, T - TailI - (N - L));
++          edge(Plain, Exit, N - L);
++        } else if (PeelTail) {
 +          edge(Body, Tail[0], L);
 +          Plain->setExecutionCount(T - TailI);
 +          edge(Plain, Plain, T - TailI - (N - L));
@@ -733,3 +754,261 @@
 +} // namespace llvm
 +
 +#endif
+diff --git a/bolt/lib/Rewrite/BinaryPassManager.cpp b/bolt/lib/Rewrite/BinaryPassManager.cpp
+--- a/bolt/lib/Rewrite/BinaryPassManager.cpp
++++ b/bolt/lib/Rewrite/BinaryPassManager.cpp
+@@ -12,6 +12,7 @@
+ #include "bolt/Passes/AllocCombiner.h"
+ #include "bolt/Passes/AsmDump.h"
+ #include "bolt/Passes/CMOVConversion.h"
++#include "bolt/Passes/ExperimentalGroupedFmaLoop.h"
+ #include "bolt/Passes/FixRISCVCallsPass.h"
+ #include "bolt/Passes/FixRelaxationPass.h"
+ #include "bolt/Passes/FrameOptimizer.h"
+@@ -51,6 +52,23 @@
+ using namespace llvm;
+ 
+ namespace opts {
++static cl::opt<bool> GroupedTailDispatch(
++    "grouped-tail-dispatch", cl::init(false),
++    cl::desc(
++        "Dispatch a grouped scalar loop tail by its remaining element count"));
++static cl::opt<bool> GroupedScalarMulAdd(
++    "grouped-scalar-mul-add", cl::init(false),
++    cl::desc("Enable ordered scalar non-fused multiply/add loop grouping"));
++static cl::opt<bool> GroupedFmaPeelTail(
++    "grouped-fma-peel-tail", cl::init(false),
++    cl::desc("Peel the bounded 1..4 iteration tail of grouped FMA loops"));
++static cl::opt<std::string> IndirectPrefetchProfile(
++    "indirect-prefetch-profile", cl::init(""),
++    cl::desc("Input-bound extended loop training/selection JSON"));
++static cl::opt<std::string> IndirectPrefetchMode(
++    "indirect-prefetch-mode", cl::init("none"),
++    cl::desc(
++        "Experimental indirect loop optimization: none, trip-train, selected"));
+ 
+ extern cl::opt<bool> PrintAll;
+ extern cl::opt<bool> PrintDynoStats;
+@@ -85,25 +103,24 @@
+ cl::opt<bool> NeverPrint("never-print", cl::desc("never print"),
+                          cl::ReallyHidden, cl::cat(BoltOptCategory));
+ 
+-cl::opt<bool>
+-PrintAfterBranchFixup("print-after-branch-fixup",
+-  cl::desc("print function after fixing local branches"),
+-  cl::Hidden, cl::cat(BoltOptCategory));
+-
+-static cl::opt<bool>
+-PrintAfterLowering("print-after-lowering",
+-  cl::desc("print function after instruction lowering"),
+-  cl::Hidden, cl::cat(BoltOptCategory));
++cl::opt<bool> PrintAfterBranchFixup(
++    "print-after-branch-fixup",
++    cl::desc("print function after fixing local branches"), cl::Hidden,
++    cl::cat(BoltOptCategory));
++
++static cl::opt<bool>
++    PrintAfterLowering("print-after-lowering",
++                       cl::desc("print function after instruction lowering"),
++                       cl::Hidden, cl::cat(BoltOptCategory));
+ 
+ static cl::opt<bool> PrintEstimateEdgeCounts(
+     "print-estimate-edge-counts",
+     cl::desc("print function after edge counts are set for no-LBR profile"),
+     cl::Hidden, cl::cat(BoltOptCategory));
+ 
+-cl::opt<bool>
+-PrintFinalized("print-finalized",
+-  cl::desc("print function after CFG is finalized"),
+-  cl::Hidden, cl::cat(BoltOptCategory));
++cl::opt<bool> PrintFinalized("print-finalized",
++                             cl::desc("print function after CFG is finalized"),
++                             cl::Hidden, cl::cat(BoltOptCategory));
+ 
+ static cl::opt<bool>
+     PrintFOP("print-fop",
+@@ -462,6 +479,16 @@
+   Manager.registerPass(std::make_unique<ThreeWayBranch>(),
+                        opts::ThreeWayBranchFlag);
+ 
++  if (opts::IndirectPrefetchMode == "trip-train")
++    Manager.registerPass(std::make_unique<IndirectLoopTripTraining>(
++        opts::IndirectPrefetchMode, opts::GroupedScalarMulAdd));
++  else if (opts::IndirectPrefetchMode == "selected")
++    Manager.registerPass(std::make_unique<IndirectLoopPrefetch>(
++        opts::IndirectPrefetchMode, opts::IndirectPrefetchProfile,
++        opts::GroupedFmaPeelTail, opts::GroupedScalarMulAdd,
++        opts::GroupedTailDispatch));
++  else if (opts::IndirectPrefetchMode != "none")
++    report_fatal_error("unknown indirect-prefetch-mode");
+   Manager.registerPass(std::make_unique<ReorderBasicBlocks>(PrintReordered));
+ 
+   Manager.registerPass(std::make_unique<EliminateUnreachableBlocks>(PrintUCE),
+diff --git a/bolt/test/X86/csr-grouped-dispatch.test b/bolt/test/X86/csr-grouped-dispatch.test
+new file mode 100644
+--- /dev/null
++++ b/bolt/test/X86/csr-grouped-dispatch.test
+@@ -0,0 +1,12 @@
++# REQUIRES: system-linux, x86-registered-target
++# RUN: llvm-mc -filetype=obj -triple=x86_64-unknown-linux-gnu --defsym=FUSED=0 --defsym=BAD=0 %S/Inputs/csr-grouped-loop.s -o %t.o
++# RUN: %clang -O2 -ffp-contract=off -fno-pie -no-pie  %S/Inputs/csr-grouped-main.c %t.o -Wl,--emit-relocs,--discard-all -lm -o %t.exe
++# RUN: llvm-nm -an %t.o > %t.nm
++# RUN: python3 %S/Inputs/csr-grouped-profile.py %t.exe %t.nm %t
++# RUN: llvm-bolt %t.exe --data=%t.fdata --indirect-prefetch-mode=selected --grouped-scalar-mul-add --indirect-prefetch-profile=%t.json --grouped-tail-dispatch --reorder-blocks=ext-tsp -o %t.out 2>&1 | FileCheck %s
++# CHECK: TRIP-SELECT applied probe entries 65 iterations 2145
++# RUN: %t.exe
++# RUN: %t.out
++# RUN: llvm-objdump -d %t.out | FileCheck %s --check-prefix=ASM
++# ASM: mulsd
++# ASM: addsd
+diff --git a/bolt/test/X86/csr-grouped-fma.test b/bolt/test/X86/csr-grouped-fma.test
+new file mode 100644
+--- /dev/null
++++ b/bolt/test/X86/csr-grouped-fma.test
+@@ -0,0 +1,11 @@
++# REQUIRES: system-linux, x86-registered-target
++# RUN: llvm-mc -filetype=obj -triple=x86_64-unknown-linux-gnu --defsym=FUSED=1 --defsym=BAD=0 %S/Inputs/csr-grouped-loop.s -o %t.o
++# RUN: %clang -O2 -ffp-contract=off -fno-pie -no-pie -DFMA_REFERENCE %S/Inputs/csr-grouped-main.c %t.o -Wl,--emit-relocs,--discard-all -lm -o %t.exe
++# RUN: llvm-nm -an %t.o > %t.nm
++# RUN: python3 %S/Inputs/csr-grouped-profile.py %t.exe %t.nm %t
++# RUN: llvm-bolt %t.exe --data=%t.fdata --indirect-prefetch-mode=selected --grouped-scalar-mul-add --indirect-prefetch-profile=%t.json --grouped-fma-peel-tail --reorder-blocks=ext-tsp -o %t.out 2>&1 | FileCheck %s
++# CHECK: TRIP-SELECT applied probe entries 65 iterations 2145
++# RUN: %t.exe
++# RUN: %t.out
++# RUN: llvm-objdump -d %t.out | FileCheck %s --check-prefix=ASM
++# ASM: vfmadd231sd
+diff --git a/bolt/test/X86/csr-grouped-negative.test b/bolt/test/X86/csr-grouped-negative.test
+new file mode 100644
+--- /dev/null
++++ b/bolt/test/X86/csr-grouped-negative.test
+@@ -0,0 +1,7 @@
++# REQUIRES: system-linux, x86-registered-target
++# RUN: llvm-mc -filetype=obj -triple=x86_64-unknown-linux-gnu --defsym=FUSED=0 --defsym=BAD=1 %S/Inputs/csr-grouped-loop.s -o %t.o
++# RUN: %clang -O2 -ffp-contract=off -fno-pie -no-pie  %S/Inputs/csr-grouped-main.c %t.o -Wl,--emit-relocs,--discard-all -lm -o %t.exe
++# RUN: llvm-nm -an %t.o > %t.nm
++# RUN: python3 %S/Inputs/csr-grouped-profile.py %t.exe %t.nm %t
++# RUN: not --crash llvm-bolt %t.exe --data=%t.fdata --indirect-prefetch-mode=selected --grouped-scalar-mul-add --indirect-prefetch-profile=%t.json --grouped-tail-dispatch --reorder-blocks=ext-tsp -o %t.out 2>&1 | FileCheck %s
++# CHECK: selected loop not recognized
+diff --git a/bolt/test/X86/csr-grouped-nonfused.test b/bolt/test/X86/csr-grouped-nonfused.test
+new file mode 100644
+--- /dev/null
++++ b/bolt/test/X86/csr-grouped-nonfused.test
+@@ -0,0 +1,12 @@
++# REQUIRES: system-linux, x86-registered-target
++# RUN: llvm-mc -filetype=obj -triple=x86_64-unknown-linux-gnu --defsym=FUSED=0 --defsym=BAD=0 %S/Inputs/csr-grouped-loop.s -o %t.o
++# RUN: %clang -O2 -ffp-contract=off -fno-pie -no-pie  %S/Inputs/csr-grouped-main.c %t.o -Wl,--emit-relocs,--discard-all -lm -o %t.exe
++# RUN: llvm-nm -an %t.o > %t.nm
++# RUN: python3 %S/Inputs/csr-grouped-profile.py %t.exe %t.nm %t
++# RUN: llvm-bolt %t.exe --data=%t.fdata --indirect-prefetch-mode=selected --grouped-scalar-mul-add --indirect-prefetch-profile=%t.json --grouped-fma-peel-tail --reorder-blocks=ext-tsp -o %t.out 2>&1 | FileCheck %s
++# CHECK: TRIP-SELECT applied probe entries 65 iterations 2145
++# RUN: %t.exe
++# RUN: %t.out
++# RUN: llvm-objdump -d %t.out | FileCheck %s --check-prefix=ASM
++# ASM: mulsd
++# ASM: addsd
+diff --git a/bolt/test/X86/Inputs/csr-grouped-loop.s b/bolt/test/X86/Inputs/csr-grouped-loop.s
+new file mode 100644
+--- /dev/null
++++ b/bolt/test/X86/Inputs/csr-grouped-loop.s
+@@ -0,0 +1,57 @@
++.text
++.globl probe_entry
++.type probe_entry,@function
++probe_entry:
++.cfi_startproc
++sub $8,%rsp
++.cfi_adjust_cfa_offset 8
++call probe
++pushfq
++pop %r10
++mov %rax,0(%r9)
++mov %rcx,8(%r9)
++mov %rdx,16(%r9)
++and $0x8d5,%r10
++mov %r10,24(%r9)
++movsd %xmm1,32(%r9)
++add $8,%rsp
++.cfi_adjust_cfa_offset -8
++ret
++.cfi_endproc
++.size probe_entry,.-probe_entry
++.globl probe
++.type probe,@function
++probe:
++.cfi_startproc
++mov %r8,%r9
++mov %rcx,%r8
++mov %rdi,%rcx
++mov %rsi,%rdi
++mov %rdx,%rsi
++xor %eax,%eax
++pxor %xmm1,%xmm1
++csr_enter:
++jmp csr_loop
++csr_loop:
++movl (%rdi,%rax,4),%edx
++.if FUSED
++vmovsd (%r8,%rax,8),%xmm0
++addq $1,%rax
++vfmadd231sd (%rsi,%rdx,8),%xmm0,%xmm1
++.else
++movsd (%rsi,%rdx,8),%xmm0
++mulsd (%r8,%rax,8),%xmm0
++addq $1,%rax
++addsd %xmm0,%xmm1
++.endif
++.if BAD
++movsd %xmm1,(%r9)
++.endif
++cmpq %rax,%rcx
++csr_backedge:
++jne csr_loop
++csr_exit:
++ret
++.cfi_endproc
++.size probe,.-probe
++.section .note.GNU-stack,"",@progbits
+diff --git a/bolt/test/X86/Inputs/csr-grouped-main.c b/bolt/test/X86/Inputs/csr-grouped-main.c
+new file mode 100644
+--- /dev/null
++++ b/bolt/test/X86/Inputs/csr-grouped-main.c
+@@ -0,0 +1,24 @@
++#include <stdint.h>
++#include <math.h>
++#include <stdio.h>
++#include <string.h>
++struct state {uint64_t j,end,column,flags;double sum;};
++extern void probe_entry(uint64_t,const uint32_t*,const double*,const double*,struct state*);
++int main(void){
++#ifdef FMA_REFERENCE
++if(!__builtin_cpu_supports("fma"))return 0;
++#endif
++uint32_t ci[65];double a[65],x[64];uint64_t hash=0;
++for(int k=0;k<64;k++)x[k]=(k-32)/17.0;
++for(int k=0;k<65;k++){ci[k]=(k*13+7)%64;a[k]=(k%37-18)/31.0;}
++for(uint64_t n=1;n<=65;n++){struct state s;memset(&s,0,sizeof s);probe_entry(n,ci,x,a,&s);
++double ref=0;for(uint64_t j=0;j<n;j++){
++#ifdef FMA_REFERENCE
++ref=fma(a[j],x[ci[j]],ref);
++#else
++volatile double p=a[j]*x[ci[j]];ref+=p;
++#endif
++}
++if(s.j!=n||s.end!=n||s.column!=ci[n-1]||s.flags!=0x44||memcmp(&s.sum,&ref,8))return 1;
++uint64_t bits;memcpy(&bits,&s.sum,8);hash=hash*31+bits;}
++printf("{\"exit_lengths\":65,\"flags\":68,\"hash\":\"%016lx\"}\n",hash);return 0;}
+diff --git a/bolt/test/X86/Inputs/csr-grouped-profile.py b/bolt/test/X86/Inputs/csr-grouped-profile.py
+new file mode 100644
+--- /dev/null
++++ b/bolt/test/X86/Inputs/csr-grouped-profile.py
+@@ -0,0 +1,10 @@
++import hashlib,json,pathlib,sys
++binary,symbols,output=sys.argv[1:]
++addresses={line.split()[2]:int(line.split()[0],16) for line in pathlib.Path(symbols).read_text().splitlines() if len(line.split())==3}
++base=addresses['probe'];offset=addresses['csr_loop']-base;branch=addresses['csr_backedge']-base;end=addresses['csr_exit']-base;enter=addresses['csr_enter']-base
++N=65;I=sum(range(1,N+1));longs=list(range(17,N+1));P=sum((n-1)//4*4 for n in longs)
++counts=dict(entries=N,iterations=I,prefetch_iterations=P,plain_iterations=I-P,eligible_entries=len(longs),odd_long_entries=0,local_low=0,local_high=63)
++counts.update({'long_tail_'+str(k):sum((n-1)%4+1==k for n in longs) for k in range(1,5)})
++profile=dict(schema='bolt-group-u4-d0-m16-h2-v1',single_threaded_training=True,source_sha256=hashlib.sha256(pathlib.Path(binary).read_bytes()).hexdigest(),distance=0,unroll=4,loops=[dict(function='probe',offset=offset,selected=True,arithmetic='mul-add-separate',counts=counts)])
++pathlib.Path(output+'.json').write_text(json.dumps(profile))
++pathlib.Path(output+'.fdata').write_text(f'0 [unknown] 0 1 probe 0 0 {N}\n1 probe {enter:x} 1 probe {offset:x} 0 {N}\n1 probe {branch:x} 1 probe {offset:x} 0 {I-N}\n1 probe {branch:x} 1 probe {end:x} 0 {N}\n')

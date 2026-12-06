@@ -1,0 +1,7 @@
+# REQUIRES: system-linux, x86-registered-target
+# RUN: llvm-mc -filetype=obj -triple=x86_64-unknown-linux-gnu --defsym=FUSED=0 --defsym=BAD=1 %S/Inputs/csr-grouped-loop.s -o %t.o
+# RUN: %clang -O2 -ffp-contract=off -fno-pie -no-pie  %S/Inputs/csr-grouped-main.c %t.o -Wl,--emit-relocs,--discard-all -lm -o %t.exe
+# RUN: llvm-nm -an %t.o > %t.nm
+# RUN: python3 %S/Inputs/csr-grouped-profile.py %t.exe %t.nm %t
+# RUN: not --crash llvm-bolt %t.exe --data=%t.fdata --indirect-prefetch-mode=selected --grouped-scalar-mul-add --indirect-prefetch-profile=%t.json --grouped-tail-dispatch --reorder-blocks=ext-tsp -o %t.out 2>&1 | FileCheck %s
+# CHECK: selected loop not recognized

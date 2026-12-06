@@ -1,0 +1,36 @@
+{
+  "created_utc": "2026-12-06T04:39:00.730862+00:00",
+  "plan_sha256": "520cf6eb1de68af8c3a0acaf7c2953a08d82f50db472140acb50dc9a77937251",
+  "v12_commit": "59990ecad7f35fb096cb0eef8de69ace129a5274",
+  "llvm_base": "37a8dd4eb2d22ffe4ed1f71b3f0b5aa6df7c7820",
+  "baseline_files": 242,
+  "independent_manifest_sha256": "8a883598a782e7de2659a275a8d2b4c8d9a6ee80971278eabb71d51a8a3c66f1",
+  "development": [
+    "bcsstk17",
+    "bcsstk28",
+    "s1rmt3m1",
+    "bcsstk34",
+    "bcsstk35",
+    "s2rmq4m1"
+  ],
+  "pilot": {
+    "rounds": 12,
+    "target_seconds": 0.15,
+    "seeds": {
+      "a": 86028121,
+      "b": 104395301,
+      "validation": 122949829
+    },
+    "bootstrap": 4000,
+    "incremental_gate": [
+      1.0,
+      0.5
+    ],
+    "baseline_gate": [
+      2.0,
+      1.0
+    ],
+    "validation": "CI lower > 0 vs frozen v12 policy and pgo; freeze after b, never reselect on validation"
+  },
+  "published_v12_zip_sha256": "39baaf8ace9ca29621feda662713c3eddbaed2e404df466973af9ef6f453aae5"
+}

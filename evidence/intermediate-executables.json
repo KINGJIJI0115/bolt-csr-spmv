@@ -1,0 +1,158 @@
+[
+  {
+    "path": "container/cold/verification/rebuild/dispatch",
+    "sha256": "1af51f512997d196d863c3ed39fad80fa5cc83693ef901bddf909ca224406b21",
+    "bytes": 6298400,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "container/cold/verification/rebuild/old",
+    "sha256": "f02a1bbd154ad4b973a674afe5ac90a6f254ad6cce43cb21fefbc693fef3d237",
+    "bytes": 6298432,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "container/cold/verification/rebuild/pgo",
+    "sha256": "dd29bdc49ae018f8ed078cf0029e79e999fdf44fb3bf90ef270ab521f9cb398a",
+    "bytes": 6298256,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "container/cold/verification/rebuild/tail",
+    "sha256": "8310585df5864644cbb451db21d10caf5a3413e46b9fab1d2b5e9f88df91c89d",
+    "bytes": 6298464,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "container/warm/verification/rebuild/dispatch",
+    "sha256": "27719a8a9bbd2b8c393e3051558c9f1815f531354d5aa5218ea9b32492428fa5",
+    "bytes": 6298400,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "container/warm/verification/rebuild/old",
+    "sha256": "7b982aea6cafb14851b719affd7e37be7b89b01b235535fcc859f049eb8befb8",
+    "bytes": 6298432,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "container/warm/verification/rebuild/pgo",
+    "sha256": "aca541c7d743d4bacb9265d8a756a88e03609e8a80d0c5c46a18d3c381a6bcd2",
+    "bytes": 6298256,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "container/warm/verification/rebuild/tail",
+    "sha256": "7a5091dcc28fc6124134a22c39f1d36be721f1d9bf91d384f05b2230b2bddb1a",
+    "bytes": 6298464,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "cost-local/training/instrumented",
+    "sha256": "5a50bbaca2ca9008a7855ca1db0e080a748da398f22468b4c6c2163a6dd28677",
+    "bytes": 6377424,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "cost-local/training/old",
+    "sha256": "6a01226d604d15be1293825aaacd7b72b5d20fc84017f69c19e4c6d0802e5134",
+    "bytes": 6300560,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "cost-local/training/tail",
+    "sha256": "060469939cc5d98680fc22413ac8bc872c230d18955231f7032498ca659026b1",
+    "bytes": 6300592,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "cost-local/training/trip/dump.so",
+    "sha256": "f535f45057b4c3561438c48dcb9af68c1f06cdc3db521a353d484504da725ac4",
+    "bytes": 15768,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "cost-local/training/trip/instrumented",
+    "sha256": "a96279ae6517234d6d6d276bbe14260c683de64be1ef2e4fe2a91ddbe60b368b",
+    "bytes": 4210560,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "cost-server/training/instrumented",
+    "sha256": "c88ec2ea9ece61dbba1cecd3f3a18d93fb3c8ddbf01fdf267c41388e5bd996f1",
+    "bytes": 6377296,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "cost-server/training/old",
+    "sha256": "5383ab09c3528fdaabbee7229f92c19cd4d7f676d271636a3227974770f22ac5",
+    "bytes": 6300400,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "cost-server/training/tail",
+    "sha256": "e51db2ed13b573cf5e9bfd6cefe3de059b0f9ed11dc26ab1b8ecc6bdd15f8195",
+    "bytes": 6300432,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "cost-server/training/trip/dump.so",
+    "sha256": "8f24e6e8d315f5122d2d1e01447db099979174d00f9f9d6c2bd426473177a7be",
+    "bytes": 15768,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "cost-server/training/trip/instrumented",
+    "sha256": "1d4102d3875310b818055c9ccd15c6f94f444db152285a6a94b0c022e5edfab4",
+    "bytes": 4210496,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "delivery-verify-local/verification/rebuild/dispatch",
+    "sha256": "e5fb509b2778b97a6c1ada0bebf0951806c8dcef278f242a6a33439364f20084",
+    "bytes": 6298848,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "delivery-verify-local/verification/rebuild/old",
+    "sha256": "7f81ff83ea829e8b947c18aff381d1ef7ef7bda66f42af2bd1c78c025aafd84e",
+    "bytes": 6298880,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "delivery-verify-local/verification/rebuild/pgo",
+    "sha256": "d67052de7bd71c6f8d318c03f91f0323b46686909413cbc0c77f77df35adb904",
+    "bytes": 6298608,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "delivery-verify-local/verification/rebuild/tail",
+    "sha256": "c794f92470d02f0c3cc4538668a110298c12844b27a2feeb8dfd72199a9eed71",
+    "bytes": 6298912,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "delivery-verify-server/verification/rebuild/dispatch",
+    "sha256": "1f3427a52784f933c21460b577ffaeb16a9ef4b34a8f6468cf72d142ca6520c8",
+    "bytes": 6298560,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "delivery-verify-server/verification/rebuild/old",
+    "sha256": "5598d6454223fea64e79ff455db922007a1de13953cd0648bfff9af43e0ba3b0",
+    "bytes": 6298592,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "delivery-verify-server/verification/rebuild/pgo",
+    "sha256": "d2693cd1d4137823ba76e02620ed20074f9d447314632992e0069d8885c70e10",
+    "bytes": 6298368,
+    "reason": "regenerable build/verification executable"
+  },
+  {
+    "path": "delivery-verify-server/verification/rebuild/tail",
+    "sha256": "7a3a8e2defc0e69daf3334ccb7742830d244d2bbb10823aaabf024711af3c368",
+    "bytes": 6298624,
+    "reason": "regenerable build/verification executable"
+  }
+]

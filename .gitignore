@@ -1,5 +1,6 @@
 results/
 __pycache__/
 *.pyc
-*.csr
 *.docker.tar.gz
+*.zip
+.env

@@ -1,0 +1,66 @@
+{
+  "version": "nonfused-full-v1",
+  "stage_seeds": {
+    "a": 86028121,
+    "b": 104395301,
+    "validation": 122949829
+  },
+  "rounds": 12,
+  "target_seconds": 0.15,
+  "max_reps": 30000,
+  "baseline_gate": [
+    2.0,
+    1.0
+  ],
+  "incremental_gate": [
+    1.0,
+    0.5
+  ],
+  "structural_gate": {
+    "median_min": 24,
+    "median_max": 64,
+    "p99_max": 128,
+    "long_threshold": 16,
+    "long_fraction_min": 0.8,
+    "vector_bytes_max": 262144
+  },
+  "bootstrap_samples": 4000,
+  "bootstrap_seed": 8128,
+  "validation": "all selected gains lower CI > 0; tail also vs frozen baseline",
+  "excluded_policy": "pgo; still measure all candidates as fixed diagnostics",
+  "original": "GCC -O3 scalar kernel, default ISA, separate multiply and add",
+  "old": "new non-fused grouping, not the old FMA executable",
+  "tail": "new non-fused grouping with tail peeling",
+  "v11": "executable sections identical to pgo for this input",
+  "matrices": [
+    "bcsstk17",
+    "bcsstk28",
+    "s1rmt3m1",
+    "bcsstk34",
+    "bcsstk35",
+    "s2rmq4m1"
+  ],
+  "variants": [
+    "original",
+    "pgo",
+    "old",
+    "tail",
+    "dispatch"
+  ],
+  "compare": "dispatch vs v1.2 frozen selection AND fixed tail; both calibration gates 1/.5%, third lower>0",
+  "binary_sha256": {
+    "original": "90d361174d8104cd4a25a9f6f3d39ddb7ceb175e381ab818975a43aa19b893bf",
+    "pgo": "fc95537f297ff4d46b39bd9cca17001f1823031f3783bffd47208210b3aeb2d4",
+    "old": "5f6163b1a53d50497c0889e5420709fb0066d7e10b770dbd27b53a49c0559ef8",
+    "tail": "c83a771a089bb610cc5fb021daf1161daaaf0f615d7fee3cfd3b5bcfe7c4ae04",
+    "dispatch": "ea4a41d8bd57a64685428ba3c00c62a1995779238d92bfa123541a73a0ea395f"
+  },
+  "matrices_sha256": {
+    "bcsstk17": "8a75e585b73128a382e950533fff0c9842c1d5d8ecaf10a7b6333bf2f1d341a1",
+    "bcsstk28": "81e7a5b9ff6563fcedb65212554013cf682b3a78087f85c1e954bcb86c3dacb5",
+    "s1rmt3m1": "a5173b8db01948ab574e79df8ce34bbb2982a85185b341ad914ea6f1136d04d2",
+    "bcsstk34": "4ec958922796755d1f6069d4df383ab823ed4d598eb81d8e0cdb3e4a72179045",
+    "bcsstk35": "8132775ac1bc00d4d01f175f28e4575fbd280f4ec60c7b1fd0e17f6877408ff2",
+    "s2rmq4m1": "663fda3aa7dda49958258d21fad94d3319ee4df138c6e648fe46bcea41d5e4b6"
+  }
+}

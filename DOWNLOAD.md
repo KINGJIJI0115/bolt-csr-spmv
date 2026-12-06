@@ -1,43 +1,22 @@
-# 下载与复现指南（`v1.2.0`）
+# 完整交付包下载
 
-## 1. 下载完整交付包
+v1.3.0 的完整交付由两个附件组成，发布位置为 [GitHub Releases](https://github.com/KINGJIJI0115/bolt-csr-spmv/releases)。本地候选包已准备相同文件名，发布后使用以下地址：
 
-打开仓库右侧 Releases，进入 **`v1.2.0`**（或直接使用下方直达链接），将两份附件下载至同一目录：
+- [bolt-csr-spmv-v1.3.0-complete.zip](https://github.com/KINGJIJI0115/bolt-csr-spmv/releases/download/v1.3.0/bolt-csr-spmv-v1.3.0-complete.zip)
+- [SHA256SUMS.txt](https://github.com/KINGJIJI0115/bolt-csr-spmv/releases/download/v1.3.0/SHA256SUMS.txt)
 
-- [bolt-csr-spmv-v1.2.0-rc1-complete.zip](https://github.com/KINGJIJI0115/bolt-csr-spmv/releases/download/v1.2.0/bolt-csr-spmv-v1.2.0-rc1-complete.zip)（289.17 MB）
-- [bolt-csr-spmv-v1.2.0-rc1-complete.zip.sha256](https://github.com/KINGJIJI0115/bolt-csr-spmv/releases/download/v1.2.0/bolt-csr-spmv-v1.2.0-rc1-complete.zip.sha256)
+ZIP 包含代码补丁、设计文档、Linux x86-64 的 `llvm-bolt` 与候选程序、全部 28 个 CSR 矩阵、测试脚本、正式实验原始记录，以及可以直接导入的 Docker 镜像。镜像归档同时包含固定基础镜像，验收流程可以关闭网络运行。
 
-请勿使用 GitHub 自动生成的 `Source code` 压缩包替代完整附件。完整 ZIP 内置 `llvm-bolt`、23 个真实 CSR 矩阵、可离线加载的 Docker 镜像（221.67 MB）、完整补丁、安全性测试与全量实验记录，运行期间无需联网下载额外数据。为保持已核验二进制与归档逐字节一致，压缩包文件名、解压目录及镜像标签保留 `v1.2.0-rc1`。
-
-## 2. 校验与解压
-
-Linux / WSL：
+将两个附件放在同一个目录，执行：
 
 ```bash
-sha256sum -c bolt-csr-spmv-v1.2.0-rc1-complete.zip.sha256
-unzip bolt-csr-spmv-v1.2.0-rc1-complete.zip
-cd bolt-csr-spmv-v1.2.0-rc1
 sha256sum -c SHA256SUMS.txt
+unzip bolt-csr-spmv-v1.3.0-complete.zip
+cd bolt-csr-spmv-v1.3.0
+sha256sum -c SHA256SUMS.txt
+gzip -dc bolt-csr-spmv-v1.3.0.docker.tar.gz | docker load
 ```
 
-Windows PowerShell 也可先校验并解压，随后在 WSL 中进入解压目录运行 Docker 命令：
+外部清单校验 ZIP，解压后的同名清单校验包内文件。随后按照 [复现说明](复现说明.md) 运行默认自动校准入口。
 
-```powershell
-Get-FileHash .\bolt-csr-spmv-v1.2.0-rc1-complete.zip -Algorithm SHA256
-Expand-Archive .\bolt-csr-spmv-v1.2.0-rc1-complete.zip -DestinationPath .\unpacked
-```
-
-## 3. 加载离线镜像并运行验收
-
-```bash
-docker load -i bolt-csr-spmv-v1.2.0-rc1.docker.tar.gz
-mkdir -p results
-docker run --rm --network none --hostname bolt-csr-v12 \
-  -v "$PWD/results:/results" bolt-csr-spmv:1.2.0-rc1 \
-  calibrate --cohort regression --cpu 2 --out /results/regression
-docker run --rm --network none --hostname bolt-csr-v12 \
-  -v "$PWD/results:/results" bolt-csr-spmv:1.2.0-rc1 \
-  calibrate --cohort independent --cpu 2 --out /results/independent
-```
-
-完整运行选项（固定对照、仅验证、`run-selected` 及源码构建步骤）请参见 [复现说明.md](复现说明.md)。轻量仓库根目录使用 `REPOSITORY-SHA256SUMS.txt` 校验；完整交付包使用解压目录内的 `SHA256SUMS.txt` 校验。历史版本可分别访问 [v1.1.0 Release](https://github.com/KINGJIJI0115/bolt-csr-spmv/releases/tag/v1.1.0) 与 [v1.0.0 Release](https://github.com/KINGJIJI0115/bolt-csr-spmv/releases/tag/v1.0.0)。
+GitHub 自动生成的 “Source code (zip)” 和 “Source code (tar.gz)” 对应轻量仓库；完整实验材料请下载上述 `complete.zip`。只下载源码的读者可以先阅读设计、源码和全部正式计时记录；执行实验所需的程序、矩阵和镜像在完整包内。以上 `v1.3.0` 地址随 Release 上传生效，本地候选包保持完全一致的目录结构与校验方式。

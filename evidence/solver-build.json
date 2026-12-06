@@ -1,0 +1,67 @@
+{
+  "training_matrix": "bcsstk14",
+  "variants": {
+    "noinline": {
+      "matched_loops": [
+        {
+          "function": "spmv",
+          "offset": 56
+        }
+      ],
+      "development_result": {
+        "schema": "csr-solver-output-v1",
+        "rhs": 1,
+        "converged": 1,
+        "iterations": 434,
+        "max_iterations_per_rhs": 36120,
+        "relative_true_residual": 9.905924647868991e-11,
+        "solution_hash": "048f3c2cc58b2930",
+        "residual_hash": "548631f2b7dd3e36",
+        "trace_hash": "09c3220eba2ec4cc",
+        "solve_seconds": 0.011870892,
+        "in_process_seconds": 0.017597158,
+        "spmv_seconds_diagnostic": 0.0,
+        "spmv_calls": 437,
+        "diagnostic": false
+      }
+    },
+    "default-inline": {
+      "matched_loops": [
+        {
+          "function": "spmv",
+          "offset": 56
+        }
+      ],
+      "development_result": {
+        "schema": "csr-solver-output-v1",
+        "rhs": 1,
+        "converged": 1,
+        "iterations": 434,
+        "max_iterations_per_rhs": 36120,
+        "relative_true_residual": 9.905924647868991e-11,
+        "solution_hash": "048f3c2cc58b2930",
+        "residual_hash": "548631f2b7dd3e36",
+        "trace_hash": "09c3220eba2ec4cc",
+        "solve_seconds": 0.010122555,
+        "in_process_seconds": 0.016527025,
+        "spmv_seconds_diagnostic": 0.0,
+        "spmv_calls": 437,
+        "diagnostic": false
+      }
+    }
+  },
+  "cost_seconds": {
+    "noinline_branch_training": 0.5070984410000108,
+    "noinline_trip_training": 0.293812422000002,
+    "noinline_pgo_rewrite": 0.026018332000006694,
+    "noinline_old_rewrite": 0.019877942999983134,
+    "noinline_tail_rewrite": 0.020205672000003005,
+    "noinline_dispatch_rewrite": 0.021015320000003612,
+    "default-inline_branch_training": 0.43289931900000056,
+    "default-inline_trip_training": 0.24385352499999158,
+    "default-inline_pgo_rewrite": 0.021607982999995556,
+    "default-inline_old_rewrite": 0.01880161799999769,
+    "default-inline_tail_rewrite": 0.016955333999987943,
+    "default-inline_dispatch_rewrite": 0.019921679999981734
+  }
+}

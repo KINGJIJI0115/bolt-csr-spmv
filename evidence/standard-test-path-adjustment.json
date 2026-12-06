@@ -1,0 +1,6 @@
+{
+  "reason": "Standalone LLVM config exports build-release/bin without FileCheck; use isolated directory containing freshly built BOLT and existing LLVM support tools.",
+  "config": "/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-build/test/lit.site.cfg.py",
+  "tool_dir": "/home/jiji/prefetch-indirect-pilot/v13-20261206/standard-build/bin",
+  "upstream_tests_modified": false
+}

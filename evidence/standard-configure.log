@@ -1,0 +1,12 @@
+-- Targeting X86 in llvm-bolt
+-- Building BOLT runtime libraries for x86_64
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/jiji/prefetch-indirect-pilot/v13-20261206/standard-build
+CMake Warning at CMakeLists.txt:3 (message):
+  Your CMake version is 3.22.1.  Starting with LLVM 24, the minimum version
+  of CMake required to build LLVM will become 3.31.0, and using an older
+  CMake will become an error.  Please upgrade your CMake to at least 3.31.0
+  now to avoid issues in the future.
+
+

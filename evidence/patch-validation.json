@@ -1,0 +1,15 @@
+{
+  "base": "37a8dd4eb2d22ffe4ed1f71b3f0b5aa6df7c7820",
+  "apply_check": true,
+  "applied_files_equal": [
+    "bolt/include/bolt/Passes/ExperimentalGroupedFmaLoop.h",
+    "bolt/lib/Rewrite/BinaryPassManager.cpp",
+    "bolt/test/X86/csr-grouped-dispatch.test",
+    "bolt/test/X86/csr-grouped-fma.test",
+    "bolt/test/X86/csr-grouped-negative.test",
+    "bolt/test/X86/csr-grouped-nonfused.test",
+    "bolt/test/X86/Inputs/csr-grouped-loop.s",
+    "bolt/test/X86/Inputs/csr-grouped-main.c",
+    "bolt/test/X86/Inputs/csr-grouped-profile.py"
+  ]
+}

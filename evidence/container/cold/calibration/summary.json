@@ -1,0 +1,914 @@
+{
+  "schema": "csr-tiered-spmv-results-v1",
+  "status": "validated",
+  "decisions": {
+    "bcsstk13": {
+      "baseline_policy": "old",
+      "new_policy": "old",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "old",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 25.86533124671656,
+        "ci95": [
+          25.63493330149744,
+          26.132418805869296
+        ]
+      },
+      "needs_review": false
+    },
+    "bcsstk14": {
+      "baseline_policy": "old",
+      "new_policy": "old",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "old",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 33.63254845927346,
+        "ci95": [
+          33.34806437831204,
+          33.89347173606926
+        ]
+      },
+      "needs_review": false
+    },
+    "bcsstk15": {
+      "baseline_policy": "old",
+      "new_policy": "old",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "old",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 21.296763806302245,
+        "ci95": [
+          20.686831907448344,
+          21.8116777252485
+        ]
+      },
+      "needs_review": false
+    },
+    "bcsstk16": {
+      "baseline_policy": "old",
+      "new_policy": "old",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "old",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 17.98107743129259,
+        "ci95": [
+          17.362903746852908,
+          18.563312742590853
+        ]
+      },
+      "needs_review": false
+    },
+    "bcsstk17": {
+      "baseline_policy": "old",
+      "new_policy": "old",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "old",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 11.217130476377779,
+        "ci95": [
+          9.787186954611371,
+          12.473277337055844
+        ]
+      },
+      "needs_review": false
+    },
+    "bcsstk19": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_extended",
+      "v12_policy": "pgo",
+      "tier": "extended",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "bcsstk22": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_extended",
+      "v12_policy": "pgo",
+      "tier": "extended",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "bcsstk24": {
+      "baseline_policy": "old",
+      "new_policy": "old",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "old",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 17.407611796201273,
+        "ci95": [
+          16.84843243532518,
+          18.02162565794284
+        ]
+      },
+      "needs_review": false
+    },
+    "bcsstk26": {
+      "baseline_policy": "old",
+      "new_policy": "old",
+      "selection_reason": "two_batches_same_gates_extended",
+      "v12_policy": "pgo",
+      "tier": "extended",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 17.747647965844116,
+        "ci95": [
+          16.43443339118492,
+          18.875197671524734
+        ]
+      },
+      "needs_review": false
+    },
+    "bcsstk27": {
+      "baseline_policy": "old",
+      "new_policy": "old",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "old",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 16.992587625104306,
+        "ci95": [
+          16.19761598022268,
+          18.19335613928854
+        ]
+      },
+      "needs_review": false
+    },
+    "bcsstk28": {
+      "baseline_policy": "old",
+      "new_policy": "old",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "old",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 15.35301079595106,
+        "ci95": [
+          14.281931863219455,
+          16.224590285853612
+        ]
+      },
+      "needs_review": false
+    },
+    "bcsstk29": {
+      "baseline_policy": "old",
+      "new_policy": "old",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "old",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 14.805507176222099,
+        "ci95": [
+          13.929504617952304,
+          15.768867150687871
+        ]
+      },
+      "needs_review": false
+    },
+    "bcsstk32": {
+      "baseline_policy": "pgo",
+      "new_policy": "tail",
+      "selection_reason": "two_batches_same_gates_extended",
+      "v12_policy": "pgo",
+      "tier": "extended",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 9.454054741120776,
+        "ci95": [
+          6.83921119677996,
+          11.822171925659408
+        ]
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 9.454054741120776,
+        "ci95": [
+          6.83921119677996,
+          11.822171925659408
+        ]
+      },
+      "needs_review": false
+    },
+    "bcsstk33": {
+      "baseline_policy": "old",
+      "new_policy": "old",
+      "selection_reason": "two_batches_same_gates_extended",
+      "v12_policy": "pgo",
+      "tier": "extended",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 13.616965687683614,
+        "ci95": [
+          12.74924186851878,
+          14.446924859151055
+        ]
+      },
+      "needs_review": false
+    },
+    "bcsstk34": {
+      "baseline_policy": "old",
+      "new_policy": "old",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "old",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 19.77414033663729,
+        "ci95": [
+          19.479298058208606,
+          20.064151288527142
+        ]
+      },
+      "needs_review": false
+    },
+    "bcsstk35": {
+      "baseline_policy": "old",
+      "new_policy": "old",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "old",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 9.194142427481067,
+        "ci95": [
+          7.774979909854962,
+          10.668699458231467
+        ]
+      },
+      "needs_review": false
+    },
+    "bcsstk36": {
+      "baseline_policy": "old",
+      "new_policy": "old",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "old",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 9.76019769802715,
+        "ci95": [
+          8.292013524179687,
+          11.267750070347414
+        ]
+      },
+      "needs_review": false
+    },
+    "msc00726": {
+      "baseline_policy": "old",
+      "new_policy": "old",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "old",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 20.65711785199903,
+        "ci95": [
+          20.167500337049702,
+          21.13630843472041
+        ]
+      },
+      "needs_review": false
+    },
+    "rail2536": {
+      "baseline_policy": "old",
+      "new_policy": "old",
+      "selection_reason": "two_batches_same_gates_extended",
+      "v12_policy": "pgo",
+      "tier": "extended",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 5.765948765662188,
+        "ci95": [
+          3.9195627764978758,
+          7.578627710988462
+        ]
+      },
+      "needs_review": false
+    },
+    "rail507": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_extended",
+      "v12_policy": "pgo",
+      "tier": "extended",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "rail582": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_extended",
+      "v12_policy": "pgo",
+      "tier": "extended",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "s1rmq4m1": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "pgo",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "s1rmt3m1": {
+      "baseline_policy": "pgo",
+      "new_policy": "tail",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "tail",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 8.316516400232942,
+        "ci95": [
+          7.935536941735977,
+          8.713687084697296
+        ]
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 8.316516400232942,
+        "ci95": [
+          7.935536941735977,
+          8.713687084697296
+        ]
+      },
+      "needs_review": false
+    },
+    "s2rmq4m1": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "pgo",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "s2rmt3m1": {
+      "baseline_policy": "pgo",
+      "new_policy": "tail",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "tail",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 7.287671283104191,
+        "ci95": [
+          6.9192294027555,
+          7.7224411930518215
+        ]
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 7.287671283104191,
+        "ci95": [
+          6.9192294027555,
+          7.7224411930518215
+        ]
+      },
+      "needs_review": false
+    },
+    "s3rmq4m1": {
+      "baseline_policy": "pgo",
+      "new_policy": "pgo",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "pgo",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "identical_binary": true
+      },
+      "needs_review": false
+    },
+    "s3rmt3m1": {
+      "baseline_policy": "pgo",
+      "new_policy": "tail",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "tail",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 8.34596396876287,
+        "ci95": [
+          7.031880768184351,
+          10.414203058062288
+        ]
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 8.34596396876287,
+        "ci95": [
+          7.031880768184351,
+          10.414203058062288
+        ]
+      },
+      "needs_review": false
+    },
+    "s3rmt3m3": {
+      "baseline_policy": "old",
+      "new_policy": "tail",
+      "selection_reason": "two_batches_same_gates_priority",
+      "v12_policy": "tail",
+      "tier": "priority",
+      "baseline_needs_review": false,
+      "incremental_needs_review": false,
+      "review_reasons": [],
+      "incremental_validation": {
+        "gain_pct": 1.69587263219666,
+        "ci95": [
+          0.9613674954755957,
+          2.376854745882362
+        ]
+      },
+      "validation_vs_pgo": {
+        "gain_pct": 8.393091547578734,
+        "ci95": [
+          7.783944895590011,
+          9.000540360896247
+        ]
+      },
+      "needs_review": false
+    }
+  },
+  "cache": {
+    "bcsstk13": {
+      "hit": false,
+      "seconds": 0.0061023860000659624,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/7e95f4f58be99533c0c521d17ddb40287f4f82b23f9a8e9ade674ac2fc9ae4f9.json'",
+      "key": "7e95f4f58be99533c0c521d17ddb40287f4f82b23f9a8e9ade674ac2fc9ae4f9"
+    },
+    "bcsstk14": {
+      "hit": false,
+      "seconds": 0.004543859000023076,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/ebc1494433678cb543ffd1f654226a8cff148625fcbbbeb23085f29ecc6daf34.json'",
+      "key": "ebc1494433678cb543ffd1f654226a8cff148625fcbbbeb23085f29ecc6daf34"
+    },
+    "bcsstk15": {
+      "hit": false,
+      "seconds": 0.0080023230000279,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/03ab4f38de48f72c0476a9e1509cf755b3eba6f90a7d13ac426197d999ecdb46.json'",
+      "key": "03ab4f38de48f72c0476a9e1509cf755b3eba6f90a7d13ac426197d999ecdb46"
+    },
+    "bcsstk16": {
+      "hit": false,
+      "seconds": 0.018446952999966015,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/350d5bda94632370f714b26c5ea0fbb6ae168031b5f855e020963aa58cfad25f.json'",
+      "key": "350d5bda94632370f714b26c5ea0fbb6ae168031b5f855e020963aa58cfad25f"
+    },
+    "bcsstk17": {
+      "hit": false,
+      "seconds": 0.02811118699992221,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/79b4c24b8e6d06e53c995199b4e40c1fd4e50c6398ceccd04373fe98c7e4fd1b.json'",
+      "key": "79b4c24b8e6d06e53c995199b4e40c1fd4e50c6398ceccd04373fe98c7e4fd1b"
+    },
+    "bcsstk19": {
+      "hit": false,
+      "seconds": 0.0007455639999989216,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/3a62e8d726b9aa0248d229bf8150ce16c36c94456732bdad0f1a78256c9cb63a.json'",
+      "key": "3a62e8d726b9aa0248d229bf8150ce16c36c94456732bdad0f1a78256c9cb63a"
+    },
+    "bcsstk22": {
+      "hit": false,
+      "seconds": 0.0003002830001150869,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/82192ada048b07b769cd1cf27bedb7691ec5771723e527787f905c896c23a0d8.json'",
+      "key": "82192ada048b07b769cd1cf27bedb7691ec5771723e527787f905c896c23a0d8"
+    },
+    "bcsstk24": {
+      "hit": false,
+      "seconds": 0.010679451999976664,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/84e6a7eec6cef71612d430be34b31cf6290c1c33b78f163ddbd8fc7041e627ae.json'",
+      "key": "84e6a7eec6cef71612d430be34b31cf6290c1c33b78f163ddbd8fc7041e627ae"
+    },
+    "bcsstk26": {
+      "hit": false,
+      "seconds": 0.0024157640000339597,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/4acb66b8c1881d1230dc99261cc847f6335e20c7010055f23e55bc7909751e11.json'",
+      "key": "4acb66b8c1881d1230dc99261cc847f6335e20c7010055f23e55bc7909751e11"
+    },
+    "bcsstk27": {
+      "hit": false,
+      "seconds": 0.003915679000101591,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/f7f65a0f393693d95cb1d696839ad7ad616ec7f2c6547f10387f2c8c0a31db6a.json'",
+      "key": "f7f65a0f393693d95cb1d696839ad7ad616ec7f2c6547f10387f2c8c0a31db6a"
+    },
+    "bcsstk28": {
+      "hit": false,
+      "seconds": 0.014203459999862389,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/c78f03a86e1138e3525fe16a51588df80fd543dafd66a35d34d27a3eb89532aa.json'",
+      "key": "c78f03a86e1138e3525fe16a51588df80fd543dafd66a35d34d27a3eb89532aa"
+    },
+    "bcsstk29": {
+      "hit": false,
+      "seconds": 0.04043391100003646,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/c8c005a1662a0707a68eef093b12fd53ad314b04e2c643d43d1efe34608f2fe4.json'",
+      "key": "c8c005a1662a0707a68eef093b12fd53ad314b04e2c643d43d1efe34608f2fe4"
+    },
+    "bcsstk32": {
+      "hit": false,
+      "seconds": 0.13202574100000675,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/d892127cd1fefd13c2a518abe0b290a6b34bd6d92117ac2bc6f44c219d749d75.json'",
+      "key": "d892127cd1fefd13c2a518abe0b290a6b34bd6d92117ac2bc6f44c219d749d75"
+    },
+    "bcsstk33": {
+      "hit": false,
+      "seconds": 0.037429750999990574,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/8586d13f2da9c795fa83aeefa6e6512006271fdd1917ec3666c00f6c85a6e602.json'",
+      "key": "8586d13f2da9c795fa83aeefa6e6512006271fdd1917ec3666c00f6c85a6e602"
+    },
+    "bcsstk34": {
+      "hit": false,
+      "seconds": 0.0016059570000379608,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/2b6f587c50c45341cbe79869e007d9950932dcb05f81de23b23cf7566686ef1a.json'",
+      "key": "2b6f587c50c45341cbe79869e007d9950932dcb05f81de23b23cf7566686ef1a"
+    },
+    "bcsstk35": {
+      "hit": false,
+      "seconds": 0.0923714849998305,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/9c514ddd792727db217ee1ccdc235fc00ded5f26940f21cfc2e1e3854c45a43e.json'",
+      "key": "9c514ddd792727db217ee1ccdc235fc00ded5f26940f21cfc2e1e3854c45a43e"
+    },
+    "bcsstk36": {
+      "hit": false,
+      "seconds": 0.07500176100006684,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/f71fa76138562ca987fd5d8a23b45ccf4dce7cc5b3e4427a4d1699cfd218a24c.json'",
+      "key": "f71fa76138562ca987fd5d8a23b45ccf4dce7cc5b3e4427a4d1699cfd218a24c"
+    },
+    "msc00726": {
+      "hit": false,
+      "seconds": 0.0025632919998770376,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/d8032004f73b4c36ff8d316cf201b4264a420cefad10df5d0ee3b03b13210a3d.json'",
+      "key": "d8032004f73b4c36ff8d316cf201b4264a420cefad10df5d0ee3b03b13210a3d"
+    },
+    "rail2536": {
+      "hit": false,
+      "seconds": 0.7608026110001447,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/2606f7c8b378318dc1535eed610038de86fb36a799fc1a655af3f93d43a1c6d0.json'",
+      "key": "2606f7c8b378318dc1535eed610038de86fb36a799fc1a655af3f93d43a1c6d0"
+    },
+    "rail507": {
+      "hit": false,
+      "seconds": 0.025358269999969707,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/835e5db2d8434a6d244b561bbbb6299531ee761ed46950699707e857757c0f4b.json'",
+      "key": "835e5db2d8434a6d244b561bbbb6299531ee761ed46950699707e857757c0f4b"
+    },
+    "rail582": {
+      "hit": false,
+      "seconds": 0.02524627699995108,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/69d525ab996c5580b1f78b88c82c24d9d4b04c16814efbdc1d62f60a33bbf056.json'",
+      "key": "69d525ab996c5580b1f78b88c82c24d9d4b04c16814efbdc1d62f60a33bbf056"
+    },
+    "s1rmq4m1": {
+      "hit": false,
+      "seconds": 0.017713750999973854,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/cc1a232a7ee2e9a5424df33bd1f45db770d869ed302e49fe2f48d33ea04e6147.json'",
+      "key": "cc1a232a7ee2e9a5424df33bd1f45db770d869ed302e49fe2f48d33ea04e6147"
+    },
+    "s1rmt3m1": {
+      "hit": false,
+      "seconds": 0.014048540999965553,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/852ea93d5fd1ce3f2118e0f13f4f76d701b1b2dbe713a116f60e6ffeda784bc3.json'",
+      "key": "852ea93d5fd1ce3f2118e0f13f4f76d701b1b2dbe713a116f60e6ffeda784bc3"
+    },
+    "s2rmq4m1": {
+      "hit": false,
+      "seconds": 0.017939606000027197,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/4d4de0a266854382d4ca728b485ddf7e515b7eb84917ef23f2338849080f6160.json'",
+      "key": "4d4de0a266854382d4ca728b485ddf7e515b7eb84917ef23f2338849080f6160"
+    },
+    "s2rmt3m1": {
+      "hit": false,
+      "seconds": 0.013946705000080328,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/1fecb6589badd284b259d79794b42424593f889966f2e275e017f37baf205230.json'",
+      "key": "1fecb6589badd284b259d79794b42424593f889966f2e275e017f37baf205230"
+    },
+    "s3rmq4m1": {
+      "hit": false,
+      "seconds": 0.018373061999909623,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/82207f127821c06ea8394dda776e30ced4aaff27585b829b0c2c93f35a8d0882.json'",
+      "key": "82207f127821c06ea8394dda776e30ced4aaff27585b829b0c2c93f35a8d0882"
+    },
+    "s3rmt3m1": {
+      "hit": false,
+      "seconds": 0.013908516999890708,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/df5ba8dc0b9697de95fae44eaeba6bc29ae5710a2ca926bc1f366e479610f804.json'",
+      "key": "df5ba8dc0b9697de95fae44eaeba6bc29ae5710a2ca926bc1f366e479610f804"
+    },
+    "s3rmt3m3": {
+      "hit": false,
+      "seconds": 0.013330005999932837,
+      "reason": "[Errno 2] No such file or directory: '/output/cache/4c1897d154310fe8f9b0f5d210f32d6b16abd7229ba032530de3dbfca3f5a1ef.json'",
+      "key": "4c1897d154310fe8f9b0f5d210f32d6b16abd7229ba032530de3dbfca3f5a1ef"
+    }
+  },
+  "wall_seconds": 933.5446455320002,
+  "added": [
+    "bcsstk26",
+    "bcsstk32",
+    "bcsstk33",
+    "rail2536"
+  ],
+  "selection_frozen_before_validation": true
+}

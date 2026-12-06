@@ -1,0 +1,13 @@
+Verified rebuilding, 28 full vectors and 6 safety groups
+{
+  "schema": "csr-tiered-spmv-results-v1",
+  "status": "validated",
+  "wall_seconds": 1.6018811670001014,
+  "added": [
+    "bcsstk26",
+    "bcsstk32",
+    "bcsstk33",
+    "rail2536"
+  ],
+  "selection_frozen_before_validation": true
+}

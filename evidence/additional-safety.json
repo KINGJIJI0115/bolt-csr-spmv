@@ -1,0 +1,37 @@
+{
+  "fma-guard": {
+    "guard_lengths": 4097,
+    "null_empty_rows": true,
+    "zero_rows": true,
+    "special_fp": 8,
+    "hash": "46fc9fe39ca9171e"
+  },
+  "fma-fp": {
+    "floating_cases": 32,
+    "rounding_modes": 4,
+    "output_bits_and_exception_flags_equal": true
+  },
+  "both_tail_flags_equal_dispatch": true,
+  "noinline": {
+    "matches": [
+      {
+        "function": "spmv",
+        "offset": 56,
+        "entries": 789222,
+        "selected": true
+      }
+    ],
+    "v12_tool_sections_equal": true
+  },
+  "default-inline": {
+    "matches": [
+      {
+        "function": "spmv",
+        "offset": 56,
+        "entries": 0,
+        "selected": false
+      }
+    ],
+    "v12_tool_sections_equal": true
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "fresh_build_sha256": "f0ee8546c6aea23d833512140baf72f690f34622464a9bb8c2519b35f7a6a4ac",
+  "delivery_tool_sha256": "255fa36fb4b2bf1df15a45e7553400387fcc268a6b2027dc31450670c870e2cc",
+  "executable_sections_equal": {
+    "O2": {
+      "pgo": true,
+      "grouped": true,
+      "tail": true,
+      "dispatch": true
+    },
+    "O3": {
+      "pgo": true,
+      "grouped": true,
+      "tail": true,
+      "dispatch": true
+    },
+    "guard": {
+      "pgo": true,
+      "grouped": true,
+      "tail": true,
+      "dispatch": true
+    },
+    "fp": {
+      "pgo": true,
+      "grouped": true,
+      "tail": true,
+      "dispatch": true
+    },
+    "rounding-sentinel": {
+      "pgo": true,
+      "grouped": true,
+      "tail": true,
+      "dispatch": true
+    }
+  }
+}

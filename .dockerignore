@@ -1,6 +1,7 @@
 evidence/
 docs/
-results/
+source-archives/
 *.tar.gz
 *.zip
 **/__pycache__/
+results/

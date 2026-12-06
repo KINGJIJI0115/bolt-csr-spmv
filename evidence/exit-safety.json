@@ -1,0 +1,18 @@
+{
+  "exit_state": {
+    "exit_lengths": 4096,
+    "flags": 68,
+    "hash": "eb1b104def02ca4a"
+  },
+  "negative_profiles": {
+    "bad_accumulator": true,
+    "bad_alias": true,
+    "bad_flag_loop": true,
+    "bad_liveout": true,
+    "bad_partial_column": true,
+    "bad_signed_branch": true,
+    "bad_store": true,
+    "bad_stride": true,
+    "bad_unknown_call": true
+  }
+}

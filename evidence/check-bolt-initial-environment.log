@@ -1,0 +1,1237 @@
+ninja: Entering directory `/home/jiji/prefetch-indirect-pilot/v13-20261206/check-build'
+[0/1] cd /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build && /usr/bin/cmake -E env PYTHONPATH=/home/jiji/prefetch-indirect-pilot/v13-20261206/test-python /usr/bin/python3 /home/jiji/llvm-project/llvm/utils/lit/lit.py -v -j 2 --timeout 120 --output /mnt/d/系统优化/output/prefetch-indirect-pilot/v1.3-pilot-20261206/evidence/check-bolt.json /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test
+lit.py: /home/jiji/llvm-project/llvm/utils/lit/lit/llvm/config.py:572: note: using clang: /home/jiji/bolt-test-tools/llvm24-2026-11-02/bin/clang
+lit.py: /home/jiji/llvm-project/llvm/utils/lit/lit/llvm/config.py:572: note: using ld.lld: /home/jiji/bolt-test-tools/llvm24-2026-11-02/bin/ld.lld
+lit.py: /home/jiji/llvm-project/llvm/utils/lit/lit/TestingConfig.py:260: note: The test suite 'BOLT' configuration requested an individual test timeout of 60 seconds but a timeout of 120 seconds was requested on the command line. Forcing timeout to be 120 seconds.
+-- Testing: 781 tests, 2 workers --
+PASS: BOLT :: X86/csr-grouped-nonfused.test (1 of 781)
+PASS: BOLT :: X86/csr-grouped-negative.test (2 of 781)
+UNSUPPORTED: BOLT :: AArch64/adr-relaxation-fail.s (3 of 781)
+UNSUPPORTED: BOLT :: AArch64/adr-relaxation-large-non-simple.s (4 of 781)
+UNSUPPORTED: BOLT :: AArch64/adr-relaxation.s (5 of 781)
+UNSUPPORTED: BOLT :: AArch64/array_end.c (6 of 781)
+UNSUPPORTED: BOLT :: AArch64/asm-func-debug.test (7 of 781)
+UNSUPPORTED: BOLT :: AArch64/bf_min_alignment.s (8 of 781)
+UNSUPPORTED: BOLT :: AArch64/bti-inline-dbg.s (9 of 781)
+UNSUPPORTED: BOLT :: AArch64/bti-inline.s (10 of 781)
+UNSUPPORTED: BOLT :: AArch64/bti-long-jmp-ignored-nop.s (11 of 781)
+UNSUPPORTED: BOLT :: AArch64/bti-long-jmp-ignored.s (12 of 781)
+UNSUPPORTED: BOLT :: AArch64/bti-long-jmp.s (13 of 781)
+UNSUPPORTED: BOLT :: AArch64/bti-note-unused.test (14 of 781)
+UNSUPPORTED: BOLT :: AArch64/bti-note.test (15 of 781)
+UNSUPPORTED: BOLT :: AArch64/bti-patch-entries.s (16 of 781)
+UNSUPPORTED: BOLT :: AArch64/build_id.c (17 of 781)
+UNSUPPORTED: BOLT :: AArch64/cfi-state-list.test (18 of 781)
+UNSUPPORTED: BOLT :: AArch64/check-init-not-moved.s (19 of 781)
+UNSUPPORTED: BOLT :: AArch64/check-symbol-area.s (20 of 781)
+UNSUPPORTED: BOLT :: AArch64/compact-code-model-nonsimple.s (21 of 781)
+UNSUPPORTED: BOLT :: AArch64/compact-code-model.s (22 of 781)
+UNSUPPORTED: BOLT :: AArch64/compare-and-branch-inversion.S (23 of 781)
+UNSUPPORTED: BOLT :: AArch64/compare-and-branch-reorder-blocks.S (24 of 781)
+UNSUPPORTED: BOLT :: AArch64/compare-and-branch-split-functions.S (25 of 781)
+UNSUPPORTED: BOLT :: AArch64/compare-and-branch-unsupported.S (26 of 781)
+UNSUPPORTED: BOLT :: AArch64/compressed-debug-sections.test (27 of 781)
+UNSUPPORTED: BOLT :: AArch64/computed-goto.s (28 of 781)
+UNSUPPORTED: BOLT :: AArch64/condbr19-tailcall.s (29 of 781)
+UNSUPPORTED: BOLT :: AArch64/conditional-tail-call-skipped-target.s (30 of 781)
+UNSUPPORTED: BOLT :: AArch64/constant-island-alignment.s (31 of 781)
+UNSUPPORTED: BOLT :: AArch64/constant-island-entry.s (32 of 781)
+UNSUPPORTED: BOLT :: AArch64/constant-island-reference.s (33 of 781)
+UNSUPPORTED: BOLT :: AArch64/constant-island-reproducible.s (34 of 781)
+UNSUPPORTED: BOLT :: AArch64/constant_island_pie_update.s (35 of 781)
+UNSUPPORTED: BOLT :: AArch64/crel-relocs.s (36 of 781)
+PASS: BOLT :: X86/csr-grouped-dispatch.test (37 of 781)
+PASS: BOLT :: X86/csr-grouped-fma.test (38 of 781)
+UNSUPPORTED: BOLT :: AArch64/data-in-code.s (39 of 781)
+UNSUPPORTED: BOLT :: AArch64/data-marker-invalidates-extra-entrypoint.s (40 of 781)
+UNSUPPORTED: BOLT :: AArch64/double_jump.cpp (41 of 781)
+UNSUPPORTED: BOLT :: AArch64/dummy-return.s (42 of 781)
+UNSUPPORTED: BOLT :: AArch64/dw_cfa_gnu_window_save.test (43 of 781)
+UNSUPPORTED: BOLT :: AArch64/dwarf2-highpc-addr-form.s (44 of 781)
+UNSUPPORTED: BOLT :: AArch64/dwarf4-dwp-aarch64.s (45 of 781)
+UNSUPPORTED: BOLT :: AArch64/dwarf5-addrx-lowpc-highpc.s (46 of 781)
+UNSUPPORTED: BOLT :: AArch64/edge-weight-estimation-fixes.s (47 of 781)
+UNSUPPORTED: BOLT :: AArch64/entry-point-at-function-end.s (48 of 781)
+UNSUPPORTED: BOLT :: AArch64/epilogue-determination.s (49 of 781)
+UNSUPPORTED: BOLT :: AArch64/exceptions-plt.cpp (50 of 781)
+UNSUPPORTED: BOLT :: AArch64/exclusive-instrument.s (51 of 781)
+UNSUPPORTED: BOLT :: AArch64/ext-double-jump.s (52 of 781)
+UNSUPPORTED: BOLT :: AArch64/ext-island-ref.s (53 of 781)
+UNSUPPORTED: BOLT :: AArch64/fix-block-count-multiple.s (54 of 781)
+UNSUPPORTED: BOLT :: AArch64/fix-block-counts-indirect-branch.s (55 of 781)
+UNSUPPORTED: BOLT :: AArch64/fix-block-counts-indirect-call.s (56 of 781)
+UNSUPPORTED: BOLT :: AArch64/fp-reg-spill.s (57 of 781)
+UNSUPPORTED: BOLT :: AArch64/function-data-marker.s (58 of 781)
+UNSUPPORTED: BOLT :: AArch64/function-order-hybrid.s (59 of 781)
+UNSUPPORTED: BOLT :: AArch64/go_dwarf.test (60 of 781)
+UNSUPPORTED: BOLT :: AArch64/got-ld64-relaxation.test (61 of 781)
+UNSUPPORTED: BOLT :: AArch64/got-load-symbolization.s (62 of 781)
+UNSUPPORTED: BOLT :: AArch64/hook-fini.s (63 of 781)
+UNSUPPORTED: BOLT :: AArch64/hook-init.s (64 of 781)
+UNSUPPORTED: BOLT :: AArch64/icp-inline.c (65 of 781)
+UNSUPPORTED: BOLT :: AArch64/icp.c (66 of 781)
+UNSUPPORTED: BOLT :: AArch64/ifunc.test (67 of 781)
+UNSUPPORTED: BOLT :: AArch64/inline-armv8.3-returns.s (68 of 781)
+UNSUPPORTED: BOLT :: AArch64/inline-armv8.3-tailcall.s (69 of 781)
+UNSUPPORTED: BOLT :: AArch64/inline-pauth-lr.s (70 of 781)
+UNSUPPORTED: BOLT :: AArch64/inline-small-function-1.s (71 of 781)
+UNSUPPORTED: BOLT :: AArch64/inline-small-function-2.s (72 of 781)
+UNSUPPORTED: BOLT :: AArch64/instrument-no-fini.s (73 of 781)
+UNSUPPORTED: BOLT :: AArch64/instrumentation_sequence.s (74 of 781)
+UNSUPPORTED: BOLT :: AArch64/internal-call.s (75 of 781)
+UNSUPPORTED: BOLT :: AArch64/invalid-code-padding.s (76 of 781)
+UNSUPPORTED: BOLT :: AArch64/jmp-after-ret.s (77 of 781)
+UNSUPPORTED: BOLT :: AArch64/jmp-table-unsupported.s (78 of 781)
+UNSUPPORTED: BOLT :: AArch64/jump-table-heuristic-fail.s (79 of 781)
+UNSUPPORTED: BOLT :: AArch64/ldr-relaxation.s (80 of 781)
+UNSUPPORTED: BOLT :: AArch64/lite-mode.s (81 of 781)
+UNSUPPORTED: BOLT :: AArch64/long-jmp-hugify-fixup-out-of-range.s (82 of 781)
+UNSUPPORTED: BOLT :: AArch64/long-jmp-offset-boundary.s (83 of 781)
+UNSUPPORTED: BOLT :: AArch64/long-jmp-one-stub.s (84 of 781)
+UNSUPPORTED: BOLT :: AArch64/materialize-constant.s (85 of 781)
+UNSUPPORTED: BOLT :: AArch64/merge-text-sections.s (86 of 781)
+UNSUPPORTED: BOLT :: AArch64/missing-code-marker.s (87 of 781)
+UNSUPPORTED: BOLT :: AArch64/pacret-cfi-disallow.s (88 of 781)
+UNSUPPORTED: BOLT :: AArch64/pacret-cfi-incorrect.s (89 of 781)
+UNSUPPORTED: BOLT :: AArch64/pacret-cfi-reorder.s (90 of 781)
+UNSUPPORTED: BOLT :: AArch64/pacret-cfi.s (91 of 781)
+UNSUPPORTED: BOLT :: AArch64/pacret-split-funcs.s (92 of 781)
+UNSUPPORTED: BOLT :: AArch64/pad-before-funcs.s (93 of 781)
+UNSUPPORTED: BOLT :: AArch64/patch-entries-old-text.s (94 of 781)
+UNSUPPORTED: BOLT :: AArch64/patch-entries.s (95 of 781)
+UNSUPPORTED: BOLT :: AArch64/patch-ignored.s (96 of 781)
+UNSUPPORTED: BOLT :: AArch64/plt-call.test (97 of 781)
+UNSUPPORTED: BOLT :: AArch64/plt-gnu-ld.test (98 of 781)
+UNSUPPORTED: BOLT :: AArch64/plt-got.test (99 of 781)
+UNSUPPORTED: BOLT :: AArch64/plt-mold-func-symbols.s (100 of 781)
+UNSUPPORTED: BOLT :: AArch64/prevent-ci-folding.s (101 of 781)
+UNSUPPORTED: BOLT :: AArch64/print-mem-data.test (102 of 781)
+UNSUPPORTED: BOLT :: AArch64/print-sorted-by-order.s (103 of 781)
+UNSUPPORTED: BOLT :: AArch64/r_aarch64_prelxx.s (104 of 781)
+UNSUPPORTED: BOLT :: AArch64/relative-vtable-construction-vtable.s (105 of 781)
+UNSUPPORTED: BOLT :: AArch64/relax-adjacent-cluster-boundary.s (106 of 781)
+UNSUPPORTED: BOLT :: AArch64/relax-branches-with-thunk-chain.s (107 of 781)
+UNSUPPORTED: BOLT :: AArch64/relax-call-long-thunk-reuse.s (108 of 781)
+UNSUPPORTED: BOLT :: AArch64/relax-call-short-thunk-reuse.s (109 of 781)
+UNSUPPORTED: BOLT :: AArch64/relax-calls-large-binary.s (110 of 781)
+UNSUPPORTED: BOLT :: AArch64/relax-cluster-branch-margin-warning.s (111 of 781)
+UNSUPPORTED: BOLT :: AArch64/relax-cluster-size-too-large.s (112 of 781)
+UNSUPPORTED: BOLT :: AArch64/relax-cross-fragment-calls.s (113 of 781)
+UNSUPPORTED: BOLT :: AArch64/relocation-type-print.s (114 of 781)
+UNSUPPORTED: BOLT :: AArch64/remove-nops.s (115 of 781)
+UNSUPPORTED: BOLT :: AArch64/retain-local-symbols.s (116 of 781)
+UNSUPPORTED: BOLT :: AArch64/rseq.s (117 of 781)
+UNSUPPORTED: BOLT :: AArch64/runtime-relocs.test (118 of 781)
+UNSUPPORTED: BOLT :: AArch64/safe-icf.s (119 of 781)
+UNSUPPORTED: BOLT :: AArch64/skip-got-rel.test (120 of 781)
+UNSUPPORTED: BOLT :: AArch64/skip-non-vfuncptr-reloc-in-relative-vtable.s (121 of 781)
+UNSUPPORTED: BOLT :: AArch64/split-func-mapping-symbol.s (122 of 781)
+UNSUPPORTED: BOLT :: AArch64/split-funcs-lite.s (123 of 781)
+UNSUPPORTED: BOLT :: AArch64/spurious-marker-symbol.test (124 of 781)
+UNSUPPORTED: BOLT :: AArch64/symbol-hashes.test (125 of 781)
+UNSUPPORTED: BOLT :: AArch64/tail-duplication-cache.s (126 of 781)
+UNSUPPORTED: BOLT :: AArch64/tail-duplication-pass.s (127 of 781)
+UNSUPPORTED: BOLT :: AArch64/tailcall_traps.s (128 of 781)
+UNSUPPORTED: BOLT :: AArch64/test-indirect-branch.s (129 of 781)
+UNSUPPORTED: BOLT :: AArch64/text-data.c (130 of 781)
+UNSUPPORTED: BOLT :: AArch64/tls-desc-call.s (131 of 781)
+UNSUPPORTED: BOLT :: AArch64/tls-desc-le-relaxation-alternative.test (132 of 781)
+UNSUPPORTED: BOLT :: AArch64/tls.c (133 of 781)
+UNSUPPORTED: BOLT :: AArch64/tstbr14-tailcall.s (134 of 781)
+UNSUPPORTED: BOLT :: AArch64/unmarked-data.test (135 of 781)
+UNSUPPORTED: BOLT :: AArch64/unsupported-passes.test (136 of 781)
+UNSUPPORTED: BOLT :: AArch64/update-debug-reloc.test (137 of 781)
+UNSUPPORTED: BOLT :: AArch64/update-weak-reference-symbol.s (138 of 781)
+UNSUPPORTED: BOLT :: AArch64/use-old-text-zero-padding.c (139 of 781)
+UNSUPPORTED: BOLT :: AArch64/validate-branch-target.s (140 of 781)
+UNSUPPORTED: BOLT :: AArch64/validate-secondary-entry-point.s (141 of 781)
+UNSUPPORTED: BOLT :: AArch64/veneer-erratum-843419.s (142 of 781)
+UNSUPPORTED: BOLT :: AArch64/veneer-gold.s (143 of 781)
+UNSUPPORTED: BOLT :: AArch64/veneer-lite-mode.s (144 of 781)
+UNSUPPORTED: BOLT :: AArch64/veneer-lld-abs.s (145 of 781)
+UNSUPPORTED: BOLT :: AArch64/veneer.s (146 of 781)
+UNSUPPORTED: BOLT :: AArch64/zlib-compressed-debug-sections.s (147 of 781)
+UNSUPPORTED: BOLT :: AArch64/zstd-compressed-debug-sections.s (148 of 781)
+UNSUPPORTED: BOLT :: RISCV/address-map-rv32.s (149 of 781)
+UNSUPPORTED: BOLT :: RISCV/branch-no-secondary-entry.s (150 of 781)
+UNSUPPORTED: BOLT :: RISCV/call-annotations.s (151 of 781)
+UNSUPPORTED: BOLT :: RISCV/call-link-register.s (152 of 781)
+UNSUPPORTED: BOLT :: RISCV/call-relocation-pair.s (153 of 781)
+UNSUPPORTED: BOLT :: RISCV/cie-gnu.test (154 of 781)
+UNSUPPORTED: BOLT :: RISCV/cond-tail-call.s (155 of 781)
+UNSUPPORTED: BOLT :: RISCV/conditional-tail-call-relocs.s (156 of 781)
+UNSUPPORTED: BOLT :: RISCV/conditional-tail-call-zibi.s (157 of 781)
+UNSUPPORTED: BOLT :: RISCV/conditional-tail-call.s (158 of 781)
+UNSUPPORTED: BOLT :: RISCV/constant-island-branch-rescan.s (159 of 781)
+UNSUPPORTED: BOLT :: RISCV/dynamic-link.s (160 of 781)
+UNSUPPORTED: BOLT :: RISCV/fake-label-no-entry.c (161 of 781)
+UNSUPPORTED: BOLT :: RISCV/fix-block-count-multiple.s (162 of 781)
+UNSUPPORTED: BOLT :: RISCV/fix-block-counts-indirect-branch.s (163 of 781)
+UNSUPPORTED: BOLT :: RISCV/fix-block-counts-indirect-call.s (164 of 781)
+UNSUPPORTED: BOLT :: RISCV/function-alignment.s (165 of 781)
+UNSUPPORTED: BOLT :: RISCV/ifunc.s (166 of 781)
+UNSUPPORTED: BOLT :: RISCV/internal-func-reloc.s (167 of 781)
+UNSUPPORTED: BOLT :: RISCV/invert-branch-zibi.s (168 of 781)
+UNSUPPORTED: BOLT :: RISCV/load-store.s (169 of 781)
+UNSUPPORTED: BOLT :: RISCV/mapping-syms-isa.test (170 of 781)
+UNSUPPORTED: BOLT :: RISCV/mapping-syms.s (171 of 781)
+UNSUPPORTED: BOLT :: RISCV/patch-entry-size.s (172 of 781)
+UNSUPPORTED: BOLT :: RISCV/pie.s (173 of 781)
+UNSUPPORTED: BOLT :: RISCV/plt-call.test (174 of 781)
+UNSUPPORTED: BOLT :: RISCV/plt-gnu-ld.test (175 of 781)
+UNSUPPORTED: BOLT :: RISCV/relax.s (176 of 781)
+UNSUPPORTED: BOLT :: RISCV/reloc-32.s (177 of 781)
+UNSUPPORTED: BOLT :: RISCV/reloc-64.s (178 of 781)
+UNSUPPORTED: BOLT :: RISCV/reloc-abs.s (179 of 781)
+UNSUPPORTED: BOLT :: RISCV/reloc-align.s (180 of 781)
+UNSUPPORTED: BOLT :: RISCV/reloc-bb-split-rv32.s (181 of 781)
+UNSUPPORTED: BOLT :: RISCV/reloc-bb-split.s (182 of 781)
+UNSUPPORTED: BOLT :: RISCV/reloc-branch.s (183 of 781)
+UNSUPPORTED: BOLT :: RISCV/reloc-call.s (184 of 781)
+UNSUPPORTED: BOLT :: RISCV/reloc-got-moved-rv32.s (185 of 781)
+UNSUPPORTED: BOLT :: RISCV/reloc-got-moved.s (186 of 781)
+UNSUPPORTED: BOLT :: RISCV/reloc-got.s (187 of 781)
+UNSUPPORTED: BOLT :: RISCV/reloc-jal.s (188 of 781)
+UNSUPPORTED: BOLT :: RISCV/reloc-jt.s (189 of 781)
+UNSUPPORTED: BOLT :: RISCV/reloc-label-diff.s (190 of 781)
+UNSUPPORTED: BOLT :: RISCV/reloc-lohi-rv32.s (191 of 781)
+UNSUPPORTED: BOLT :: RISCV/reloc-lohi.s (192 of 781)
+UNSUPPORTED: BOLT :: RISCV/reloc-pcrel-moved-rv32.s (193 of 781)
+UNSUPPORTED: BOLT :: RISCV/reloc-pcrel-moved.s (194 of 781)
+UNSUPPORTED: BOLT :: RISCV/reloc-pcrel-rv32.s (195 of 781)
+UNSUPPORTED: BOLT :: RISCV/reloc-pcrel.s (196 of 781)
+UNSUPPORTED: BOLT :: RISCV/reloc-rvc-branch.s (197 of 781)
+UNSUPPORTED: BOLT :: RISCV/reloc-rvc-jump.s (198 of 781)
+UNSUPPORTED: BOLT :: RISCV/reloc-tls.s (199 of 781)
+UNSUPPORTED: BOLT :: RISCV/relr.s (200 of 781)
+UNSUPPORTED: BOLT :: RISCV/reorder-blocks-reverse.s (201 of 781)
+UNSUPPORTED: BOLT :: RISCV/split-functions-cfi-scratch.s (202 of 781)
+UNSUPPORTED: BOLT :: RISCV/split-functions-long-jump.s (203 of 781)
+UNSUPPORTED: BOLT :: RISCV/split-functions-multi-fragment.s (204 of 781)
+UNSUPPORTED: BOLT :: RISCV/split-functions-no-scratch.s (205 of 781)
+UNSUPPORTED: BOLT :: RISCV/split-functions-non-abi-live-out.s (206 of 781)
+UNSUPPORTED: BOLT :: RISCV/split-functions-ras.s (207 of 781)
+UNSUPPORTED: BOLT :: RISCV/static-pie.s (208 of 781)
+UNSUPPORTED: BOLT :: RISCV/tls-le-gnu-ld.test (209 of 781)
+UNSUPPORTED: BOLT :: RISCV/unsymbolized-call-edge.s (210 of 781)
+UNSUPPORTED: BOLT :: RISCV/unsymbolized-call-entry.s (211 of 781)
+UNSUPPORTED: BOLT :: RISCV/unsymbolized-call.s (212 of 781)
+UNSUPPORTED: BOLT :: RISCV/unsymbolized-long-jump.s (213 of 781)
+UNSUPPORTED: BOLT :: RISCV/validate-multiple-branch-targets.s (214 of 781)
+UNSUPPORTED: BOLT :: RISCV/validate-secondary-entry-point.s (215 of 781)
+UNSUPPORTED: BOLT :: RISCV/weak-undefined-tail-call.s (216 of 781)
+PASS: BOLT :: X86/addr32.s (217 of 781)
+PASS: BOLT :: X86/ambiguous_fragment.test (218 of 781)
+PASS: BOLT :: R_ABS.pic.lld.cpp (219 of 781)
+PASS: BOLT :: X86/MachO/emit_new_binary_with_external_symbol.test (220 of 781)
+PASS: BOLT :: X86/asm-func-debug.test (221 of 781)
+PASS: BOLT :: X86/avx512-trap.test (222 of 781)
+PASS: BOLT :: X86/bb-with-two-tail-calls.s (223 of 781)
+PASS: BOLT :: X86/block-reordering.test (224 of 781)
+PASS: BOLT :: X86/bolt-address-translation.test (225 of 781)
+PASS: BOLT :: X86/branch-data.test (226 of 781)
+PASS: BOLT :: X86/broken_dynsym.test (227 of 781)
+PASS: BOLT :: X86/bug-function-layout-execount.s (228 of 781)
+PASS: BOLT :: X86/bolt-address-translation-internal-call.test (229 of 781)
+PASS: BOLT :: X86/bolt-address-translation-yaml.test (230 of 781)
+PASS: BOLT :: X86/bug-reorder-bb-jrcxz.s (231 of 781)
+PASS: BOLT :: X86/build_id.test (232 of 781)
+PASS: BOLT :: X86/calculate-emitted-block-size.s (233 of 781)
+PASS: BOLT :: X86/call-zero.s (234 of 781)
+PASS: BOLT :: X86/cdsplit-symbol-names.s (235 of 781)
+PASS: BOLT :: X86/cfi-expr-rewrite.s (236 of 781)
+PASS: BOLT :: X86/callcont-fallthru.s (237 of 781)
+PASS: BOLT :: X86/cdsplit-call-scale.s (238 of 781)
+PASS: BOLT :: X86/cfi-instrs-count.s (239 of 781)
+PASS: BOLT :: X86/cfi-instrs-reordered.s (240 of 781)
+PASS: BOLT :: X86/checkvma-large-section.test (241 of 781)
+PASS: BOLT :: X86/cmov-conversion.s (242 of 781)
+PASS: BOLT :: X86/code-section-order-injected.s (243 of 781)
+PASS: BOLT :: X86/ctc-and-unreachable.test (244 of 781)
+PASS: BOLT :: X86/data-to-data-pcrel.s (245 of 781)
+PASS: BOLT :: X86/debug-fission-single-convert.s (246 of 781)
+PASS: BOLT :: X86/double-rel-scan.s (247 of 781)
+PASS: BOLT :: X86/double-rel.s (248 of 781)
+PASS: BOLT :: X86/debug-fission-single.s (249 of 781)
+PASS: BOLT :: X86/double-jump.test (250 of 781)
+PASS: BOLT :: X86/dwarf-handle-visit-loclist-error.s (251 of 781)
+PASS: BOLT :: X86/dwarf-inline-range-plt-shift.s (252 of 781)
+PASS: BOLT :: X86/dummy-eh-frame-bug.s (253 of 781)
+PASS: BOLT :: X86/dwarf-debug-line-stmt-list-offset-change.test (254 of 781)
+PASS: BOLT :: X86/dwarf-inline-range.s (255 of 781)
+PASS: BOLT :: X86/dwarf-test-df-logging.test (256 of 781)
+PASS: BOLT :: X86/dwarf3-lowpc-highpc-convert.s (257 of 781)
+PASS: BOLT :: X86/dwarf4-cross-cu-backward-different-abbrev.test (258 of 781)
+PASS: BOLT :: X86/dwarf4-cross-cu-ranges.test (259 of 781)
+PASS: BOLT :: X86/dwarf4-deleted-range.s (260 of 781)
+PASS: BOLT :: X86/dwarf4-cross-cu-forward-different-abbrev.test (261 of 781)
+PASS: BOLT :: X86/dwarf4-cross-cu-loclist-dwarf4-loclist--dwarf5-loclist.test (262 of 781)
+PASS: BOLT :: X86/dwarf4-df-change-in-dw-op-gnu-addr-index-main.test (263 of 781)
+PASS: BOLT :: X86/dwarf4-df-do-no-convert-low-pc-high-pc-to-ranges.test (264 of 781)
+PASS: BOLT :: X86/dwarf4-df-basic.test (265 of 781)
+PASS: BOLT :: X86/dwarf4-df-call-site-change-low-pc.test (266 of 781)
+PASS: BOLT :: X86/dwarf4-df-inlined-subroutine-lowpc-0.test (267 of 781)
+PASS: BOLT :: X86/dwarf4-df-input-lowpc-ranges-cus.test (268 of 781)
+PASS: BOLT :: X86/dwarf4-df-dualcu-loclist.test (269 of 781)
+PASS: BOLT :: X86/dwarf4-df-dualcu.test (270 of 781)
+PASS: BOLT :: X86/dwarf4-do-no-convert-low-pc-high-pc-to-ranges.test (271 of 781)
+PASS: BOLT :: X86/dwarf4-duplicate-types.test (272 of 781)
+PASS: BOLT :: X86/dwarf4-df-input-lowpc-ranges.test (273 of 781)
+PASS: BOLT :: X86/dwarf4-df-no-base.test (274 of 781)
+PASS: BOLT :: X86/dwarf4-ftypes-dwp-input-dwo-output.test (275 of 781)
+PASS: BOLT :: X86/dwarf4-ftypes-dwp-input-dwp-output.test (276 of 781)
+PASS: BOLT :: X86/dwarf4-dwarf64-ranges.test (277 of 781)
+PASS: BOLT :: X86/dwarf4-dwp-x86.s (278 of 781)
+PASS: BOLT :: X86/dwarf4-gdb-index-types-gdb-generated.test (279 of 781)
+PASS: BOLT :: X86/dwarf4-gdb-index-types-lld-generated.test (280 of 781)
+PASS: BOLT :: X86/dwarf4-invalid-reference-die-offset-no-internal-dwarf-error.s (281 of 781)
+PASS: BOLT :: X86/dwarf4-invalid-reference-die-offset-with-internal-dwarf-error-cant-parse-die.s (282 of 781)
+PASS: BOLT :: X86/dwarf4-invalid-reference-die-offset-with-internal-dwarf-error-invalid-die.s (283 of 781)
+PASS: BOLT :: X86/dwarf4-label-low-pc.s (284 of 781)
+PASS: BOLT :: X86/dwarf4-override-comp-dir.test (285 of 781)
+PASS: BOLT :: X86/dwarf4-sibling.s (286 of 781)
+PASS: BOLT :: X86/dwarf4-size-0-inlined_subroutine.s (287 of 781)
+PASS: BOLT :: X86/dwarf4-split-dwarf-no-address.test (288 of 781)
+PASS: BOLT :: X86/dwarf4-split-gdb-index-types-gdb-generated.test (289 of 781)
+PASS: BOLT :: X86/dwarf4-str-dwp-input-dwo-output.test (290 of 781)
+PASS: BOLT :: X86/dwarf4-subprogram-multiple-ranges-cus.test (291 of 781)
+PASS: BOLT :: X86/dwarf4-subprogram-multiple-ranges.test (292 of 781)
+PASS: BOLT :: X86/dwarf4-subprogram-single-gc-ranges.test (293 of 781)
+PASS: BOLT :: X86/dwarf4-subprogram-single-ranges.test (294 of 781)
+PASS: BOLT :: X86/dwarf4-types-dwarf5-types.test (295 of 781)
+PASS: BOLT :: X86/dwarf4-types-dwarf5.test (296 of 781)
+PASS: BOLT :: X86/dwarf4-types-forward-backward-cross-reference.s (297 of 781)
+PASS: BOLT :: X86/dwarf4-types.test (298 of 781)
+PASS: BOLT :: X86/dwarf5-addr-section-reuse.s (299 of 781)
+PASS: BOLT :: X86/dwarf5-call-pc-function-null-check.test (300 of 781)
+PASS: BOLT :: X86/dwarf5-call-pc.test (301 of 781)
+PASS: BOLT :: X86/dwarf5-cu-no-debug-addr.test (302 of 781)
+PASS: BOLT :: X86/dwarf5-debug-info-dwarf4-debug-line.s (303 of 781)
+PASS: BOLT :: X86/dwarf5-debug-line-not-modified.test (304 of 781)
+PASS: BOLT :: X86/dwarf5-debug-line-print.s (305 of 781)
+PASS: BOLT :: X86/dwarf5-debug-line.s (306 of 781)
+PASS: BOLT :: X86/dwarf5-debug-loclists.s (307 of 781)
+PASS: BOLT :: X86/dwarf5-debug-names-abstract-origin-linkage-name-only.s (308 of 781)
+PASS: BOLT :: X86/dwarf5-debug-names-abstract-origin-specification.s (309 of 781)
+PASS: BOLT :: X86/dwarf5-debug-names-class-type-decl.s (310 of 781)
+PASS: BOLT :: X86/dwarf5-debug-names-cross-cu.s (311 of 781)
+PASS: BOLT :: X86/dwarf5-debug-names-dw-at-specification.s (312 of 781)
+PASS: BOLT :: X86/dwarf5-debug-names-enumeration-type-decl.s (313 of 781)
+PASS: BOLT :: X86/dwarf5-debug-names-generate-debug-names.test (314 of 781)
+PASS: BOLT :: X86/dwarf5-debug-names-gnu-push-tls-address.s (315 of 781)
+PASS: BOLT :: X86/dwarf5-debug-names-skip-forward-decl.s (316 of 781)
+PASS: BOLT :: X86/dwarf5-debug-names-structure-type-decl.s (317 of 781)
+PASS: BOLT :: X86/dwarf5-debug-names-union.test (318 of 781)
+PASS: BOLT :: X86/dwarf5-debug-names.test (319 of 781)
+PASS: BOLT :: X86/dwarf5-deleted-range.s (320 of 781)
+PASS: BOLT :: X86/dwarf5-df-call-site-change-low-pc.test (321 of 781)
+PASS: BOLT :: X86/dwarf5-df-change-in-dw-op-gnu-addr-index-main.test (322 of 781)
+PASS: BOLT :: X86/dwarf5-df-cu-function-gc.test (323 of 781)
+PASS: BOLT :: X86/dwarf5-df-debug-names-generate-debug-names.test (324 of 781)
+PASS: BOLT :: X86/dwarf5-df-debug-names.test (325 of 781)
+PASS: BOLT :: X86/dwarf5-df-dualcu-loclist.test (326 of 781)
+PASS: BOLT :: X86/dwarf5-df-dualcu.test (327 of 781)
+PASS: BOLT :: X86/dwarf5-df-inlined-subroutine-gc-sections-range.test (328 of 781)
+PASS: BOLT :: X86/dwarf5-df-inlined-subroutine-range-0.test (329 of 781)
+PASS: BOLT :: X86/dwarf5-df-input-lowpc-ranges-cus.test (330 of 781)
+PASS: BOLT :: X86/dwarf5-df-input-lowpc-ranges.test (331 of 781)
+PASS: BOLT :: X86/dwarf5-df-larger-batch-size.test (332 of 781)
+PASS: BOLT :: X86/dwarf5-df-main-debug-names-ftu-ltu-mix.test (333 of 781)
+PASS: BOLT :: X86/dwarf5-df-mono-dualcu.test (334 of 781)
+PASS: BOLT :: X86/dwarf5-df-one-cu-debug-names.test (335 of 781)
+PASS: BOLT :: X86/dwarf5-df-output-dir-same-name.test (336 of 781)
+PASS: BOLT :: X86/dwarf5-df-types-debug-names.test (337 of 781)
+PASS: BOLT :: X86/dwarf5-df-types-dup-dwp-input.test (338 of 781)
+PASS: BOLT :: X86/dwarf5-df-types-one-cu-debug-names.test (339 of 781)
+PASS: BOLT :: X86/dwarf5-do-no-convert-low-pc-high-pc-to-ranges.test (340 of 781)
+PASS: BOLT :: X86/dwarf5-df-types-modify-dwo-name-mixed.test (341 of 781)
+PASS: BOLT :: X86/dwarf5-df-types-modify-dwo-name.test (342 of 781)
+PASS: BOLT :: X86/dwarf5-dwarf4-gdb-index-types-gdb-generated-gdb11.test (343 of 781)
+PASS: BOLT :: X86/dwarf5-dwarf4-gdb-index-types-gdb-generated-gdb9.test (344 of 781)
+PASS: BOLT :: X86/dwarf5-dwarf4-gdb-index-types-lld-generated.test (345 of 781)
+PASS: BOLT :: X86/dwarf5-dwarf4-monolithic.test (346 of 781)
+UNSUPPORTED: BOLT :: X86/dwarf5-dwp-tsan-data-race.test (347 of 781)
+PASS: BOLT :: X86/dwarf5-empty-arange.test (348 of 781)
+PASS: BOLT :: X86/dwarf5-dwarf4-types-backward-forward-cross-reference.test (349 of 781)
+PASS: BOLT :: X86/dwarf5-dwoid-no-dwoname.s (350 of 781)
+PASS: BOLT :: X86/dwarf5-empty-function-ranges.s (351 of 781)
+PASS: BOLT :: X86/dwarf5-form-ref-udata.s (352 of 781)
+PASS: BOLT :: X86/dwarf5-ftypes-dwp-input-dwo-output.test (353 of 781)
+PASS: BOLT :: X86/dwarf5-gdb-index-types-gdb-generated-gdb11.test (354 of 781)
+PASS: BOLT :: X86/dwarf5-gdb-index-types-gdb-generated-gdb9.test (355 of 781)
+PASS: BOLT :: X86/dwarf5-gdb-index-types-lld-generated.test (356 of 781)
+PASS: BOLT :: X86/dwarf5-label-low-pc.s (357 of 781)
+PASS: BOLT :: X86/dwarf5-locaddrx.test (358 of 781)
+PASS: BOLT :: X86/dwarf5-locexpr-addrx.s (359 of 781)
+PASS: BOLT :: X86/dwarf5-locexpr-referrence.test (360 of 781)
+PASS: BOLT :: X86/dwarf5-locexpr-regval-type.s (361 of 781)
+PASS: BOLT :: X86/dwarf5-loclist-offset-form.test (362 of 781)
+PASS: BOLT :: X86/dwarf5-loclist-out-of-order.s (363 of 781)
+PASS: BOLT :: X86/dwarf5-lowpc-highpc-convert.s (364 of 781)
+PASS: BOLT :: X86/dwarf5-multiple-dw-op-addrx-locexpr.s (365 of 781)
+PASS: BOLT :: X86/dwarf5-one-cu-debug-names.test (366 of 781)
+PASS: BOLT :: X86/dwarf5-one-loclists-two-bases.test (367 of 781)
+PASS: BOLT :: X86/dwarf5-override-comp-dir.test (368 of 781)
+PASS: BOLT :: X86/dwarf5-rangeoffset-to-rangeindex.s (369 of 781)
+PASS: BOLT :: X86/dwarf5-return-pc-form-addr.test (370 of 781)
+PASS: BOLT :: X86/dwarf5-return-pc.test (371 of 781)
+PASS: BOLT :: X86/dwarf5-shared-str-offset-base.s (372 of 781)
+PASS: BOLT :: X86/dwarf5-split-dwarf4-monolithic.test (373 of 781)
+PASS: BOLT :: X86/dwarf5-split-gdb-index-types-gdb-generated.test (374 of 781)
+PASS: BOLT :: X86/dwarf5-str-dwp-input-dwo-output.test (375 of 781)
+PASS: BOLT :: X86/dwarf5-subprogram-multiple-ranges-cus.test (376 of 781)
+PASS: BOLT :: X86/dwarf5-subprogram-multiple-ranges.test (377 of 781)
+PASS: BOLT :: X86/dwarf5-subprogram-single-gc-ranges.test (378 of 781)
+PASS: BOLT :: X86/dwarf5-subprogram-single-ranges.test (379 of 781)
+PASS: BOLT :: X86/dwarf5-two-cu-str-offset-table.test (380 of 781)
+PASS: BOLT :: X86/dwarf5-two-cus.s (381 of 781)
+PASS: BOLT :: X86/dwarf5-two-loclists.test (382 of 781)
+PASS: BOLT :: X86/dwarf5-two-rnglists.test (383 of 781)
+PASS: BOLT :: X86/dwarf5-type-unit-no-cu-str-offset-table.test (384 of 781)
+PASS: BOLT :: X86/dwarf5-types-backward-cross-reference.s (385 of 781)
+PASS: BOLT :: X86/dwarf5-types-debug-names.test (386 of 781)
+PASS: BOLT :: X86/dwarf5-types-forward-cross-reference.s (387 of 781)
+PASS: BOLT :: X86/dwarf5-types-one-cu-debug-names.test (388 of 781)
+PASS: BOLT :: X86/dwarf64-debug-info-aranges.test (389 of 781)
+PASS: BOLT :: X86/dwarf64-debug-names.test (390 of 781)
+PASS: BOLT :: X86/dwarf64-loclists.test (391 of 781)
+PASS: BOLT :: X86/dwarf64-lowpc-highpc-convert.test (392 of 781)
+PASS: BOLT :: X86/dwarf64-ref-addr.test (393 of 781)
+PASS: BOLT :: X86/dwarf64-split-dwarf.test (394 of 781)
+PASS: BOLT :: X86/dwarf64-str-offsets.test (395 of 781)
+PASS: BOLT :: X86/dwarf64-types.test (396 of 781)
+PASS: BOLT :: X86/dynsym-pwrite.test (397 of 781)
+PASS: BOLT :: X86/eh-frame-hdr-sdata8.s (398 of 781)
+PASS: BOLT :: X86/dynamic-relocs-on-entry.s (399 of 781)
+PASS: BOLT :: X86/dynrelocs.s (400 of 781)
+PASS: BOLT :: X86/encoding-validation.s (401 of 781)
+PASS: BOLT :: X86/end-symbol.test (402 of 781)
+PASS: BOLT :: X86/exceptions-compact.s (403 of 781)
+PASS: BOLT :: X86/fallthrough-to-noop.test (404 of 781)
+PASS: BOLT :: X86/entry-point-fallthru.s (405 of 781)
+PASS: BOLT :: X86/exceptions-args.test (406 of 781)
+PASS: BOLT :: X86/false-jump-table.s (407 of 781)
+PASS: BOLT :: X86/fatal-error.s (408 of 781)
+PASS: BOLT :: X86/fix-block-count-multiple.s (409 of 781)
+PASS: BOLT :: X86/fix-block-counts-indirect-branch.s (410 of 781)
+PASS: BOLT :: X86/fptr-addend-pcrel.s (411 of 781)
+PASS: BOLT :: X86/fragment-alias.s (412 of 781)
+PASS: BOLT :: X86/fix-block-counts-indirect-call.s (413 of 781)
+PASS: BOLT :: X86/fix-branches-broken-cfg.s (414 of 781)
+PASS: BOLT :: X86/fragmented-symbols.s (415 of 781)
+PASS: BOLT :: X86/frame-opt-lea.s (416 of 781)
+PASS: BOLT :: X86/fragment-lite-reverse.s (417 of 781)
+PASS: BOLT :: X86/fragment-lite.s (418 of 781)
+PASS: BOLT :: X86/function-order-lite.s (419 of 781)
+PASS: BOLT :: X86/gdbindex.test (420 of 781)
+PASS: BOLT :: X86/gotpcrelx.s (421 of 781)
+PASS: BOLT :: X86/hashing-based-function-matching.test (422 of 781)
+FAIL: BOLT :: X86/heatmap-preagg.test (423 of 781)
+******************** TEST 'BOLT :: X86/heatmap-preagg.test' FAILED ********************
+Exit Code: 1
+
+Command Output (stdout):
+--
+# RUN: at line 3
+/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/yaml2obj /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/Inputs/blarge_new.yaml &> /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/heatmap-preagg.test.tmp.exe
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/yaml2obj /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/Inputs/blarge_new.yaml
+# note: command had no output on stdout or stderr
+# RUN: at line 5
+/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt-heatmap /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/heatmap-preagg.test.tmp.exe -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/heatmap-preagg.test.tmp --pa -p /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/Inputs/blarge_new.preagg.txt    --block-size=64,128,1K --line-size 64    2>&1 | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/FileCheck --check-prefix CHECK-HEATMAP /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/heatmap-preagg.test
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt-heatmap /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/heatmap-preagg.test.tmp.exe -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/heatmap-preagg.test.tmp --pa -p /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/Inputs/blarge_new.preagg.txt --block-size=64,128,1K --line-size 64
+# note: command had no output on stdout or stderr
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/FileCheck --check-prefix CHECK-HEATMAP /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/heatmap-preagg.test
+# .---command stderr------------
+# | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/heatmap-preagg.test:41:16: error: CHECK-HEATMAP: expected string not found in input
+# | CHECK-HEATMAP: HEATMAP: invalid traces: 1
+# |                ^
+# | <stdin>:10:46: note: scanning from here
+# | PERF2BOLT: read 81 aggregated brstack entries
+# |                                              ^
+# | <stdin>:13:6: note: possible intended match here
+# | PERF2BOLT: out of range traces involving unknown regions: 0 (0.0%)
+# |      ^
+# | 
+# | Input file: <stdin>
+# | Check file: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/heatmap-preagg.test
+# | 
+# | -dump-input=help explains the following input dump.
+# | 
+# | Input was:
+# | <<<<<<
+# |             .
+# |             .
+# |             .
+# |             5: BOLT-INFO: enabling relocation mode 
+# |             6: BOLT-INFO: enabling lite mode 
+# |             7: BOLT-INFO: pre-processing profile using perf data aggregator 
+# |             8: PERF2BOLT: Starting data aggregation job for /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/Inputs/blarge_new.preagg.txt 
+# |             9: PERF2BOLT: parsing pre-aggregated profile... 
+# |            10: PERF2BOLT: read 81 aggregated brstack entries 
+# | check:41'0                                                 {   search range start (exclusive)
+# | check:41'1                                                     error: no match found in search range
+# |            11: PERF2BOLT: processing branch events... 
+# |            12: PERF2BOLT: traces mismatching disassembled function contents: 6 (0.2%) 
+# |            13: PERF2BOLT: out of range traces involving unknown regions: 0 (0.0%) 
+# | check:41'2          ?                                                               possible intended match
+# |            14: BOLT-INFO: 5 out of 16 functions in the binary (31.2%) have non-empty execution profile 
+# |            15: BOLT-INFO: profile for 10 objects was ignored 
+# |            16: BOLT-INFO: profile quality metrics for the hottest 5 functions (reporting top 5% values): function CFG discontinuity 100.00%; call graph flow conservation gap 60.00%; CFG flow conservation gap 45.53% (weighted) 96.87% (worst); exception handling usage 0.00% (of total BBEC) 0.00% (of total InvokeEC) 
+# |            17: BOLT-INFO: 10 instructions were shortened 
+# |            18: BOLT-INFO: removed 1 empty block 
+# |            19: BOLT-INFO: patched build-id (flipped first and last bits) 
+# |            20: BOLT-INFO: setting _end to 0x800cac 
+# | check:41'3                                         } search range end (exclusive)
+# | >>>>>>
+# `-----------------------------
+# error: command failed with exit status: 1
+
+--
+
+********************
+PASS: BOLT :: X86/high_pc_udata.s (424 of 781)
+PASS: BOLT :: X86/icf-jump-tables.test (425 of 781)
+PASS: BOLT :: X86/icf-safe-icp.test (426 of 781)
+PASS: BOLT :: X86/icf-safe-process-rela-data.test (427 of 781)
+PASS: BOLT :: X86/icf-safe-test1-no-relocs.test (428 of 781)
+PASS: BOLT :: X86/icf-safe-test1.test (429 of 781)
+PASS: BOLT :: X86/icf-safe-test2GlobalConstPtrNoPic.test (430 of 781)
+PASS: BOLT :: X86/icp-inline.s (431 of 781)
+PASS: BOLT :: X86/icp-pic.s (432 of 781)
+PASS: BOLT :: X86/hlt-terminator.s (433 of 781)
+PASS: BOLT :: X86/hook-init.s (434 of 781)
+PASS: BOLT :: X86/indirect-goto.test (435 of 781)
+PASS: BOLT :: X86/infer-fall-throughs.s (436 of 781)
+PASS: BOLT :: X86/ifunc.test (437 of 781)
+PASS: BOLT :: X86/ignored-interprocedural-reference.s (438 of 781)
+PASS: BOLT :: X86/infer_no_exits.test (439 of 781)
+PASS: BOLT :: X86/inline-debug-info.test (440 of 781)
+PASS: BOLT :: X86/inlined-function-mixed.test (441 of 781)
+PASS: BOLT :: X86/insert-addr-rnglists_base.s (442 of 781)
+PASS: BOLT :: X86/instrument-static-pie.s (443 of 781)
+PASS: BOLT :: X86/instrumentation-eh_frame_hdr.cpp (444 of 781)
+PASS: BOLT :: X86/insert-debug-info-entry.test (445 of 781)
+PASS: BOLT :: X86/instrument-no-fini.s (446 of 781)
+PASS: BOLT :: X86/internal-call-instrument-so.s (447 of 781)
+PASS: BOLT :: X86/internal-call-instrument.s (448 of 781)
+PASS: BOLT :: X86/issue20.s (449 of 781)
+PASS: BOLT :: X86/issue20.test (450 of 781)
+PASS: BOLT :: X86/interprocedural-ref-entry-point.s (451 of 781)
+PASS: BOLT :: X86/is-strip.s (452 of 781)
+PASS: BOLT :: X86/issue26.s (453 of 781)
+PASS: BOLT :: X86/issue26.test (454 of 781)
+PASS: BOLT :: X86/jmp-after-ret.s (455 of 781)
+PASS: BOLT :: X86/jmp-optimization.test (456 of 781)
+PASS: BOLT :: X86/jt-symbol-disambiguation-4.s (457 of 781)
+PASS: BOLT :: X86/jump-past-section-end.s (458 of 781)
+PASS: BOLT :: X86/jmpjmp.test (459 of 781)
+XFAIL: BOLT :: X86/jt-symbol-disambiguation-3.s (460 of 781)
+PASS: BOLT :: X86/jump-table-ambiguous-unreachable.s (461 of 781)
+PASS: BOLT :: X86/jump-table-empty-block-strict.s (462 of 781)
+PASS: BOLT :: X86/jump-table-failed-reanalysis.s (463 of 781)
+PASS: BOLT :: X86/jump-table-fixed-ref-pic.test (464 of 781)
+PASS: BOLT :: X86/jump-table-footprint-reduction.test (465 of 781)
+PASS: BOLT :: X86/jump-table-func-entry.s (466 of 781)
+PASS: BOLT :: X86/jump-table-icp.test (467 of 781)
+PASS: BOLT :: X86/jump-table-move.s (468 of 781)
+PASS: BOLT :: X86/jump-table-pic-conflict.s (469 of 781)
+PASS: BOLT :: X86/jump-table-pic-order.test (470 of 781)
+PASS: BOLT :: X86/jump-table-reference.test (471 of 781)
+PASS: BOLT :: X86/keep-nops.s (472 of 781)
+PASS: BOLT :: X86/layout-heuristic.test (473 of 781)
+PASS: BOLT :: X86/line-number.test (474 of 781)
+PASS: BOLT :: X86/linux-exceptions.s (475 of 781)
+PASS: BOLT :: X86/linux-orc.s (476 of 781)
+PASS: BOLT :: X86/linux-alt-instruction.s (477 of 781)
+PASS: BOLT :: X86/linux-bug-table.s (478 of 781)
+PASS: BOLT :: X86/linux-parainstructions.s (479 of 781)
+PASS: BOLT :: X86/linux-pci-fixup.s (480 of 781)
+PASS: BOLT :: X86/linux-smp-locks.s (481 of 781)
+PASS: BOLT :: X86/linux-static-calls.s (482 of 781)
+PASS: BOLT :: X86/lite-mode-target-expr.s (483 of 781)
+PASS: BOLT :: X86/log.test (484 of 781)
+PASS: BOLT :: X86/linux-static-keys.s (485 of 781)
+PASS: BOLT :: X86/linux-version.S (486 of 781)
+PASS: BOLT :: X86/loop-inversion-pass.s (487 of 781)
+PASS: BOLT :: X86/loop-nest.test (488 of 781)
+FAIL: BOLT :: X86/match-blocks-with-pseudo-probes-inline.test (489 of 781)
+******************** TEST 'BOLT :: X86/match-blocks-with-pseudo-probes-inline.test' FAILED ********************
+Exit Code: 1
+
+Command Output (stdout):
+--
+# RUN: at line 2
+/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/split-file /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/match-blocks-with-pseudo-probes-inline.test /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/match-blocks-with-pseudo-probes-inline.test.tmp
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/split-file /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/match-blocks-with-pseudo-probes-inline.test /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/match-blocks-with-pseudo-probes-inline.test.tmp
+# note: command had no output on stdout or stderr
+# RUN: at line 3
+/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt --runtime-instrumentation-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_instr.a --runtime-hugify-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_hugify.a    /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/../../../llvm/test/tools/llvm-profgen/X86/Inputs/inline-cs-pseudoprobe.perfbin    -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/match-blocks-with-pseudo-probes-inline.test.tmp.bolt -data /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/match-blocks-with-pseudo-probes-inline.test.tmp/yaml -infer-stale-profile -v=2    --stale-matching-with-pseudo-probes 2>&1 | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/FileCheck /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/match-blocks-with-pseudo-probes-inline.test
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt --runtime-instrumentation-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_instr.a --runtime-hugify-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_hugify.a /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/../../../llvm/test/tools/llvm-profgen/X86/Inputs/inline-cs-pseudoprobe.perfbin -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/match-blocks-with-pseudo-probes-inline.test.tmp.bolt -data /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/match-blocks-with-pseudo-probes-inline.test.tmp/yaml -infer-stale-profile -v=2 --stale-matching-with-pseudo-probes
+# note: command had no output on stdout or stderr
+# error: command failed with exit status: 1
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/FileCheck /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/match-blocks-with-pseudo-probes-inline.test
+# .---command stderr------------
+# | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/match-blocks-with-pseudo-probes-inline.test:8:10: error: CHECK: expected string not found in input
+# | # CHECK: BOLT-WARNING: 3 (100.0% of all profiled) functions have invalid (possibly stale) profile
+# |          ^
+# | <stdin>:1:1: note: scanning from here
+# | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt: '/home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/../../../llvm/test/tools/llvm-profgen/X86/Inputs/inline-cs-pseudoprobe.perfbin': No such file or directory.
+# | ^
+# | 
+# | Input file: <stdin>
+# | Check file: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/match-blocks-with-pseudo-probes-inline.test
+# | 
+# | -dump-input=help explains the following input dump.
+# | 
+# | Input was:
+# | <<<<<<
+# |            1: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt: '/home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/../../../llvm/test/tools/llvm-profgen/X86/Inputs/inline-cs-pseudoprobe.perfbin': No such file or directory. 
+# | check:8'0    {                                                                                                                                                                                                                                                               } search range (exclusive bounds)
+# | check:8'1                                                                                                                                                                                                                                                                      error: no match found in search range
+# | >>>>>>
+# `-----------------------------
+# error: command failed with exit status: 1
+
+--
+
+********************
+PASS: BOLT :: X86/match-blocks-with-pseudo-probes-unordered.test (490 of 781)
+PASS: BOLT :: X86/lsda-encoding.s (491 of 781)
+PASS: BOLT :: X86/lto-name-match.s (492 of 781)
+PASS: BOLT :: X86/match-functions-with-calls-as-anchors.test (493 of 781)
+PASS: BOLT :: X86/merge-fdata-bat-mode.test (494 of 781)
+PASS: BOLT :: X86/merge-fdata-nobat-mode.test (495 of 781)
+PASS: BOLT :: X86/merge-fdata-output.test (496 of 781)
+PASS: BOLT :: X86/match-blocks-with-pseudo-probes.test (497 of 781)
+PASS: BOLT :: X86/match-functions-with-call-graph.test (498 of 781)
+PASS: BOLT :: X86/mixed-dwarf32-dwarf64-debug-names.test (499 of 781)
+PASS: BOLT :: X86/mixed-dwarf32-dwarf64-rnglists.test (500 of 781)
+PASS: BOLT :: X86/mixed-dwarf32-dwarf64-str-offsets.test (501 of 781)
+PASS: BOLT :: X86/multi-cu-debug-line.s (502 of 781)
+PASS: BOLT :: X86/name-similarity-function-matching.test (503 of 781)
+PASS: BOLT :: X86/no-entry-reordering.test (504 of 781)
+PASS: BOLT :: X86/no-output.test (505 of 781)
+PASS: BOLT :: X86/nobits-symbol.s (506 of 781)
+PASS: BOLT :: X86/nolbr.s (507 of 781)
+PASS: BOLT :: X86/nop-function.s (508 of 781)
+PASS: BOLT :: X86/perf-script-lbr.test (509 of 781)
+PASS: BOLT :: X86/phdr-load-order.test (510 of 781)
+PASS: BOLT :: X86/phdr-out-of-order.test (511 of 781)
+PASS: BOLT :: X86/pie-eh-split-undo.s (512 of 781)
+PASS: BOLT :: X86/patch-entries.test (513 of 781)
+PASS: BOLT :: X86/patch-ignored.s (514 of 781)
+PASS: BOLT :: X86/plt-sec-8-byte.test (515 of 781)
+PASS: BOLT :: X86/plt-sec.test (516 of 781)
+PASS: BOLT :: X86/plt-call.test (517 of 781)
+PASS: BOLT :: X86/plt-mold.test (518 of 781)
+PASS: BOLT :: X86/pre-aggregated-perf.test (519 of 781)
+PASS: BOLT :: X86/pre-aggregated-records.s (520 of 781)
+PASS: BOLT :: X86/pre-aggregated-perf-buildid.test (521 of 781)
+PASS: BOLT :: X86/pre-aggregated-perf-shlib.test (522 of 781)
+PASS: BOLT :: X86/print-only-section.s (523 of 781)
+PASS: BOLT :: X86/profile-passthrough-block.test (524 of 781)
+PASS: BOLT :: X86/profile-quality-reporting-small-binary.s (525 of 781)
+PASS: BOLT :: X86/profile-quality-reporting.test (526 of 781)
+FAIL: BOLT :: X86/pseudoprobe-decoding-inline.test (527 of 781)
+******************** TEST 'BOLT :: X86/pseudoprobe-decoding-inline.test' FAILED ********************
+Exit Code: 1
+
+Command Output (stdout):
+--
+# RUN: at line 2
+/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt --runtime-instrumentation-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_instr.a --runtime-hugify-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_hugify.a  /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/../../../llvm/test/tools/llvm-profgen/X86/Inputs/inline-cs-pseudoprobe.perfbin --print-pseudo-probes=all -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/pseudoprobe-decoding-inline.test.tmp.bolt --lite=0 --enable-bat 2>&1 | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/FileCheck /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/pseudoprobe-decoding-inline.test
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt --runtime-instrumentation-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_instr.a --runtime-hugify-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_hugify.a /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/../../../llvm/test/tools/llvm-profgen/X86/Inputs/inline-cs-pseudoprobe.perfbin --print-pseudo-probes=all -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/pseudoprobe-decoding-inline.test.tmp.bolt --lite=0 --enable-bat
+# note: command had no output on stdout or stderr
+# error: command failed with exit status: 1
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/FileCheck /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/pseudoprobe-decoding-inline.test
+# .---command stderr------------
+# | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/pseudoprobe-decoding-inline.test:43:8: error: CHECK: expected string not found in input
+# | CHECK: Report of decoding input pseudo probe binaries
+# |        ^
+# | <stdin>:1:1: note: scanning from here
+# | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt: '/home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/../../../llvm/test/tools/llvm-profgen/X86/Inputs/inline-cs-pseudoprobe.perfbin': No such file or directory.
+# | ^
+# | <stdin>:1:181: note: possible intended match here
+# | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt: '/home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/../../../llvm/test/tools/llvm-profgen/X86/Inputs/inline-cs-pseudoprobe.perfbin': No such file or directory.
+# |                                                                                                                                                                                     ^
+# | 
+# | Input file: <stdin>
+# | Check file: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/pseudoprobe-decoding-inline.test
+# | 
+# | -dump-input=help explains the following input dump.
+# | 
+# | Input was:
+# | <<<<<<
+# |             1: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt: '/home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/../../../llvm/test/tools/llvm-profgen/X86/Inputs/inline-cs-pseudoprobe.perfbin': No such file or directory. 
+# | check:43'0    {                                                                                                                                                                                                                                                               } search range (exclusive bounds)
+# | check:43'1                                                                                                                                                                                                                                                                      error: no match found in search range
+# | check:43'2                                                                                                                                                                                         ?                                                                            possible intended match
+# | >>>>>>
+# `-----------------------------
+# error: command failed with exit status: 1
+
+--
+
+********************
+FAIL: BOLT :: X86/pseudoprobe-decoding-noinline.test (528 of 781)
+******************** TEST 'BOLT :: X86/pseudoprobe-decoding-noinline.test' FAILED ********************
+Exit Code: 1
+
+Command Output (stdout):
+--
+# RUN: at line 2
+/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt --runtime-instrumentation-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_instr.a --runtime-hugify-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_hugify.a  /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/../../../llvm/test/tools/llvm-profgen/X86/Inputs/noinline-cs-pseudoprobe.perfbin --print-pseudo-probes=all -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/pseudoprobe-decoding-noinline.test.tmp.bolt --lite=0 --enable-bat 2>&1 | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/FileCheck /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/pseudoprobe-decoding-noinline.test
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt --runtime-instrumentation-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_instr.a --runtime-hugify-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_hugify.a /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/../../../llvm/test/tools/llvm-profgen/X86/Inputs/noinline-cs-pseudoprobe.perfbin --print-pseudo-probes=all -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/pseudoprobe-decoding-noinline.test.tmp.bolt --lite=0 --enable-bat
+# note: command had no output on stdout or stderr
+# error: command failed with exit status: 1
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/FileCheck /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/pseudoprobe-decoding-noinline.test
+# .---command stderr------------
+# | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/pseudoprobe-decoding-noinline.test:46:10: error: CHECK: expected string not found in input
+# | ; CHECK: GUID: 6699318081062747564 Name: foo
+# |          ^
+# | <stdin>:1:1: note: scanning from here
+# | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt: '/home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/../../../llvm/test/tools/llvm-profgen/X86/Inputs/noinline-cs-pseudoprobe.perfbin': No such file or directory.
+# | ^
+# | <stdin>:1:22: note: possible intended match here
+# | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt: '/home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/../../../llvm/test/tools/llvm-profgen/X86/Inputs/noinline-cs-pseudoprobe.perfbin': No such file or directory.
+# |                      ^
+# | 
+# | Input file: <stdin>
+# | Check file: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/pseudoprobe-decoding-noinline.test
+# | 
+# | -dump-input=help explains the following input dump.
+# | 
+# | Input was:
+# | <<<<<<
+# |             1: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt: '/home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/../../../llvm/test/tools/llvm-profgen/X86/Inputs/noinline-cs-pseudoprobe.perfbin': No such file or directory. 
+# | check:46'0    {                                                                                                                                                                                                                                                                 } search range (exclusive bounds)
+# | check:46'1                                                                                                                                                                                                                                                                        error: no match found in search range
+# | check:46'2                          ?                                                                                                                                                                                                                                             possible intended match
+# | >>>>>>
+# `-----------------------------
+# error: command failed with exit status: 1
+
+--
+
+********************
+PASS: BOLT :: X86/pt_gnu_relro.s (529 of 781)
+UNSUPPORTED: BOLT :: X86/reader-stale-yaml-std.test (530 of 781)
+PASS: BOLT :: X86/reader-stale-yaml.test (531 of 781)
+PASS: BOLT :: X86/reader.test (532 of 781)
+PASS: BOLT :: X86/profile-symbols-mode.s (533 of 781)
+PASS: BOLT :: X86/pseudoprobe-coro.test (534 of 781)
+PASS: BOLT :: X86/reloc-data-symbol-negative-addend.s (535 of 781)
+PASS: BOLT :: X86/relr-odd-unaligned.c (536 of 781)
+PASS: BOLT :: X86/register-fragments-bolt-symbols.s (537 of 781)
+PASS: BOLT :: X86/relaxed-tailcall.test (538 of 781)
+PASS: BOLT :: X86/remove-unused.test (539 of 781)
+PASS: BOLT :: X86/rodata-simpl-loads.test (540 of 781)
+PASS: BOLT :: X86/sctc-bug.test (541 of 781)
+PASS: BOLT :: X86/sctc-bug2.test (542 of 781)
+PASS: BOLT :: X86/rseq.s (543 of 781)
+FAIL: BOLT :: X86/runtime-modulo-pilot.s (544 of 781)
+******************** TEST 'BOLT :: X86/runtime-modulo-pilot.s' FAILED ********************
+Exit Code: 1
+
+Command Output (stdout):
+--
+# RUN: at line 2
+/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-mc -filetype=obj -triple x86_64-unknown-linux /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/runtime-modulo-pilot.s -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/runtime-modulo-pilot.s.tmp.o
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-mc -filetype=obj -triple x86_64-unknown-linux /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/runtime-modulo-pilot.s -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/runtime-modulo-pilot.s.tmp.o
+# note: command had no output on stdout or stderr
+# RUN: at line 3
+/home/jiji/bolt-test-tools/llvm24-2026-11-02/bin/clang  --target=x86_64-unknown-linux-gnu -fPIE -fuse-ld=lld -Wl,--unresolved-symbols=ignore-all -Wl,--build-id=none -pie -mllvm -x86-asm-syntax=att --target=x86_64-unknown-linux-gnu -nostdlib /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/runtime-modulo-pilot.s.tmp.o -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/runtime-modulo-pilot.s.tmp.exe -nostdlib -Wl,-q,-e,candidate
+# executed command: /home/jiji/bolt-test-tools/llvm24-2026-11-02/bin/clang --target=x86_64-unknown-linux-gnu -fPIE -fuse-ld=lld -Wl,--unresolved-symbols=ignore-all -Wl,--build-id=none -pie -mllvm -x86-asm-syntax=att --target=x86_64-unknown-linux-gnu -nostdlib /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/runtime-modulo-pilot.s.tmp.o -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/runtime-modulo-pilot.s.tmp.exe -nostdlib -Wl,-q,-e,candidate
+# .---command stderr------------
+# | clang: warning: argument unused during compilation: '-mllvm -x86-asm-syntax=att' [-Wunused-command-line-argument]
+# `-----------------------------
+# RUN: at line 4
+/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt --runtime-instrumentation-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_instr.a --runtime-hugify-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_hugify.a /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/runtime-modulo-pilot.s.tmp.exe -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/runtime-modulo-pilot.s.tmp.off --lite=0 2>&1 | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/FileCheck /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/runtime-modulo-pilot.s --check-prefix=OFF --allow-empty
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt --runtime-instrumentation-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_instr.a --runtime-hugify-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_hugify.a /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/runtime-modulo-pilot.s.tmp.exe -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/runtime-modulo-pilot.s.tmp.off --lite=0
+# note: command had no output on stdout or stderr
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/FileCheck /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/runtime-modulo-pilot.s --check-prefix=OFF --allow-empty
+# note: command had no output on stdout or stderr
+# RUN: at line 5
+/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt --runtime-instrumentation-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_instr.a --runtime-hugify-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_hugify.a /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/runtime-modulo-pilot.s.tmp.exe -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/runtime-modulo-pilot.s.tmp.on --lite=0 --runtime-modulo-pilot 2>&1 | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/FileCheck /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/runtime-modulo-pilot.s
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt --runtime-instrumentation-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_instr.a --runtime-hugify-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_hugify.a /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/runtime-modulo-pilot.s.tmp.exe -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/runtime-modulo-pilot.s.tmp.on --lite=0 --runtime-modulo-pilot
+# note: command had no output on stdout or stderr
+# error: command failed with exit status: 1
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/FileCheck /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/runtime-modulo-pilot.s
+# .---command stderr------------
+# | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/runtime-modulo-pilot.s:16:14: error: CHECK-DAG: expected string not found in input
+# | # CHECK-DAG: runtime-modulo-pilot transformed candidate
+# |              ^
+# | <stdin>:1:1: note: scanning from here
+# | llvm-bolt: Unknown command line argument '--runtime-modulo-pilot'. Try: '/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt --help'
+# | ^
+# | <stdin>:1:45: note: possible intended match here
+# | llvm-bolt: Unknown command line argument '--runtime-modulo-pilot'. Try: '/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt --help'
+# |                                             ^
+# | 
+# | Input file: <stdin>
+# | Check file: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/runtime-modulo-pilot.s
+# | 
+# | -dump-input=help explains the following input dump.
+# | 
+# | Input was:
+# | <<<<<<
+# |           1: llvm-bolt: Unknown command line argument '--runtime-modulo-pilot'. Try: '/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt --help' 
+# | dag:16'0    {                                                                                                                                                         search range start (exclusive)
+# | dag:16'1                                                                                                                                                              error: no match found in search range
+# | dag:16'2                                                 ?                                                                                                            possible intended match
+# |           2: llvm-bolt: Did you mean '--runtime-hugify-lib'? 
+# | dag:16'3                                                     } search range end (exclusive)
+# | >>>>>>
+# `-----------------------------
+# error: command failed with exit status: 1
+
+--
+
+********************
+PASS: BOLT :: X86/sctc-bug3.test (545 of 781)
+PASS: BOLT :: X86/sctc-bug4.test (546 of 781)
+PASS: BOLT :: X86/section-end-sym.s (547 of 781)
+PASS: BOLT :: X86/shared-abbrev.s (548 of 781)
+PASS: BOLT :: X86/shared_object_entry.s (549 of 781)
+PASS: BOLT :: X86/shorten-mov.test (550 of 781)
+PASS: BOLT :: X86/shrinkwrapping-and-rsp.s (551 of 781)
+PASS: BOLT :: X86/shrinkwrapping-byte-access.s (552 of 781)
+PASS: BOLT :: X86/shrinkwrapping-critedge.s (553 of 781)
+PASS: BOLT :: X86/shrinkwrapping-ctc.s (554 of 781)
+PASS: BOLT :: X86/shrinkwrapping-lea.s (555 of 781)
+PASS: BOLT :: X86/shrinkwrapping-mov.s (556 of 781)
+PASS: BOLT :: X86/shrinkwrapping-do-not-pessimize.s (557 of 781)
+PASS: BOLT :: X86/shrinkwrapping-insertcfi.s (558 of 781)
+PASS: BOLT :: X86/shrinkwrapping-pop-order.s (559 of 781)
+PASS: BOLT :: X86/shrinkwrapping-popf.s (560 of 781)
+PASS: BOLT :: X86/shrinkwrapping-restore-position.s (561 of 781)
+PASS: BOLT :: X86/shrinkwrapping.test (562 of 781)
+PASS: BOLT :: X86/skip-inline.s (563 of 781)
+PASS: BOLT :: X86/split-all-lptrampoline.s (564 of 781)
+PASS: BOLT :: X86/split-all.s (565 of 781)
+PASS: BOLT :: X86/split-func-icf.s (566 of 781)
+PASS: BOLT :: X86/split-func-jump-table-fragment-bidirection.s (567 of 781)
+PASS: BOLT :: X86/split-func-jump-table-fragment-noparent.s (568 of 781)
+PASS: BOLT :: X86/split-func-jump-table-fragment-reverse.s (569 of 781)
+PASS: BOLT :: X86/split-func-jump-table-fragment.s (570 of 781)
+PASS: BOLT :: X86/split-func-jump-table-unknown.s (571 of 781)
+PASS: BOLT :: X86/split-landing-pad.s (572 of 781)
+PASS: BOLT :: X86/split-random.s (573 of 781)
+PASS: BOLT :: X86/srol-bug.test (574 of 781)
+PASS: BOLT :: X86/stale-matching-min-matched-block.test (575 of 781)
+PASS: BOLT :: X86/static-exe.test (576 of 781)
+FAIL: BOLT :: X86/stack-traffic-opt-alias.s (577 of 781)
+******************** TEST 'BOLT :: X86/stack-traffic-opt-alias.s' FAILED ********************
+Exit Code: 1
+
+Command Output (stdout):
+--
+# RUN: at line 3
+/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-mc -filetype=obj -triple x86_64-unknown-unknown /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/stack-traffic-opt-alias.s -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/stack-traffic-opt-alias.s.tmp.o
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-mc -filetype=obj -triple x86_64-unknown-unknown /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/stack-traffic-opt-alias.s -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/stack-traffic-opt-alias.s.tmp.o
+# note: command had no output on stdout or stderr
+# RUN: at line 4
+/home/jiji/bolt-test-tools/llvm24-2026-11-02/bin/clang  --target=x86_64-unknown-linux-gnu -fPIE -fuse-ld=lld -Wl,--unresolved-symbols=ignore-all -Wl,--build-id=none -pie -mllvm -x86-asm-syntax=att --target=x86_64-unknown-linux-gnu -nostdlib /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/stack-traffic-opt-alias.s.tmp.o -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/stack-traffic-opt-alias.s.tmp.exe -Wl,-q -nostdlib -static
+# executed command: /home/jiji/bolt-test-tools/llvm24-2026-11-02/bin/clang --target=x86_64-unknown-linux-gnu -fPIE -fuse-ld=lld -Wl,--unresolved-symbols=ignore-all -Wl,--build-id=none -pie -mllvm -x86-asm-syntax=att --target=x86_64-unknown-linux-gnu -nostdlib /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/stack-traffic-opt-alias.s.tmp.o -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/stack-traffic-opt-alias.s.tmp.exe -Wl,-q -nostdlib -static
+# .---command stderr------------
+# | clang: warning: argument unused during compilation: '-pie' [-Wunused-command-line-argument]
+# | clang: warning: argument unused during compilation: '-mllvm -x86-asm-syntax=att' [-Wunused-command-line-argument]
+# `-----------------------------
+# RUN: at line 5
+/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt --runtime-instrumentation-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_instr.a --runtime-hugify-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_hugify.a /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/stack-traffic-opt-alias.s.tmp.exe -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/stack-traffic-opt-alias.s.tmp.bolt -stack-traffic-opt 2>&1 | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/FileCheck /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/stack-traffic-opt-alias.s
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt --runtime-instrumentation-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_instr.a --runtime-hugify-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_hugify.a /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/stack-traffic-opt-alias.s.tmp.exe -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/stack-traffic-opt-alias.s.tmp.bolt -stack-traffic-opt
+# note: command had no output on stdout or stderr
+# error: command failed with exit status: 1
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/FileCheck /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/stack-traffic-opt-alias.s
+# .---command stderr------------
+# | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/stack-traffic-opt-alias.s:6:10: error: CHECK: expected string not found in input
+# | # CHECK: BOLT-INFO: stack-traffic-opt removed 0 redundant stack loads in 0 functions
+# |          ^
+# | <stdin>:1:1: note: scanning from here
+# | llvm-bolt: Unknown command line argument '-stack-traffic-opt'. Try: '/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt --help'
+# | ^
+# | 
+# | Input file: <stdin>
+# | Check file: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/stack-traffic-opt-alias.s
+# | 
+# | -dump-input=help explains the following input dump.
+# | 
+# | Input was:
+# | <<<<<<
+# |            1: llvm-bolt: Unknown command line argument '-stack-traffic-opt'. Try: '/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt --help' 
+# | check:6'0    {                                                                                                                                                     search range start (exclusive)
+# | check:6'1                                                                                                                                                          error: no match found in search range
+# |            2: llvm-bolt: Did you mean '--frame-opt'? 
+# | check:6'2                                            } search range end (exclusive)
+# | >>>>>>
+# `-----------------------------
+# error: command failed with exit status: 1
+
+--
+
+********************
+FAIL: BOLT :: X86/stack-traffic-opt.s (578 of 781)
+******************** TEST 'BOLT :: X86/stack-traffic-opt.s' FAILED ********************
+Exit Code: 1
+
+Command Output (stdout):
+--
+# RUN: at line 3
+/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-mc -filetype=obj -triple x86_64-unknown-unknown /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/stack-traffic-opt.s -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/stack-traffic-opt.s.tmp.o
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-mc -filetype=obj -triple x86_64-unknown-unknown /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/stack-traffic-opt.s -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/stack-traffic-opt.s.tmp.o
+# note: command had no output on stdout or stderr
+# RUN: at line 4
+/home/jiji/bolt-test-tools/llvm24-2026-11-02/bin/clang  --target=x86_64-unknown-linux-gnu -fPIE -fuse-ld=lld -Wl,--unresolved-symbols=ignore-all -Wl,--build-id=none -pie -mllvm -x86-asm-syntax=att --target=x86_64-unknown-linux-gnu -nostdlib /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/stack-traffic-opt.s.tmp.o -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/stack-traffic-opt.s.tmp.exe -Wl,-q -nostdlib -static
+# executed command: /home/jiji/bolt-test-tools/llvm24-2026-11-02/bin/clang --target=x86_64-unknown-linux-gnu -fPIE -fuse-ld=lld -Wl,--unresolved-symbols=ignore-all -Wl,--build-id=none -pie -mllvm -x86-asm-syntax=att --target=x86_64-unknown-linux-gnu -nostdlib /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/stack-traffic-opt.s.tmp.o -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/stack-traffic-opt.s.tmp.exe -Wl,-q -nostdlib -static
+# .---command stderr------------
+# | clang: warning: argument unused during compilation: '-pie' [-Wunused-command-line-argument]
+# | clang: warning: argument unused during compilation: '-mllvm -x86-asm-syntax=att' [-Wunused-command-line-argument]
+# `-----------------------------
+# RUN: at line 5
+/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt --runtime-instrumentation-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_instr.a --runtime-hugify-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_hugify.a /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/stack-traffic-opt.s.tmp.exe -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/stack-traffic-opt.s.tmp.bolt -stack-traffic-opt 2>&1 | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/FileCheck /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/stack-traffic-opt.s
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt --runtime-instrumentation-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_instr.a --runtime-hugify-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_hugify.a /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/stack-traffic-opt.s.tmp.exe -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/X86/Output/stack-traffic-opt.s.tmp.bolt -stack-traffic-opt
+# note: command had no output on stdout or stderr
+# error: command failed with exit status: 1
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/FileCheck /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/stack-traffic-opt.s
+# .---command stderr------------
+# | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/stack-traffic-opt.s:6:10: error: CHECK: expected string not found in input
+# | # CHECK: BOLT-INFO: stack-traffic-opt removed 1 redundant stack loads in 1 functions
+# |          ^
+# | <stdin>:1:1: note: scanning from here
+# | llvm-bolt: Unknown command line argument '-stack-traffic-opt'. Try: '/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt --help'
+# | ^
+# | 
+# | Input file: <stdin>
+# | Check file: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/X86/stack-traffic-opt.s
+# | 
+# | -dump-input=help explains the following input dump.
+# | 
+# | Input was:
+# | <<<<<<
+# |            1: llvm-bolt: Unknown command line argument '-stack-traffic-opt'. Try: '/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt --help' 
+# | check:6'0    {                                                                                                                                                     search range start (exclusive)
+# | check:6'1                                                                                                                                                          error: no match found in search range
+# |            2: llvm-bolt: Did you mean '--frame-opt'? 
+# | check:6'2                                            } search range end (exclusive)
+# | >>>>>>
+# `-----------------------------
+# error: command failed with exit status: 1
+
+--
+
+********************
+PASS: BOLT :: X86/symtab-secondary-entries.test (579 of 781)
+PASS: BOLT :: X86/tail-duplication-cache.s (580 of 781)
+PASS: BOLT :: X86/tail-duplication-cacheline.s (581 of 781)
+PASS: BOLT :: X86/tail-duplication-complex.s (582 of 781)
+PASS: BOLT :: X86/tail-duplication-jt.s (583 of 781)
+PASS: BOLT :: X86/tail-duplication-pass.s (584 of 781)
+PASS: BOLT :: X86/tail-duplication-prop-bug.s (585 of 781)
+PASS: BOLT :: X86/tailcall-traps.test (586 of 781)
+PASS: BOLT :: X86/tailcall.test (587 of 781)
+PASS: BOLT :: X86/three-way-split-jt.s (588 of 781)
+PASS: BOLT :: X86/unclaimed-jt-entries.s (589 of 781)
+PASS: BOLT :: X86/unclaimed-pc-rel.s (590 of 781)
+PASS: BOLT :: X86/validate-branch-target.s (591 of 781)
+PASS: BOLT :: X86/vararg.test (592 of 781)
+PASS: BOLT :: X86/unreachable-jmp.s (593 of 781)
+PASS: BOLT :: X86/unreachable.test (594 of 781)
+PASS: BOLT :: X86/yaml-multiple-profiles.test (595 of 781)
+PASS: BOLT :: X86/yaml-non-simple.test (596 of 781)
+PASS: BOLT :: X86/zero-density.s (597 of 781)
+PASS: BOLT :: X86/zero-sized-object.s (598 of 781)
+PASS: BOLT :: X86/yaml-secondary-entry-discriminator.s (599 of 781)
+PASS: BOLT :: X86/yaml-unknown-keys.test (600 of 781)
+PASS: BOLT :: assume-abi.test (601 of 781)
+PASS: BOLT :: avoid-wx-segment.c (602 of 781)
+UNSUPPORTED: BOLT :: binary-analysis/AArch64/cmdline-args.test (603 of 781)
+UNSUPPORTED: BOLT :: binary-analysis/AArch64/gs-pacret-autiasp.s (604 of 781)
+UNSUPPORTED: BOLT :: binary-analysis/AArch64/gs-pacret-multi-bb.s (605 of 781)
+UNSUPPORTED: BOLT :: binary-analysis/AArch64/gs-pauth-address-checks.s (606 of 781)
+UNSUPPORTED: BOLT :: binary-analysis/AArch64/gs-pauth-address-materialization.s (607 of 781)
+UNSUPPORTED: BOLT :: binary-analysis/AArch64/gs-pauth-authentication-oracles.s (608 of 781)
+UNSUPPORTED: BOLT :: binary-analysis/AArch64/gs-pauth-calls.s (609 of 781)
+UNSUPPORTED: BOLT :: binary-analysis/AArch64/gs-pauth-debug-output.s (610 of 781)
+UNSUPPORTED: BOLT :: binary-analysis/AArch64/gs-pauth-scanners.s (611 of 781)
+UNSUPPORTED: BOLT :: binary-analysis/AArch64/gs-pauth-signing-oracles.s (612 of 781)
+UNSUPPORTED: BOLT :: binary-analysis/AArch64/gs-pauth-tail-calls.s (613 of 781)
+UNSUPPORTED: BOLT :: binary-analysis/AArch64/trap-instructions.s (614 of 781)
+PASS: BOLT :: bad-exe.test (615 of 781)
+UNSUPPORTED: BOLT :: binary-analysis/AArch64/cfg-warning.s (616 of 781)
+PASS: BOLT :: bolt-icf.test (617 of 781)
+PASS: BOLT :: bolt-info.test (618 of 781)
+FAIL: BOLT :: bolt-reserved.test (619 of 781)
+******************** TEST 'BOLT :: bolt-reserved.test' FAILED ********************
+Exit Code: 1
+
+Command Output (stdout):
+--
+# RUN: at line 3
+/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/split-file /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/bolt-reserved.test /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/split-file /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/bolt-reserved.test /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp
+# note: command had no output on stdout or stderr
+# RUN: at line 4
+/home/jiji/bolt-test-tools/llvm24-2026-11-02/bin/clang  --target=x86_64-unknown-linux-gnu -fPIE -fuse-ld=lld -Wl,--unresolved-symbols=ignore-all -Wl,--build-id=none -pie -mllvm -x86-asm-syntax=att /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp/src.c -Wl,--script=/home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp/ld.script -Wl,-q -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp.exe
+# executed command: /home/jiji/bolt-test-tools/llvm24-2026-11-02/bin/clang --target=x86_64-unknown-linux-gnu -fPIE -fuse-ld=lld -Wl,--unresolved-symbols=ignore-all -Wl,--build-id=none -pie -mllvm -x86-asm-syntax=att /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp/src.c -Wl,--script=/home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp/ld.script -Wl,-q -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp.exe
+# note: command had no output on stdout or stderr
+# RUN: at line 7
+/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-readelf -We /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp.exe | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/FileCheck /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/bolt-reserved.test --check-prefix=CHECK-SEG-BEFORE
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-readelf -We /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp.exe
+# note: command had no output on stdout or stderr
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/FileCheck /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/bolt-reserved.test --check-prefix=CHECK-SEG-BEFORE
+# note: command had no output on stdout or stderr
+# RUN: at line 17
+/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt --runtime-instrumentation-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_instr.a --runtime-hugify-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_hugify.a /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp.exe -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp.bolt
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt --runtime-instrumentation-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_instr.a --runtime-hugify-lib=/home/jiji/llvm-project/build-debug/tools/bolt/bolt_rt-bins/lib/libbolt_rt_hugify.a /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp.exe -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp.bolt
+# .---command stdout------------
+# | BOLT-INFO: shared object or position-independent executable detected
+# | BOLT-INFO: Target architecture: x86_64
+# | BOLT-INFO: BOLT version: <unknown>
+# | BOLT-INFO: first alloc address is 0x0
+# | BOLT-INFO: creating new program header table at address 0x600000, offset 0x600000
+# | BOLT-INFO: enabling relocation mode
+# | BOLT-INFO: enabling lite mode
+# | BOLT-INFO: using reserved space for allocating new sections
+# | BOLT-INFO: 0 out of 9 functions in the binary (0.0%) have non-empty execution profile
+# | BOLT-INFO: removed 2 empty blocks
+# | BOLT-INFO: UCE removed 1 blocks and 7 bytes of code
+# `-----------------------------
+# RUN: at line 19
+/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-readelf -We /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp.bolt | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/FileCheck /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/bolt-reserved.test --check-prefix=CHECK-SEG-AFTER
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-readelf -We /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp.bolt
+# note: command had no output on stdout or stderr
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/FileCheck /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/bolt-reserved.test --check-prefix=CHECK-SEG-AFTER
+# note: command had no output on stdout or stderr
+# RUN: at line 24
+/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-nm /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp.bolt | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/FileCheck /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/bolt-reserved.test --check-prefix=CHECK-SYMS-AFTER
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-nm /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp.bolt
+# note: command had no output on stdout or stderr
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/FileCheck /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/bolt-reserved.test --check-prefix=CHECK-SYMS-AFTER
+# note: command had no output on stdout or stderr
+# RUN: at line 27
+/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-strip -N __bolt_reserved_end /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp.bolt
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-strip -N __bolt_reserved_end /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp.bolt
+# note: command had no output on stdout or stderr
+# RUN: at line 28
+/home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt-heatmap /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp.bolt --pa -p /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp/preagg -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp.hm 2>&1    | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/FileCheck /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/bolt-reserved.test --check-prefix=CHECK-HM
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt-heatmap /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp.bolt --pa -p /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp/preagg -o /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp.hm
+# note: command had no output on stdout or stderr
+# error: command failed with exit status: 1
+# executed command: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/FileCheck /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/bolt-reserved.test --check-prefix=CHECK-HM
+# .---command stderr------------
+# | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/bolt-reserved.test:31:13: error: CHECK-HM: expected string not found in input
+# | # CHECK-HM: HEATMAP: building heat map
+# |             ^
+# | <stdin>:1:1: note: scanning from here
+# | BOLT-INFO: shared object or position-independent executable detected
+# | ^
+# | <stdin>:4:52: note: possible intended match here
+# | /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt-heatmap: '/home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp.bolt': BOLT-ERROR: input file was processed by BOLT. Cannot re-optimize.
+# |                                                    ^
+# | 
+# | Input file: <stdin>
+# | Check file: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-source/bolt/test/bolt-reserved.test
+# | 
+# | -dump-input=help explains the following input dump.
+# | 
+# | Input was:
+# | <<<<<<
+# |             1: BOLT-INFO: shared object or position-independent executable detected 
+# | check:31'0    {                                                                       search range start (exclusive)
+# | check:31'1                                                                            error: no match found in search range
+# |             2: BOLT-INFO: Target architecture: x86_64 
+# |             3: BOLT-INFO: BOLT version: <unknown> 
+# |             4: /home/jiji/prefetch-indirect-pilot/v13-20261206/check-tools/llvm-bolt-heatmap: '/home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test/Output/bolt-reserved.test.tmp.bolt': BOLT-ERROR: input file was processed by BOLT. Cannot re-optimize. 
+# | check:31'2                                                        ?                                                                                                                                                                                                      possible intended match
+# | check:31'3                                                                                                                                                                                                                                                             } search range end (exclusive)
+# | >>>>>>
+# `-----------------------------
+# error: command failed with exit status: 1
+
+--
+
+********************
+PASS: BOLT :: build-id-patch.c (620 of 781)
+PASS: BOLT :: cache+-deprecated.test (621 of 781)
+PASS: BOLT :: code-at-high-address.c (622 of 781)
+PASS: BOLT :: dump-dot-func.test (623 of 781)
+PASS: BOLT :: dwarf5-missing-dwo.c (624 of 781)
+PASS: BOLT :: eh-frame-overwrite.test (625 of 781)
+PASS: BOLT :: elf32-basic.test (626 of 781)
+PASS: BOLT :: dwo-name-retrieving.test (627 of 781)
+PASS: BOLT :: eh-frame-hdr.test (628 of 781)
+PASS: BOLT :: empty-fdata-file.test (629 of 781)
+PASS: BOLT :: heatmap.test (630 of 781)
+PASS: BOLT :: high-segments.s (631 of 781)
+PASS: BOLT :: icf-hot-text-mover.c (632 of 781)
+PASS: BOLT :: indirect-goto-relocs.test (633 of 781)
+PASS: BOLT :: invalid-profile.test (634 of 781)
+PASS: BOLT :: max-funcs.test (635 of 781)
+PASS: BOLT :: merge-fdata-bat-no-lbr.test (636 of 781)
+PASS: BOLT :: merge-fdata-lbr-mode.test (637 of 781)
+PASS: BOLT :: merge-fdata-mem-prof.test (638 of 781)
+PASS: BOLT :: merge-fdata-mixed-bat-no-lbr.test (639 of 781)
+PASS: BOLT :: merge-fdata-mixed-mode.test (640 of 781)
+PASS: BOLT :: merge-fdata-no-lbr-event-multi.test (641 of 781)
+PASS: BOLT :: merge-fdata-no-lbr-event.test (642 of 781)
+PASS: BOLT :: merge-fdata-no-lbr-mode.test (643 of 781)
+PASS: BOLT :: merge-fdata-skip-truncated.test (644 of 781)
+PASS: BOLT :: merge-fdata-uninitialized-header.test (645 of 781)
+PASS: BOLT :: no-relocs.test (646 of 781)
+PASS: BOLT :: keep-aranges.test (647 of 781)
+PASS: BOLT :: lsda-section-name.cpp (648 of 781)
+PASS: BOLT :: non-empty-debug-line.test (649 of 781)
+UNSUPPORTED: BOLT :: perf2bolt/AArch64/perf2bolt-spe.test (650 of 781)
+PASS: BOLT :: perf2bolt/X86/perf2bolt-spe.test (651 of 781)
+UNSUPPORTED: BOLT :: perf2bolt/perf_brstack.test (652 of 781)
+UNSUPPORTED: BOLT :: perf2bolt/perf_test.test (653 of 781)
+PASS: BOLT :: permission.test (654 of 781)
+PASS: BOLT :: pie.test (655 of 781)
+PASS: BOLT :: print-only.test (656 of 781)
+PASS: BOLT :: reorder-data-writable-ptload.c (657 of 781)
+UNSUPPORTED: BOLT :: runtime/AArch64/basic-instrumentation.test (658 of 781)
+UNSUPPORTED: BOLT :: runtime/AArch64/bti-hugify.c (659 of 781)
+UNSUPPORTED: BOLT :: runtime/AArch64/bti-instrumentation-ind-call.c (660 of 781)
+UNSUPPORTED: BOLT :: runtime/AArch64/bti-long-jmp-plt.c (661 of 781)
+UNSUPPORTED: BOLT :: runtime/AArch64/constant-island-relocations.s (662 of 781)
+UNSUPPORTED: BOLT :: runtime/AArch64/controlflow.s (663 of 781)
+UNSUPPORTED: BOLT :: runtime/AArch64/disassemble-plts.c (664 of 781)
+UNSUPPORTED: BOLT :: runtime/AArch64/hook-fini.test (665 of 781)
+UNSUPPORTED: BOLT :: runtime/AArch64/inline-memcpy.s (666 of 781)
+UNSUPPORTED: BOLT :: runtime/AArch64/instrumentation-ind-call.c (667 of 781)
+UNSUPPORTED: BOLT :: runtime/AArch64/issue177.s (668 of 781)
+UNSUPPORTED: BOLT :: runtime/AArch64/pacret-eh-function-split.cpp (669 of 781)
+UNSUPPORTED: BOLT :: runtime/AArch64/pacret-eh.cpp (670 of 781)
+PASS: BOLT :: program-header.test (671 of 781)
+PASS: BOLT :: re-optimize.test (672 of 781)
+UNSUPPORTED: BOLT :: runtime/AArch64/pacret-synchronous-unwind.cpp (673 of 781)
+UNSUPPORTED: BOLT :: runtime/RISCV/basic-instrumentation.s (674 of 781)
+UNSUPPORTED: BOLT :: runtime/RISCV/instrumentation-ind-call.c (675 of 781)
+UNSUPPORTED: BOLT :: runtime/RISCV/split-branches.s (676 of 781)
+PASS: BOLT :: runtime/X86/exceptions-lpstart-zero.s (677 of 781)
+PASS: BOLT :: runtime/X86/exceptions-pic.test (678 of 781)
+PASS: BOLT :: runtime/X86/asm-dump.c (679 of 781)
+PASS: BOLT :: runtime/X86/basic-instrumentation.test (680 of 781)
+PASS: BOLT :: runtime/X86/fix-branches-jrcxz.s (681 of 781)
+PASS: BOLT :: runtime/X86/gotoff-large-code-model-2.s (682 of 781)
+PASS: BOLT :: runtime/X86/exceptions-run.test (683 of 781)
+PASS: BOLT :: runtime/X86/fdata-escape-chars.ll (684 of 781)
+UNSUPPORTED: BOLT :: runtime/X86/instrument-wrong-target.s (685 of 781)
+PASS: BOLT :: runtime/X86/instrumentation-dup-jts.s (686 of 781)
+PASS: BOLT :: runtime/X86/gotoff-large-code-model.s (687 of 781)
+PASS: BOLT :: runtime/X86/hot-end-symbol.s (688 of 781)
+PASS: BOLT :: runtime/X86/instrumentation-ind-calls.s (689 of 781)
+PASS: BOLT :: runtime/X86/instrumentation-indirect.c (690 of 781)
+PASS: BOLT :: runtime/X86/instrumentation-pie.c (691 of 781)
+PASS: BOLT :: runtime/X86/instrumentation-shlib.c (692 of 781)
+PASS: BOLT :: runtime/X86/instrumentation-tail-call.s (693 of 781)
+PASS: BOLT :: runtime/X86/instrumentation-xmm.c (694 of 781)
+PASS: BOLT :: runtime/X86/internal-call-instrument.test (695 of 781)
+PASS: BOLT :: runtime/X86/internal-call.test (696 of 781)
+PASS: BOLT :: runtime/X86/interp-overwrite-bug.s (697 of 781)
+PASS: BOLT :: runtime/X86/jt-confusion.s (698 of 781)
+PASS: BOLT :: runtime/X86/jt-symbol-disambiguation-2.s (699 of 781)
+PASS: BOLT :: runtime/X86/jt-symbol-disambiguation.s (700 of 781)
+PASS: BOLT :: runtime/X86/lp-fragment-start.s (701 of 781)
+PASS: BOLT :: runtime/X86/lsda-absolute-udata4.test (702 of 781)
+PASS: BOLT :: runtime/X86/pie-exceptions-split.test (703 of 781)
+PASS: BOLT :: runtime/X86/plt-call.c (704 of 781)
+PASS: BOLT :: runtime/X86/reg-reassign-no-swap-bl.s (705 of 781)
+PASS: BOLT :: runtime/X86/reg-reassign-swap-cold.s (706 of 781)
+PASS: BOLT :: runtime/X86/rela-plt-order.c (707 of 781)
+PASS: BOLT :: runtime/X86/rethrow.cpp (708 of 781)
+PASS: BOLT :: runtime/X86/retpoline-synthetic.test (709 of 781)
+PASS: BOLT :: runtime/X86/section-order.test (710 of 781)
+PASS: BOLT :: runtime/X86/section-reloc-with-addend.s (711 of 781)
+PASS: BOLT :: runtime/X86/shrinkwrapping-alignment.s (712 of 781)
+PASS: BOLT :: runtime/X86/shrinkwrapping-lock.s (713 of 781)
+PASS: BOLT :: runtime/X86/shrinkwrapping-pushpop.s (714 of 781)
+PASS: BOLT :: runtime/X86/tail-duplication-constant-prop.s (715 of 781)
+PASS: BOLT :: runtime/X86/three-way-branch-pass.s (716 of 781)
+PASS: BOLT :: runtime/X86/unclaimed-jt-entries.s (717 of 781)
+PASS: BOLT :: runtime/bolt-reserved.cpp (718 of 781)
+PASS: BOLT :: runtime/exceptions-instrumentation.test (719 of 781)
+PASS: BOLT :: runtime/exceptions-no-pie.cpp (720 of 781)
+PASS: BOLT :: runtime/exceptions-plt.cpp (721 of 781)
+PASS: BOLT :: runtime/fptr.test (722 of 781)
+PASS: BOLT :: runtime/iplt.c (723 of 781)
+PASS: BOLT :: runtime/mark-funcs.c (724 of 781)
+PASS: BOLT :: runtime/hugify.c (725 of 781)
+PASS: BOLT :: runtime/instrumentation-indirect-2.c (726 of 781)
+PASS: BOLT :: runtime/plt-gnu-ld.test (727 of 781)
+PASS: BOLT :: runtime/plt-lld.test (728 of 781)
+PASS: BOLT :: runtime/relative-vftable.cpp (729 of 781)
+PASS: BOLT :: runtime/setup-race.cpp (730 of 781)
+PASS: BOLT :: runtime/thin-archive.c (731 of 781)
+PASS: BOLT :: runtime/user-func-reorder.c (732 of 781)
+PASS: BOLT :: safe-icf-relative-vtable.cpp (733 of 781)
+PASS: BOLT :: shared-object.test (734 of 781)
+PASS: BOLT :: timers.c (735 of 781)
+PASS: BOLT :: unreadable-profile.test (736 of 781)
+PASS: BOLT :: verify-cfg.test (737 of 781)
+PASS: BOLT :: yaml-profile-kind.c (738 of 781)
+PASS: BOLT-Unit :: Core/./CoreTests/0/18 (739 of 781)
+PASS: BOLT-Unit :: Core/./CoreTests/1/18 (740 of 781)
+PASS: BOLT-Unit :: Core/./CoreTests/10/18 (741 of 781)
+PASS: BOLT-Unit :: Core/./CoreTests/11/18 (742 of 781)
+PASS: BOLT-Unit :: Core/./CoreTests/12/18 (743 of 781)
+PASS: BOLT-Unit :: Core/./CoreTests/13/18 (744 of 781)
+PASS: BOLT-Unit :: Core/./CoreTests/14/18 (745 of 781)
+PASS: BOLT-Unit :: Core/./CoreTests/15/18 (746 of 781)
+PASS: BOLT-Unit :: Core/./CoreTests/16/18 (747 of 781)
+PASS: BOLT-Unit :: Core/./CoreTests/17/18 (748 of 781)
+PASS: BOLT-Unit :: Core/./CoreTests/2/18 (749 of 781)
+PASS: BOLT-Unit :: Core/./CoreTests/3/18 (750 of 781)
+PASS: BOLT-Unit :: Core/./CoreTests/4/18 (751 of 781)
+PASS: BOLT-Unit :: Core/./CoreTests/5/18 (752 of 781)
+PASS: BOLT-Unit :: Core/./CoreTests/6/18 (753 of 781)
+PASS: BOLT-Unit :: Core/./CoreTests/7/18 (754 of 781)
+PASS: BOLT-Unit :: Core/./CoreTests/8/18 (755 of 781)
+PASS: BOLT-Unit :: Core/./CoreTests/9/18 (756 of 781)
+PASS: BOLT-Unit :: Profile/./ProfileTests/0/23 (757 of 781)
+PASS: BOLT-Unit :: Profile/./ProfileTests/1/23 (758 of 781)
+PASS: BOLT-Unit :: Profile/./ProfileTests/10/23 (759 of 781)
+PASS: BOLT-Unit :: Profile/./ProfileTests/11/23 (760 of 781)
+PASS: BOLT-Unit :: Profile/./ProfileTests/12/23 (761 of 781)
+PASS: BOLT-Unit :: Profile/./ProfileTests/13/23 (762 of 781)
+PASS: BOLT-Unit :: Profile/./ProfileTests/14/23 (763 of 781)
+PASS: BOLT-Unit :: Profile/./ProfileTests/15/23 (764 of 781)
+PASS: BOLT-Unit :: Profile/./ProfileTests/16/23 (765 of 781)
+PASS: BOLT-Unit :: Profile/./ProfileTests/17/23 (766 of 781)
+PASS: BOLT-Unit :: Profile/./ProfileTests/18/23 (767 of 781)
+PASS: BOLT-Unit :: Profile/./ProfileTests/19/23 (768 of 781)
+PASS: BOLT-Unit :: Profile/./ProfileTests/2/23 (769 of 781)
+PASS: BOLT-Unit :: Profile/./ProfileTests/20/23 (770 of 781)
+PASS: BOLT-Unit :: Profile/./ProfileTests/21/23 (771 of 781)
+PASS: BOLT-Unit :: Profile/./ProfileTests/22/23 (772 of 781)
+PASS: BOLT-Unit :: Profile/./ProfileTests/3/23 (773 of 781)
+PASS: BOLT-Unit :: Profile/./ProfileTests/4/23 (774 of 781)
+PASS: BOLT-Unit :: Profile/./ProfileTests/5/23 (775 of 781)
+PASS: BOLT-Unit :: Profile/./ProfileTests/6/23 (776 of 781)
+PASS: BOLT-Unit :: Profile/./ProfileTests/7/23 (777 of 781)
+PASS: BOLT-Unit :: Profile/./ProfileTests/8/23 (778 of 781)
+PASS: BOLT-Unit :: Profile/./ProfileTests/9/23 (779 of 781)
+PASS: BOLT :: runtime/meta-merge-fdata.test (780 of 781)
+PASS: BOLT :: runtime/pie-exceptions-split.test (781 of 781)
+********************
+Failed Tests (8):
+  BOLT :: X86/heatmap-preagg.test
+  BOLT :: X86/match-blocks-with-pseudo-probes-inline.test
+  BOLT :: X86/pseudoprobe-decoding-inline.test
+  BOLT :: X86/pseudoprobe-decoding-noinline.test
+  BOLT :: X86/runtime-modulo-pilot.s
+  BOLT :: X86/stack-traffic-opt-alias.s
+  BOLT :: X86/stack-traffic-opt.s
+  BOLT :: bolt-reserved.test
+
+
+Testing Time: 18.62s
+
+Total Discovered Tests: 781
+  Unsupported      : 248 (31.75%)
+  Passed           : 524 (67.09%)
+  Expectedly Failed:   1 (0.13%)
+  Failed           :   8 (1.02%)
+FAILED: CMakeFiles/check-bolt /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/CMakeFiles/check-bolt 
+cd /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build && /usr/bin/cmake -E env PYTHONPATH=/home/jiji/prefetch-indirect-pilot/v13-20261206/test-python /usr/bin/python3 /home/jiji/llvm-project/llvm/utils/lit/lit.py -v -j 2 --timeout 120 --output /mnt/d/系统优化/output/prefetch-indirect-pilot/v1.3-pilot-20261206/evidence/check-bolt.json /home/jiji/prefetch-indirect-pilot/v13-20261206/check-build/test
+ninja: build stopped: subcommand failed.

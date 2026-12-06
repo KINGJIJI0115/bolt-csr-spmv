@@ -1,0 +1,14 @@
+{
+  "schema": "csr-offline-cost-v1",
+  "training_matrix": "bcsstk14",
+  "cost_seconds": {
+    "branch_instrument": 0.027456752955913544,
+    "branch_training": 0.33729368820786476,
+    "trip_collection": 0.4223775565624237,
+    "rewrite_old": 0.028648843988776207,
+    "rewrite_tail": 0.02101350761950016
+  },
+  "training_and_rewrite_seconds": 0.8367903493344784,
+  "cache_hit_full_cohort_seconds": 5.526892578229308,
+  "cache_hits": 28
+}
